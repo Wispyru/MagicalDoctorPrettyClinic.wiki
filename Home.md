@@ -1,5 +1,5 @@
-Welcome to the ExamenTeam10 wiki!
+# Welcome to the ExamenTeam10 wiki!
 
 ***
 
-Hier vind je de links naar de volgende producten:
+## Hier vind je de links naar de volgende producten:

@@ -1,1 +1,1 @@
-Something
+Here you will find both a link to are Miro board as well as images of are flowcharts, code conventions, github conventions etc.

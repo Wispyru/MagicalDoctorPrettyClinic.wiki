@@ -10,7 +10,7 @@ Here i will put down some information about all the team members of this project
 
 ***
 
-### Sepp
+### Sepp van der Wal
 
 ***
 

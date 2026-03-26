@@ -15,3 +15,19 @@ Here i will put down some information about all the team members of this project
 ***
 
 ### Liz (Lead Developer)
+
+***
+
+### Zico
+
+***
+
+### Sanne
+
+***
+
+### Charlie
+
+***
+
+### Valerie

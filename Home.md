@@ -4,11 +4,11 @@ Here you can find all the information about our game and its development process
 
 |Links|Description|
 |-----|----|
-|Scrum||
-|Naming Conventions||
-|Functional Design||
-|Technical Design||
-|Code Documentation||
-|Work Flow||
-|Used Software||
-|User Tests||
+|[Scrum](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Scrum-Notes)||
+|[Naming Conventions]()||
+|[Functional Design]()||
+|[Technical Design]()||
+|[Code Documentation]()||
+|[Work Flow]()||
+|[Used Software]()||
+|[User Tests]()||

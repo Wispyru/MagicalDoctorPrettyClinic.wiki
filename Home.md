@@ -9,6 +9,6 @@ Here you can find all the information about our game and its development process
 |[Functional Design]()||
 |[Technical Design]()||
 |[Code Documentation]()||
-|[Work Flow]()||
+|[Work Flow](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Work-Flow)||
 |[Used Software]()||
 |[User Tests](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/User-Tests)||

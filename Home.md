@@ -11,4 +11,4 @@ Here you can find all the information about our game and its development process
 |[Code Documentation]()||
 |[Work Flow]()||
 |[Used Software]()||
-|[User Tests]()||
+|[User Tests](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/User-Tests)||

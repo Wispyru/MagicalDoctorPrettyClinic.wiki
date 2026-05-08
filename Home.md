@@ -6,9 +6,9 @@ Here you can find all the information about our game and its development process
 |-----|----|
 |[Scrum](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Scrum-Notes)||
 |[Naming Conventions]()||
-|[Functional Design]()||
-|[Technical Design]()||
-|[Code Documentation]()||
+|[Functional Design](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Functional-Design)||
+|[Technical Design](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Technical-Design)||
+|[Code Documentation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Code-Documentation)||
 |[Work Flow](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Work-Flow)||
-|[Used Software]()||
+|[Used Software](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Used-Software)||
 |[User Tests](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/User-Tests)||

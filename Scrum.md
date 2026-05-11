@@ -948,9 +948,62 @@ Extra notes: ...
 </details>
 
 # Sprint Retrospective 
+<details>
+<summary> Sprint Retro 1</summary>
+```
+example text
+```
+</details>
+
+<details>
+<summary> Sprint Retro 2</summary>
+```
+example text
+```
+</details>
+
 
 # Sprint Planning 
+<details>
+<summary> Sprint Retro 1</summary>
+```
+example text
+```
+</details>
+
+<details>
+<summary> Sprint Retro 2</summary>
+```
+example text
+```
+</details>
 
 # Sprint Refinement 
+<details>
+<summary> Sprint Retro 1</summary>
+```
+example text
+```
+</details>
+
+<details>
+<summary> Sprint Retro 2</summary>
+```
+example text
+```
+</details>
 
 # Sprint Review
+<details>
+<summary> Sprint Retro 1</summary>
+```
+example text
+```
+</details>
+
+<details>
+<summary> Sprint Retro 2</summary>
+```
+example text
+```
+</details>

@@ -6,8 +6,8 @@ Here you can find all the information about our game and its development process
 |-----|----|
 |[Scrum](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Scrum)||
 |[Code Conventions]()||
-|[Git Conventions()||
-|[Art Conventions()||
+|[Git Conventions]()||
+|[Art Conventions]()||
 |[Functional Design](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Functional-Design)||
 |[Technical Design](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Technical-Design)||
 |[Code Documentation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Code-Documentation)||

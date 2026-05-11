@@ -154,110 +154,123 @@ Extra notes: ...
 
 ```
 </details>
+</details>
 
 
 ## Sprint 1
 ### Week 2
 <details>
-<summary>Day ...</summary>
+<summary>Day 23/3</summary>
 
 ```Stand-Up
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+·      Zico: the artists will make a presentation that they can send to Ramses, en deadlines for the entire team should be done today
+	(first they have a SLB meeting, so that might keep them busy)
+·      Sanne: Animation for the presentation, afterwards they will continue with the UI.   (also, SLB meeting)
+·      Charlie: focus on the presentation. After all three of them are back, they want to start with the deadlines (ook SLB-vergadering)
+·      Valerie: Retopology shall be done by the break. Afterwards she needs to work with both Zica and Charlie on separate things
+·      Kees: After Unity setup, I'm starting on my user story immediately.
+·      Elize: Setting up Unity and assigning deadlines to the Dev tasks, afterwards a quick Github check and then a start on their User story 
+	(they need to redownload a lot of things, so it might take a moment)
+·      Sepp: he wants to make a one-pager for the presentation, help where he can with setting up Unity. If possible, a start on his user story.
+·      Ruben: Sick
+
 Stand-Down
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Extra notes: ...
+·      Zico:  Logos made – SLB meeting went well, made the presentation
+·      Sanne: presentation work
+·      Charlie: character sheet front and back, then some presentation work, and a sheet for the weapons explanation.
+·      Valerie: retopology is finished, and folder structure was cleaned up
+·      Kees: attempted to make the level grid, but it did not go so well, so Sepp and Lizz took over while I watched some tutorials.
+·      Elize: GRID BUSY WITH GRID!
+·      Sepp: GRID BUSY WITH GRID! (and presentation one page)
+·      Ruben: Sick
+
+Extra notes: sleepy as fuck!
+```
+</details>
+
+<details>
+<summary>Day 25/3</summary>
+
+```Stand-Up
+·      Zico: Presentation review with all of us before sending it and then modelling while waiting for feedback.
+·      Sanne: UI-concepting, it's kind of hard to continue until we have gotten feedback.
+·      Charlie: Same deal as Zico, but they will work on the mascot
+·      Valerie: had a doctor's appointment in the middle of the day, which makes things hard.
+·      Kees: I am going to first go over my User Story with Sepp and see what progress he made, and then ofc continue with it. 
+	But after the second break I want to devote myself to updating the GitHub readme
+·      Elize: Sick
+·      Sepp: Level Grid generation.
+·      Ruben: Sick
+
+Stand-Down
+·      Zico: did not get to modelling, presentation was sent but no feedback, they took over the UI from Sanne.
+·      Sanne: went through the review the artists had gotten from teachers, environment concepting as well.
+·      Charlie: did a lot of research on mascots and made multiple concepts which have been well received by the team, 
+	but ofc we need to wait for feedback.
+·      Valerie: absent
+·      Kees: match grid works, but we got a dumbass error now!
+·      Elize: Sick
+·      Sepp: match grid works, but we got a dumbass error now!
+·      Ruben: Sick
+
+Extra notes: Rain drops falling on my head...
 
 ```
 </details>
 
 <details>
-<summary>Day ...</summary>
+<summary>Day 26/3</summary>
 
 ```Stand-Up
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+·      Zico: UI & Logo (logo will be done today they say)
+·      Sanne: environment sketching
+·      Charlie: colour variations for the character and then ask for some opinions.
+·      Valerie: at 11 exams so briefly out, for the rest they would continue with the clothing design.
+·      Kees: I could not add notes to the Readme yesterday, so I will start with that this time and after the second break help with the User Story if I can
+·      Elize: pull request review,
+·      Sepp: Visual sheet for the current user story, and hopefully if everything is good, then he can start on the next user story
+·      Ruben: Late
+
 Stand-Down
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+·      Zico: Logo ain't done yet, “needs more tweaking than expected”
+·      Sanne: colour palette research and it should be done tomorrow
+·      Charlie: final colour has been decided, the nurses’ colours are also done.
+·      Valerie: exam went well and the outfit is as good as done.
+·      Kees: worked successfully on the wiki, and the pull request was a success.
+·      Elize: finished the pull request, and now we can load turn data in the level. Can't be used yet, but it's there.
+·      Sepp: Pull request went well, now User Story 14 has been started on
+·      Ruben: now User Story 14 has been started on (minor fixes to the box collider)
+
 Extra notes: ...
+
 
 ```
 </details>
 
 <details>
-<summary>Day ...</summary>
+<summary>Day 27/3</summary>
 
 ```Stand-Up
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+·      Zico:
+·      Sanne:
+·      Charlie:
+·      Valerie:
+·      Kees:
+·      Elize:
+·      Sepp:
+·      Ruben:
+
 Stand-Down
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Extra notes: ...
+·      Zico: absent
+·      Sanne: absent
+·      Charlie: absent
+·      Valerie: absent
+·      Kees: updated the scrum page of the GitHub wiki to include more about our daily scrum.
+·      Elize: made the level data load properly, and helped Ruben with User Story fixing
+·      Sepp: Worked on dragging and swapping, which was difficult
+·      Ruben: Worked on dragging and swapping, which was difficult
 
-```
-</details>
-
-<details>
-<summary>Day ...</summary>
-
-```Stand-Up
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Stand-Down
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Extra notes: ...
+Extra notes: today was a hard day, I'll leave it at that.
 
 ```
 </details>
@@ -265,105 +278,29 @@ Extra notes: ...
 
 ### Week 3
 <details>
-<summary>Day ...</summary>
+<summary>Day 30/3</summary>
 
 ```Stand-Up
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+·      Zico: UI, logo en tokens, geen idee hoe ver ze zullen komen.
+·      Sanne: block out for the environment, might need Charlie’s help
+·      Charlie: Character mascot modelling (hoop het vandaag af te krijgen)
+·      Valerie: working from home (sick) “Ga aan de retopology van de kleding en accessoires van Character werken”
+·      Kees: going to fix a commit error for the wiki quickly (I hope) and then prepare for User Story 15 since that will overlap with the other devs.
+·      Elize: Ruben, Sepp en Lizz gaan het over de game loop hebben, en daarna,
+·      Sepp: Ruben, Sepp and Lizz are going to go over the game loop, and afterwards,
+·      Ruben: Ruben, Sepp and Lizz are going to go over the game loop, and afterwards Ruben will take a new User story that still needs to be defined.
+
 Stand-Down
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Extra notes: ...
+·      Zico: logo is done, some concepting for the tokens, but not done yet.
+·      Sanne: almost done with the patient room blockout, fluff ball rig is done, so we can start animating that
+·      Charlie: model is done, sanne rigged it and sizoc is now texturing it (they showed it as well)
+·      Valerie: sick, but they send me this: “Retopo van de jurk en enkele accessoires is klaar. De strik, vleugels en beenwarmers moeten nog gedaan worden.”
+·      Kees:
+·      Elize: you can now select and deselect now! (she is tired)
+·      Sepp: made comments for EVERYTHING!
+·      Ruben: made two user stories and made good progress.
 
-```
-</details>
-
-<details>
-<summary>Day ...</summary>
-
-```Stand-Up
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Stand-Down
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Extra notes: ...
-
-```
-</details>
-
-<details>
-<summary>Day ...</summary>
-
-```Stand-Up
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Stand-Down
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Extra notes: ...
-
-```
-</details>
-
-<details>
-<summary>Day ...</summary>
-
-```Stand-Up
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Stand-Down
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Extra notes: ...
+Extra notes: Except for me and Sanne everyone was late for some reason.
 
 ```
 </details>
@@ -371,7 +308,7 @@ Extra notes: ...
 
 ### Week 4
 <details>
-<summary>Day ...</summary>
+<summary>Day 8/4</summary>
 
 ```Stand-Up
 •	Zico: 

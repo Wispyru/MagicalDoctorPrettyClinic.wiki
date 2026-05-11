@@ -15,3 +15,5 @@ Code conventies zijn vastgestelde regels waar wij ons aan moeten houden wanneer 
 * Naam moet passen bij de functionaliteit die de functie bied
 * Functie moet een bijpassende beschrijving hebben
 * voeg altijd een summary toe (“///” zorgt ervoor dat je dat gelijk kan doen.) 
+
+### Variable conventies

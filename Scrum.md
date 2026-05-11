@@ -34,7 +34,8 @@ heb ik alleen de lead art en dev gevraagd voor standup, aangezien de rest samen 
 <details>
 <summary>Day 17/3</summary>
 
-```Stand-Up
+```
+Stand-Up
 ·      Zico:
 ·      Sanne:
 ·      Charlie:
@@ -61,7 +62,8 @@ Ik, Sepp en Ruben zijn na het gesprek in Amsterdam gaan lopen en praten over onz
 <details>
 <summary>Day 18/3</summary>
 
-```Stand-Up
+```
+Stand-Up
 ·      Zico: concepting + mood board/style board
 ·      Sanne: Concepting + mood board/style board
 ·      Charlie: Concepting + mood board/style board
@@ -93,7 +95,8 @@ De artists hebben ook hetzelfde verhaal van samen aan iets werken.
 <details>
 <summary>Day 19/3</summary>
 
-```Stand-Up
+```
+Stand-Up
 ·      Zico: helping Charlie prepare for Dutch, afterwards they will do research on the environment for the game (so hospitals and such)
 ·      Sanne: English exam early, afterwards they will finish the storyboard.
 ·      Charlie: nederlands exam in the evening, but they will continue the character work from yesterday and help the other artist when they can 
@@ -122,7 +125,8 @@ Extra notes: STEAL BALL RUN IS OUT, LET’S GO!!!!!!!
 <details>
 <summary>Day 20/3</summary>
 
-```Stand-Up
+```
+Stand-Up
 ·      Zico: concepting for the environment, so making props and environment sketches.
 	(might shoot it later and could maybe use some help with the asset list)
 ·      Sanne: Concepting for the UI and menu screen and might alter the storyboard a bit.

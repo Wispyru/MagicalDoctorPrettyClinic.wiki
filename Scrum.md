@@ -340,8 +340,6 @@ Stand-Down
 Extra notes: bit of a hectic start-up, so stand-down was kind of skipped... we had a long talk as a group with Rogier 
 and did a lot of reflecting, so from now on there will be some changes.
 
-
-
 ```
 </details>
 
@@ -370,7 +368,6 @@ Stand-Down
 ·      Ruben:
 
 Extra notes: We will work on the presentation as well today, and Sepp let us know his grandma will be passing away soon, so he might be a bit shaken up.
-
 
 ```
 </details>

@@ -162,7 +162,8 @@ Extra notes: ...
 <details>
 <summary>Day 23/3</summary>
 
-```Stand-Up
+```
+Stand-Up
 ·      Zico: the artists will make a presentation that they can send to Ramses, en deadlines for the entire team should be done today
 	(first they have a SLB meeting, so that might keep them busy)
 ·      Sanne: Animation for the presentation, afterwards they will continue with the UI.   (also, SLB meeting)
@@ -191,7 +192,8 @@ Extra notes: sleepy as fuck!
 <details>
 <summary>Day 25/3</summary>
 
-```Stand-Up
+```
+Stand-Up
 ·      Zico: Presentation review with all of us before sending it and then modelling while waiting for feedback.
 ·      Sanne: UI-concepting, it's kind of hard to continue until we have gotten feedback.
 ·      Charlie: Same deal as Zico, but they will work on the mascot
@@ -221,7 +223,8 @@ Extra notes: Rain drops falling on my head...
 <details>
 <summary>Day 26/3</summary>
 
-```Stand-Up
+```
+Stand-Up
 ·      Zico: UI & Logo (logo will be done today they say)
 ·      Sanne: environment sketching
 ·      Charlie: colour variations for the character and then ask for some opinions.
@@ -250,7 +253,8 @@ Extra notes: ...
 <details>
 <summary>Day 27/3</summary>
 
-```Stand-Up
+```
+Stand-Up
 ·      Zico:
 ·      Sanne:
 ·      Charlie:
@@ -280,7 +284,8 @@ Extra notes: today was a hard day, I'll leave it at that.
 <details>
 <summary>Day 30/3</summary>
 
-```Stand-Up
+```
+Stand-Up
 ·      Zico: UI, logo en tokens, geen idee hoe ver ze zullen komen.
 ·      Sanne: block out for the environment, might need Charlie’s help
 ·      Charlie: Character mascot modelling (hoop het vandaag af te krijgen)
@@ -310,85 +315,72 @@ Extra notes: Except for me and Sanne everyone was late for some reason.
 <details>
 <summary>Day 8/4</summary>
 
-```Stand-Up
+```
+Stand-Up
 •	Zico: 
 •	Sanne: 
 •	Charlie: 
 •	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
+•	Kees: while waiting for lead dev, I'll try and update the wiki more.
+•	Elize: going to do research on whether we can safely change our Unity scene from 3D to 2D since it will probably be better.
+•	Sepp: he will be helping the lead Dev
 •	Ruben: 
+
 Stand-Down
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
+•	Zico: made some UI and some buttons, it took some time. They helped Charlie with Substance Painter things. 
+	And they made placeholders for the buttons.
+•	Sanne: last monster is modelled and textured by Charlie, so they just need to be animated.
+•	Charlie: they finished the texturing for the syringe (they showed it) 
+	All the monsters are done as well (ik weet het, ik heb het al gezegd). 
+•	Valerie: character is done with the retopology and its all UV unwrapped. 
 •	Kees: 
-•	Elize: 
-•	Sepp: 
+•	Elize: Liz and Sepp showed their work; the grid is back now that we changed to a 2D scene. 
+•	Sepp: same as Lizz and they made a start on the presentation.
 •	Ruben: 
-Extra notes: ...
+
+Extra notes: bit of a hectic start-up, so stand-down was kind of skipped... we had a long talk as a group with Rogier 
+and did a lot of reflecting, so from now on there will be some changes.
+
+
 
 ```
 </details>
 
 <details>
-<summary>Day ...</summary>
+<summary>Day 9/4</summary>
 
-```Stand-Up
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+```
+Stand-Up
+·      Zico:
+·      Sanne: at 11 they have their exam, afterwards they will work on the presentation and potentially help another artist out
+·      Charlie: they will texture Val’s model when it's done, and they will do some modelling for the props of the room.
+·      Valerie: after the model is done, they will work on the patient designs.
+·      Kees:
+·      Elize: Sepp and Liz are working on the tile swapping.
+·      Sepp:
+·      Ruben: in a moment they have their exam afterwards
+
 Stand-Down
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Extra notes: ...
+·      Zico: UI-werk, knoppen, tegelconceptie, en examens gingen “meh”
+·      Sanne: nurse model was done, so they started on the nurse rig
+·      Charlie: only worked on the nurse, because Vals model had some problems. It is fixed now, “they hope”, and it's around 60% done
+·      Valerie: UV of the character is done, they also started with the patient character.
+·      Kees: Ruben and I made good progress and all we need to do for the presentation is make a GIF showing our work.
+·      Elize: Liz and Sepp showed how the progress is going; it's rough
+·      Sepp: Liz and Sepp showed how the progress is going; it's rough
+·      Ruben:
+
+Extra notes: We will work on the presentation as well today, and Sepp let us know his grandma will be passing away soon, so he might be a bit shaken up.
+
 
 ```
 </details>
 
 <details>
-<summary>Day ...</summary>
-
-```Stand-Up
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Stand-Down
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Extra notes: ...
+<summary>Day 10/4</summary>
 
 ```
-</details>
-
-<details>
-<summary>Day ...</summary>
-
-```Stand-Up
+Stand-Up
 •	Zico: 
 •	Sanne: 
 •	Charlie: 
@@ -406,7 +398,7 @@ Stand-Down
 •	Elize: 
 •	Sepp: 
 •	Ruben: 
-Extra notes: ...
+Extra notes: Sprint Retrospective took us a lot of time, plus some of us had to go home a bit sooner.
 
 ```
 </details>

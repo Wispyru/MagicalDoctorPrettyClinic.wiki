@@ -1,5 +1,14 @@
 
 # Daily Scrum
+<details>
+<summary> Sprint Format Notes</summary>
+```
+Each stand up is held at 9:15 giving everyone time to prepare what they want to say. And each stand down is held at 15:30 giving us time to properly write everything down, spell check and then upload it. 
+NOTE! De artist will be asked at 15:25 to prepare a short version for the note taker to use for their stand-down. They will then send this to the note taker who will add it to the stand-down ofc. This is because the artist want to make their own notes for what they did that day, but it can vary a lot so this will hopefully makes it at least easier for the developers to follow.
+If someone is sick or just not there we will simply put down “afwezig” regardless of if they where sick or busy with something else.  And each day will have its own page to make things easier to keep track of. And at the end of every week this info will be updated this online at the end of every week!!!
+```
+</details>
+
 
 ## Concepting Week
 

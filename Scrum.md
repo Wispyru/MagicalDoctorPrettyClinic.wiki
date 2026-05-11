@@ -638,133 +638,116 @@ since we had already been talking with each other for over 90 min.
 ## Sprint 3
 ### Week 8
 <details>
-<summary>Day ...</summary>
+<summary>Day 6/5</summary>
 
-```Stand-Up
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+```
+Stand-Up
+·      Zico: sick
+·      Sanne: sick
+·      Charlie: sick
+·      Valerie: sick
+·      Kees: I’m going to finish this combo system today, so help me God!
+·      Elize: fixing up many things so that they will fit the artist’s vision: startscreen, settings screen, level select screen (so UI stuff),
+	then fixing up Rubens shit en dan nieuwe to-do's toewijzen
+·      Sepp: he has his Dutch exam around 12:00 but also works on the level description.
+·      Ruben: late because of an appointment (he will be here at 10:00)
+
 Stand-Down
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+·      Zico: sick
+·      Sanne: sick
+·      Charlie: sick
+·      Valerie: sick
+·      Kees: aside from a merge conflict, the combo has been fixed
+·      Elize: finished up the UI in the artist vision with their thumbs up, and after a branch broke started reworking the level data
+·      Sepp: Dutch exam went well, almost finished with level description and will need to do some more work on LevelSelection
+·      Ruben: Dutch exam went well, illness index progress made
+
 Extra notes: ...
 
 ```
 </details>
 
 <details>
-<summary>Day ...</summary>
+<summary>Day 7/5</summary>
 
 ```Stand-Up
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+·      Zico: sick
+·      Sanne: sick
+·      Charlie: DOCUMENTATION!
+·      Valerie: sick
+·      Kees: fixing the Git error with the combo, and then Liz will tell me what is next for me
+·      Elize: continue working on the level data and preparing a task list for us that we will discuss after the first break.
+·      Sepp: fix the level selection with the new UI, and then ofc make a pull request, and afterwards implement some art if possible
+·      Ruben: continuing with the Illness index animations and
+
 Stand-Down
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Extra notes: ...
+·      Zico: zico also did a bit documentation from home
+·      Sanne: sick
+·      Charlie: got decently far with documentation
+·      Valerie: sick
+·      Kees: aside from the visual sheet, I got the combo system done and I started on the documentation again.
+·      Elize: they showed the timer visual on the game, and the rounds, so it needs to be finalized, but the base is there.
+·      Sepp: fixed the button layout for the level selection and multiple other fixes of UI
+·      Ruben: set-up of the Illness deck is done, should be done the next.
+
+Extra notes:
 
 ```
 </details>
 
 <details>
-<summary>Day ...</summary>
+<summary>Day 8/5</summary>
 
 ```Stand-Up
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+·      Zico: Style guide and documentation
+·      Sanne: Animation and making some stuff for Ruben
+·      Charlie: DOCUMENTATION!
+·      Valerie: Sick
+·      Kees: making a quick visual sheet on the combo mechanic and then work documentation so that I can pass this exam!
+·      Elize: finishing up the turn moves, and some work on the flowchart.
+·      Sepp: running a little late (but will def work with me on the documentation tips that we got from Ferron)
+·      Ruben: illness deck and fixing the problem that everything keeps disappearing, and after throwing the pause menu into the main menu.
+
 Stand-Down
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+·      Zico: same as before
+·      Sanne: same as before
+·      Charlie: same as before
+·      Valerie: sick
+·      Kees: finished the Como Pull request and started with Sepp on the Wiki formatting
+·      Elize: almost done with the Level data system, and worked on the git wiki as well.
+·      Sepp: Wiki formatting with me, and helped me with my pull request
+·      Ruben: Illness dex animation is almost done, and implemented art into the pause menu, sprites also implements, now busy with animation
+
 Extra notes: ...
 
 ```
-</details>
-
-<details>
-<summary>Day ...</summary>
-
-```Stand-Up
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Stand-Down
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Extra notes: ...
-
-```
-</details>
-
 
 ### Week 9
 <details>
-<summary>Day ...</summary>
+<summary>Day 11/5</summary>
 
-```Stand-Up
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+```
+Stand-Up
+·      Zico: working on documentation in the wiki
+·      Sanne: working on all the idle animations and attacks, etc.
+·      Charlie: working on documentation in the wiki
+·      Valerie: Sick
+·      Kees: working on documentation in the wiki
+·      Elize: working on documentation in the wiki & working on the win-lose condition
+·      Sepp: working on documentation in the wiki
+·      Ruben: working on documentation in the wiki & illness collection.
+
 Stand-Down
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
-Extra notes: ...
+·      Zico:
+·      Sanne:
+·      Charlie:
+·      Valerie:
+·      Kees:
+·      Elize:
+·      Sepp:
+·      Ruben:
+
+Extra notes: yes, I copy-pasted this, but it’s not a lie; we were all working on the documentation and GitHub Wiki at this time
 
 ```
 </details>

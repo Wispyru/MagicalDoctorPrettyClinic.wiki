@@ -731,6 +731,7 @@ Stand-Down
 Extra notes: ...
 
 ```
+</details>
 
 ### Week 9
 <details>

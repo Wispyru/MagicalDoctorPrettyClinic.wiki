@@ -1,3 +1,4 @@
+
 # Daily Scrum
 
 ## Concepting Week

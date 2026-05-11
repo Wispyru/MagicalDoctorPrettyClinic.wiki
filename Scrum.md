@@ -768,10 +768,10 @@ Stand-Down
 ·      Sanne:
 ·      Charlie:
 ·      Valerie:
-·      Kees:
-·      Elize:
-·      Sepp:
-·      Ruben:
+·      Kees: Made what you are currently lookin at (so the scrum on the wiki
+·      Elize: tried working on the win lose condition (had arough da)
+·      Sepp: Made the visual sheet for the Yokai Data and the documentation in the wiki
+·      Ruben: you can now hear the music everywhere and alter it everywhere (pause menu improvement)
 
 Extra notes: yes, I copy-pasted this, but it’s not a lie; we were all working on the documentation and GitHub Wiki at this time
 

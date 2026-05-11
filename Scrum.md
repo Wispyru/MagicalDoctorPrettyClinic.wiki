@@ -965,14 +965,14 @@ example text
 
 # Sprint Planning 
 <details>
-<summary> Sprint Retro 1</summary>
+<summary> Sprint Planning 1</summary>
 ```
 example text
 ```
 </details>
 
 <details>
-<summary> Sprint Retro 2</summary>
+<summary> Sprint PLannin 2</summary>
 ```
 example text
 ```
@@ -980,14 +980,14 @@ example text
 
 # Sprint Refinement 
 <details>
-<summary> Sprint Retro 1</summary>
+<summary> Sprint Refinement 1</summary>
 ```
 example text
 ```
 </details>
 
 <details>
-<summary> Sprint Retro 2</summary>
+<summary> Sprint Refinement 2</summary>
 ```
 example text
 ```
@@ -995,14 +995,14 @@ example text
 
 # Sprint Review
 <details>
-<summary> Sprint Retro 1</summary>
+<summary> Sprint Review 1</summary>
 ```
 example text
 ```
 </details>
 
 <details>
-<summary> Sprint Retro 2</summary>
+<summary> Sprint Review 2</summary>
 ```
 example text
 ```

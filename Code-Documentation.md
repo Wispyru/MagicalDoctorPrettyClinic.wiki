@@ -16,8 +16,8 @@ Written by Ruben
 
 | Methods | Return | Description |
 |---|---|---|
-| + `ForceReset()` | `void` | Resets the button to the beginning state |
-| + `TogglePlacement()` | `void` | Moves to target position or reverses |
+| + `Name of Method()` | `Return value can be void or IEnumerator for example` | Description |
+| + `Name of Metho()` | `Return value can be void or IEnumerator for example` | Description |
 
 ### Source
 

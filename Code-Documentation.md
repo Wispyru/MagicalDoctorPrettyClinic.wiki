@@ -19,7 +19,7 @@ Description of what this script does. For example Looks for Audio source and pla
 
 ### Usage
 
-| Methods | Return | Description | <!-- put all your functions of the script in here -->
+| Methods | Return | Description |
 |---|---|---|
 | `Name of Method()` | `Return value` | Description | <!-- return value can be void or IEnumerator for example -->
 | + `Name of Method()` | `Return value` | Description |

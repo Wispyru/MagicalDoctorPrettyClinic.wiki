@@ -16,10 +16,10 @@ Fill in with documentation about how your code works and how to use it in unity
 
 | Methods | Return | Description |
 |---|---|---|
-| + `Name of Method()` | `Return value can be void or IEnumerator for example` | Description |
-| + `Name of Method()` | `Return value can be void or IEnumerator for example` | Description |
+| `Name of Method()` | `Return value` | Description | <!-- return value can be void or IEnumerator for example -->
+| + `Name of Method()` | `Return value` | Description |
 
 ### Source
 
-More info about [Audio manager](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Audio/AudioManager.cs).
+More info about [Audio manager](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Audio/AudioManager.cs). <!-- 
 

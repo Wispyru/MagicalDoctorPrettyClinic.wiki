@@ -2,9 +2,9 @@ Fill in with documentation about how your code works and how to use it in unity
 
 
 - [Audio manager](#audio-manager) - Ruben
+- [Game data](#game-data) - Eliza
 - [Grid cascade](#grid-cascade) - Kees
-- [Game data] - Eliza
-- [Level description] - Sepp
+- [Level menu](#level-menu - Sepp
 
 
 
@@ -35,6 +35,30 @@ More info about [Audio manager](https://github.com/Wispyru/MagicalDoctorPrettyCl
 
 
 
+# Game Data
+
+> Written by Eliza 
+
+Description of what this script does. For example Looks for Audio source and plays music in the background according to the Audio mixer used. 
+
+
+<!-- drag in your gif to use it -->
+
+
+## Usage
+
+<!-- put all your functions of the script in here -->
+| Methods | Return | Description | 
+|---|---|---|
+| `Name of Method()` | `Return value` | Description | <!-- return value can be void or IEnumerator for example -->
+| + `Name of Method()` | `Return value` | Description |
+
+## Source
+
+More info about [Audio manager](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/GameplayScripts/GameData.cs). 
+<!-- Add the full link here -->
+
+
 
 
 
@@ -42,7 +66,7 @@ More info about [Audio manager](https://github.com/Wispyru/MagicalDoctorPrettyCl
 
 > Written by Kees 
 
-Description of what this script does. For example Looks for Audio source and plays music in the background according to the Audio mixer used. Also this is a random gif 
+Description of what this script does. For example Looks for Audio source and plays music in the background according to the Audio mixer used. 
 
 
 <!-- drag in your gif to use it -->
@@ -62,5 +86,26 @@ Description of what this script does. For example Looks for Audio source and pla
 ## Source
 
 More info about [Audio manager](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Grid/GridCascade.cs). 
+<!-- Add the full link here -->
+
+
+# Level Menu
+
+> Written by Sepp
+
+Description of what this script does. For example Looks for Audio source and plays music in the background according to the Audio mixer used. 
+
+
+## Usage
+
+<!-- put all your functions of the script in here -->
+| Methods | Return | Description | 
+|---|---|---|
+| `Name of Method()` | `Return value` | Description | <!-- return value can be void or IEnumerator for example -->
+| + `Name of Method()` | `Return value` | Description |
+
+## Source
+
+More info about [Audio manager](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/LevelMenu.cs). 
 <!-- Add the full link here -->
 

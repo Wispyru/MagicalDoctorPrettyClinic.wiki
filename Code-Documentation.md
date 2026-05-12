@@ -4,7 +4,7 @@ Fill in with documentation about how your code works and how to use it in unity
 - [Audio manager](#audio-manager) - Ruben
 - [Game data](#game-data) - Eliza
 - [Grid cascade](#grid-cascade) - Kees
-- [Level menu](#level-menu - Sepp
+- [Level menu](#level-menu) - Sepp
 
 
 

@@ -2,7 +2,7 @@ Fill in with documentation about how your code works and how to use it in unity
 
 
 - [Audio manager](#audio-manager) - Ruben
-- [Combo counter](#grid-cascade - Kees
+- [Combo counter](#grid-cascade) - Kees
 - [Game data] - Eliza
 - [Level description] - Sepp
 

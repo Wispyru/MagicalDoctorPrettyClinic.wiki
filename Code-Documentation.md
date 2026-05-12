@@ -86,6 +86,8 @@ Just making a lot more text to see how it looks like when you add more text to t
 |---|---|---|
 | `Name of Method()` | `Return value` | Description | <!-- return value can be void or IEnumerator for example -->
 | `Name of Method()` | `Return value` | Description |
+| `Name of Method()` | `Return value` | Description |
+| `Name of Method()` | `Return value` | Description |
 
 ## Source
 
@@ -107,6 +109,7 @@ MORE TEXT just yappin about
 | Methods | Return | Description | 
 |---|---|---|
 | `Name of Method()` | `Return value` | Description | <!-- return value can be void or IEnumerator for example -->
+| `Name of Method()` | `Return value` | Description |
 | `Name of Method()` | `Return value` | Description |
 
 ## Source

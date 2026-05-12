@@ -20,7 +20,7 @@ Description of what this script does. For example Looks for Audio source and pla
 
 
 
-### Usage
+## Usage
 
 <!-- put all your functions of the script in here -->
 | Methods | Return | Description | 
@@ -28,7 +28,7 @@ Description of what this script does. For example Looks for Audio source and pla
 | `Name of Method()` | `Return value` | Description | <!-- return value can be void or IEnumerator for example -->
 | + `Name of Method()` | `Return value` | Description |
 
-### Source
+## Source
 
 More info about [Audio manager](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Audio/AudioManager.cs). 
 <!-- Add the full link here -->
@@ -51,7 +51,7 @@ Description of what this script does. For example Looks for Audio source and pla
 
 
 
-### Usage
+## Usage
 
 <!-- put all your functions of the script in here -->
 | Methods | Return | Description | 
@@ -59,7 +59,7 @@ Description of what this script does. For example Looks for Audio source and pla
 | `Name of Method()` | `Return value` | Description | <!-- return value can be void or IEnumerator for example -->
 | + `Name of Method()` | `Return value` | Description |
 
-### Source
+## Source
 
 More info about [Audio manager](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Grid/GridCascade.cs). 
 <!-- Add the full link here -->

@@ -21,5 +21,6 @@ Fill in with documentation about how your code works and how to use it in unity
 
 ### Source
 
-More info about [Audio manager](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Audio/AudioManager.cs). <!-- 
+More info about [Audio manager](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Audio/AudioManager.cs). 
+<!-- Add the full link here -->
 

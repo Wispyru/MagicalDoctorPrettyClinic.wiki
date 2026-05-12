@@ -21,5 +21,5 @@ Written by Ruben
 
 ### Source
 
-The [Assets/Scripts/Audio/AudioManager.cs].
+The [Script for Audio manager](Assets/Scripts/Audio/AudioManager.cs).
 

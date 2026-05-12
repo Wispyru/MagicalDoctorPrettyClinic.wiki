@@ -17,7 +17,7 @@ Written by Ruben
 | Methods | Return | Description |
 |---|---|---|
 | + `Name of Method()` | `Return value can be void or IEnumerator for example` | Description |
-| + `Name of Metho()` | `Return value can be void or IEnumerator for example` | Description |
+| + `Name of Method()` | `Return value can be void or IEnumerator for example` | Description |
 
 ### Source
 

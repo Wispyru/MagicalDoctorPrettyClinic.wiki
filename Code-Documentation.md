@@ -21,5 +21,5 @@ Written by Ruben
 
 ### Source
 
-The [script for animated buttons](animated-buttons-script).
+The [Assets/Scripts/Audio/AudioManager.cs].
 

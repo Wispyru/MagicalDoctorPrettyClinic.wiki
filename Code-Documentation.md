@@ -15,9 +15,14 @@ Fill in with documentation about how your code works and how to use it in unity
 Description of what this script does. For example Looks for Audio source and plays music in the background according to the Audio mixer used.
 
 
+![Description of gif](url-to-your.gif)
+
+<img width="800" height="403" alt="MainMenu" src="https://github.com/user-attachments/assets/a07b1170-46cc-4bef-84d0-50c54f148523" />
+
 
 
 ### Usage
+
 <!-- put all your functions of the script in here -->
 | Methods | Return | Description | 
 |---|---|---|

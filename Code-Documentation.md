@@ -91,7 +91,7 @@ Just making a lot more text to see how it looks like when you add more text to t
 
 ## Source
 
-More info about [Level Cascade](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Grid/GridCascade.cs). 
+More info about [Grid Cascade](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Grid/GridCascade.cs). 
 <!-- Add the full link here -->
 
 

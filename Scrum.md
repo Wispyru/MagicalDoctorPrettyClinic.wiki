@@ -779,17 +779,17 @@ Extra notes: yes, I copy-pasted this, but it’s not a lie; we were all working 
 </details>
 
 <details>
-<summary>Day ...</summary>
+<summary>Day 13/5</summary>
 
 ```Stand-Up
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
+•	Zico: running very late because some really bad luck with the busses.
+•	Sanne: workling on the animations and then if they are done with that they will do the documentation for said animation.
+•	Charlie: documentation for the game loop & game feel as well as ducmentation on the art style.
 •	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+•	Kees: working on the github wiki all day and also i have my dutch exam at 14:10 (hope it goes well)
+•	Elize: Absent (said they would work from home) 
+•	Sepp: Absent
+•	Ruben: Absent
 Stand-Down
 •	Zico: 
 •	Sanne: 

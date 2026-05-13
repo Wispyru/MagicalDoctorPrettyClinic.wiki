@@ -785,7 +785,7 @@ Extra notes: yes, I copy-pasted this, but it’s not a lie; we were all working 
 •	Zico: running very late because some really bad luck with the busses.
 •	Sanne: workling on the animations and then if they are done with that they will do the documentation for said animation.
 •	Charlie: documentation for the game loop & game feel as well as ducmentation on the art style.
-•	Valerie: 
+•	Valerie: documentation for the clothing models and if possible working on a second hair option for customazation.
 •	Kees: working on the github wiki all day and also i have my dutch exam at 14:10 (hope it goes well)
 •	Elize: Absent (said they would work from home) 
 •	Sepp: Absent

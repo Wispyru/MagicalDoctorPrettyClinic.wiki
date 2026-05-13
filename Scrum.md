@@ -1031,5 +1031,3 @@ Verder werd aangegeven dat iemand alvast de cijfers moet doorrekenen wanneer we 
 Er was ook een vraag over de sidekick en het hoofdpersonage, en over de onzekerheid rondom 2D vs. 3D. Advies: gebruik meer ambient occlusion voor de schaduwen, dit "geeft meer punch". De feedback bij de andere groep was dat alle animaties uitgeblokt zijn (placeholders dus).
 
 
-
-

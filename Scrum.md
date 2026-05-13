@@ -1012,7 +1012,7 @@ example text
 <details>
 <summary> Sprint Review 1</summary>
 
-Sprint Review 1 — Presentatie
+Presentatie
 We stelden onszelf allemaal goed voor.
 We begonnen met het laten zien van het prototype. Zico sprak duidelijk en legde uit dat we nog geen build hadden en waarom dat het geval was.
 Liz nam over en begon te praten over het prototypen. Ze bracht de "Illness Deck" ter sprake en liet een paar gif's zien die de game loop toonden. Ze stotterde een beetje, maar deed het over het algemeen goed.
@@ -1030,13 +1030,6 @@ Daarna ging het gesprek over de overstap van 3D naar 2D. Feedback geven was last
 Verder werd aangegeven dat iemand alvast de cijfers moet doorrekenen wanneer we met het game design bezig zijn. G. vroeg hoeveel Yokai we hadden — en we hadden ze allemaal!
 Er was ook een vraag over de sidekick en het hoofdpersonage, en over de onzekerheid rondom 2D vs. 3D. Advies: gebruik meer ambient occlusion voor de schaduwen, dit "geeft meer punch". De feedback bij de andere groep was dat alle animaties uitgeblokt zijn (placeholders dus).
 
-Sprint Review 2 — Presentatie
-Zico opende de presentatie en gaf een korte toelichting op wat we zouden laten zien.
-We toonden het XD-prototype (UI bijgewerkt, modellen toegevoegd) en de bijgewerkte game-art, waaronder de patiënt en de verpleegster, en het begin van de animaties.
-Liz nam over en lichtte het pauzemenu en het startscherm toe. Het level-selectiescherm werd getoond, inclusief de animaties bij het hoveren over een level. Zico verwees naar een UI-opmerking uit de vorige feedback.
-Naar aanleiding van de feedback over het ontbreken van een achtergrond in het hoofdmenu hadden we die inmiddels toegevoegd. Daarna toonden we de monsterindex.
-Liz liet de basisgameloop zien via het grid.
-Opmerking: de volgorde van de sprint planning en het grid-gedeelte was omgewisseld in de presentatie. Verder hadden we de wensen van de developers niet bijgewerkt in de sprint planning — Liz lichtte dit toe aan de hand van het bestand, over hoe we animaties en polish willen implementeren.
 
 
 

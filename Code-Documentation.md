@@ -396,7 +396,7 @@ More info about [Yokai Data](https://github.com/Wispyru/MagicalDoctorPrettyClini
 ---
 
 # Combo System
-> Written by [author name]
+> Written by Kees
 
 When the player makes a successful match of 3 or more tiles, they earn points. If they make a second match within the combo time window, a multiplier kicks in and increases the points earned. Each additional match within the window increases the multiplier further, capped at x5. Cascading matches (chain reactions caused by tiles falling) do not increase the combo counter but do inherit the current multiplier. When the timer expires without a new player match, the multiplier resets to x1.
 

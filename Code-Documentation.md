@@ -6,6 +6,7 @@ Fill in with documentation about how your code works and how to use it in unity
 - [Grid cascade](#grid-cascade) - Kees
 - [Level menu](#level-menu) - Sepp
 - [Combo System](#combo-system) - Kees
+- [Grid Tile Swapping](#grid-tile-swapping) - Eliza & Kees
 
 
 
@@ -140,6 +141,22 @@ When the player makes a successful match of 3 or more tiles, they earn points. I
 
 - [MedicineMatch.cs](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Medicine/MedicineMatch.cs)
 - [GameUI.cs](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/GameUI.cs)
+
+
+# Grid Tile Swapping
+> Written by Eliza & Hotfixed by Kees
+
+When the player selects two adjacent tiles, Grid Tile Swapping handles the swap between them. It moves both tiles to each other's positions in both world space and the grid array, then checks if either tile is now part of a valid match. If neither tile creates a match, the swap is immediately reverted, making it as if nothing happened.
+
+## Usage
+
+| Methods | Return | Description |
+|---|---|---|
+| + `SwapTiles(Vector2Int, Vector2Int)` | `void` | Takes the grid positions of two tiles, performs the swap, checks both tiles for matches, and reverts the swap if neither tile matched. |
+| - `PerformSwap(GameObject, GameObject, Vector2Int, Vector2Int)` | `void` | Moves both tiles to each other's world position, updates their positions in the grid array, and updates their stored grid coordinates. |
+
+## Source
+More info about [Grid Tile Swapping](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Grid/GridTileSwapping.cs).
 
 
 ## Source

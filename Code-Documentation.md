@@ -5,7 +5,7 @@ Fill in with documentation about how your code works and how to use it in unity
 - [Game data](#game-data) - Eliza
 - [Grid cascade](#grid-cascade) - Kees
 - [Level menu](#level-menu) - Sepp
-- [Combo System](#combo-system) - [Kees]
+- [Combo System](#combo-system) - Kees
 
 
 
@@ -67,33 +67,26 @@ More info about [Audio manager](https://github.com/Wispyru/MagicalDoctorPrettyCl
 
 
 # Grid Cascade
+> Written by Kees
 
-> Written by Kees 
-
-Description of what this script does. For example Looks for Audio source and plays music in the background according to the Audio mixer used.
-Just making a lot more text to see how it looks like when you add more text to this and make it seem different form the rest.
-
+When a match is made and tiles are destroyed, the Grid Cascade handles everything that happens next. It shifts existing tiles down to fill the gaps, spawns new tiles at the top of each column to replace the missing ones, animates all falling tiles simultaneously, and then checks if the newly placed tiles created any new matches. If they did, the whole process repeats until no more matches are found. Player input is blocked during the entire cascade to prevent interactions while tiles are still moving.
 
 <!-- drag in your gif to use it -->
-
 <img width="800" height="403" alt="PauseMenu" src="https://github.com/user-attachments/assets/f94f904b-a45b-49e1-988c-ab1f4a767702" />
-
-
 
 ## Usage
 
-<!-- put all your functions of the script in here -->
-| Methods | Return | Description | 
+| Methods | Return | Description |
 |---|---|---|
-| `Name of Method()` | `Return value` | Description | <!-- return value can be void or IEnumerator for example -->
-| `Name of Method()` | `Return value` | Description |
-| `Name of Method()` | `Return value` | Description |
-| `Name of Method()` | `Return value` | Description |
+| + `TriggerCascade()` | `void` | Starts the full cascade sequence as a coroutine. Called after a match is destroyed. |
+| - `CascadeRoutine()` | `IEnumerator` | Handles the full cascade sequence in order: compacts columns, fills empty slots, animates the fall, then checks for new matches. Blocks player input during execution. |
+| - `CompactColumns()` | `List<(GameObject, Vector3, Vector3)>` | Shifts all existing tiles downward to fill gaps in each column. Returns a list of tiles that need to be animated along with their start and end positions. |
+| - `FillEmptySlots()` | `void` | Spawns new tiles above the grid to fill any remaining empty slots at the top of each column and adds them to the falling tiles list. |
+| - `AnimateFall()` | `IEnumerator` | Animates all falling tiles simultaneously. Each tile moves at a speed proportional to the distance it needs to travel. |
+| - `CheckCascadeMatches()` | `void` | After tiles have landed, checks every tile for new matches. If any are found, triggers another cascade. |
 
 ## Source
-
-More info about [Grid Cascade](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Grid/GridCascade.cs). 
-<!-- Add the full link here -->
+More info about [Grid Cascade](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Grid/GridCascade.cs).
 
 
 # Level Menu

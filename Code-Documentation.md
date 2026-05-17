@@ -484,9 +484,44 @@ Description to be added.
 | - `SetupIllnessButtons()` | `void` | Description |
 | - `SetupButton(Button button, IllnessData data, int index)` | `void` | Description |
 | - `SetButtonUnlocked(Button button, int index)` | `void` | Description |
-| - `SetButtonUnlocked(Button button, int index)` | `void` | Description |
-| - `SetButtonUnlocked(Button button, int index)` | `void` | Description |
+| - `SetButtonLocked(Button button)` | `void` | Description |
+| - `OnIllnessButtonClicked(int index)` | `void` | Description |
 
 
 ## Source
 More info about [Illness Dex](). <!-- needs to be pushed to main -->
+
+---
+
+# Illness Detail
+> Written by Ruben
+
+Description to be added to everything and gif
+
+## Usage
+
+| Methods | Return | Description |
+|---|---|---|
+| + `ShowDetail(IllnessData data)` | `void` | Description |
+| - `PopulatePanel(IllnessData data)` | `void` | Description |
+
+
+## Source
+More info about [Illness Ddetail](). <!-- needs to be pushed to main -->
+
+---
+
+# Illness Data
+> Written by Ruben
+
+Description to be added to everything and gif
+
+## Usage
+
+| Methods | Return | Description |
+|---|---|---|
+| + `ShowDetail(IllnessData data)` | `void` | Description |
+
+
+## Source
+More info about [Illness Ddetail](). <!-- needs to be pushed to main -->

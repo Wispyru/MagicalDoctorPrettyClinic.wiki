@@ -24,7 +24,7 @@
 - [Swap Scene](#swap-scene) - [author name]
 - [Yokai Data](#yokai-data) - [author name]
 - [Combo System](#combo-system) - Kees
-- [Illenss Dex](#illness-dex) - Ruben
+- [Illness Dex](#illness-dex) - Ruben
 - [Illness Detail](#illness-detail) - Ruben
 - [Illness Data](#illness-data) - Ruben
 - [Panel Slide Animation](#panel-slide-animation) - Ruben

@@ -19,7 +19,7 @@
 - [Star Rating](#star-rating) - [author name]
 - [Audio Manager](#audio-manager) - Ruben
 - [Volume Settings](#volume-settings) - [Ruben]
-- [Audio Clip](#audio-clip) - Ruben
+- [UI Sound](#ui-sound) - Ruben
 - [Game Data](#game-data) - Eliza
 - [Swap Scene](#swap-scene) - [author name]
 - [Yokai Data](#yokai-data) - [author name]
@@ -336,14 +336,16 @@ More info about [Star Rating](https://github.com/Wispyru/MagicalDoctorPrettyClin
 # Audio Manager
 > Written by Ruben
 
-Description to be added.
+Description to be added to everything and gif
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| `Name of Method()` | `Return value` | Description |
-| `Name of Method()` | `Return value` | Description |
+| - `SetupSingleton()` | `void` | Description |
+| - `PlayMusic()` | `void` | Description |
+| + `PlaySFX(AudioClip clip)` | `void` | Description |
+| + `PlayLockedSFX()` | `void` | Description |
 
 ## Source
 More info about [Audio Manager](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Audio/AudioManager.cs).
@@ -353,34 +355,39 @@ More info about [Audio Manager](https://github.com/Wispyru/MagicalDoctorPrettyCl
 # Volume Settings
 > Written by [author name]
 
-Description to be added.
+Description to be added to everything and gif
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| `Name of Method()` | `Return value` | Description |
-| `Name of Method()` | `Return value` | Description |
+| - `LoadVolumeNextFrame()` | `IEnumerator` | Description |
+| - `LoadVolume()` | `void` | Description |
+| + `SetMusicVolume()` | `void` | Description |
+| + `SetSFXVolume()` | `void` | Description |
+| - `ApplyVolume(string mixerParam, float volume)` | `void` | Description |
+| - `SaveVolume(string key, float volume)` | `void` | Description |
+
 
 ## Source
 More info about [Volume Settings](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Audio/VolumeSettings.cs).
 
 ---
 
-# Audio Clip
+# UI Sound
 > Written by [Ruben]
 
-Description to be added.
+Description to be added to everything and gif
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| `Name of Method()` | `Return value` | Description |
-| `Name of Method()` | `Return value` | Description |
+| + `PlayButtonSound()` | `void` | Description |
+| + `SetLocked(bool isLocked)` | `void` | Description |
 
 ## Source
-More info about [Audio Clip]().
+More info about [UI Sound](). <!-- isn't pushed to main yet -->
 
 ---
 
@@ -474,8 +481,12 @@ Description to be added.
 
 | Methods | Return | Description |
 |---|---|---|
-| `Name of Method()` | `Return value` | Description |
-| `Name of Method()` | `Return value` | Description |
+| - `SetupIllnessButtons()` | `void` | Description |
+| - `SetupButton(Button button, IllnessData data, int index)` | `void` | Description |
+| - `SetButtonUnlocked(Button button, int index)` | `void` | Description |
+| - `SetButtonUnlocked(Button button, int index)` | `void` | Description |
+| - `SetButtonUnlocked(Button button, int index)` | `void` | Description |
+
 
 ## Source
 More info about [Illness Dex](). <!-- needs to be pushed to main -->

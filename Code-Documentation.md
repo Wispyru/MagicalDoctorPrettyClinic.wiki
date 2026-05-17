@@ -514,18 +514,19 @@ More info about [Illness Ddetail](). <!-- needs to be pushed to main -->
 # Illness Data
 > Written by Ruben
 
-Description to be added to everything and gif
+Description to be added to explain how DetailPanel and IllnessDexPanel use this
 
 ## Usage
 
 <details>
-<summary>Vector3 use case</summary>
+<summary>Illness Detail</summary>
 
-![Vector3 use case](<img width="389" height="169" alt="image" src="https://github.com/user-attachments/assets/50499392-1a34-45e3-bc8b-051fdd641317" />) 
+![Illness Detail]<img width="392" height="162" alt="Schermafbeelding 2026-05-17 183320" src="https://github.com/user-attachments/assets/96502039-5970-47c7-96a2-f3e568983170" />
+
 
 
 </details>
 
 
 ## Source
-More info about [Illness Ddetail](). <!-- needs to be pushed to main -->
+More info about [Illness Detail](). <!-- needs to be pushed to main -->

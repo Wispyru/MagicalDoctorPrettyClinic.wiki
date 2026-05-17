@@ -524,8 +524,6 @@ Description to be added to explain how DetailPanel and IllnessDexPanel use this
 ![Illness Detail]
 <img width="392" height="162" alt="Schermafbeelding 2026-05-17 183320" src="https://github.com/user-attachments/assets/96502039-5970-47c7-96a2-f3e568983170" />
 
-
-
 </details>
 
 

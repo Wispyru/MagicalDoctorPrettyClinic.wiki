@@ -24,6 +24,10 @@
 - [Swap Scene](#swap-scene) - [author name]
 - [Yokai Data](#yokai-data) - [author name]
 - [Combo System](#combo-system) - Kees
+- [Illenss Dex](#illness-dex) - Ruben
+- [Illness Detail](#illness-detail) - Ruben
+- [Illness Panel Animation](#illness-panel-animation) - Ruben
+- [Illness Dex Navigation](#illness-dex-navigation) - Ruben
 
 ---
 
@@ -458,3 +462,20 @@ When the player makes a successful match of 3 or more tiles, they earn points. I
 
 - [MedicineMatch.cs](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Medicine/MedicineMatch.cs)
 - [GameUI.cs](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/GameUI.cs)
+
+---
+
+# Illness Dex
+> Written by Ruben
+
+Description to be added.
+
+## Usage
+
+| Methods | Return | Description |
+|---|---|---|
+| `Name of Method()` | `Return value` | Description |
+| `Name of Method()` | `Return value` | Description |
+
+## Source
+More info about [Illness Dex](). <!-- needs to be pushed to main -->

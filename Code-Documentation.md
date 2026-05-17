@@ -165,36 +165,25 @@ More info about [Medicine Type](https://github.com/Wispyru/MagicalDoctorPrettyCl
 # UI
 
 # Level Button Animation
-> Written by [author name]
+> Written by [Ruben]
 
-Description to be added.
+Description to be added to everything and gif
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| `Name of Method()` | `Return value` | Description |
-| `Name of Method()` | `Return value` | Description |
+| - `OnDestroy()` | `void` | Description |
+| - `RegisterHoverListeners()` | `void` | Description |
+| - `GetOrAddEventTrigger(Button button)` | `EventTrigger` | Description |
+| - `AddHoverEntry(EventTrigger trigger, Button button)` | `void` | Description |
+| - `OnButtonHovered(Button button)()` | `void` | Description |
+| - `PlayUnlockedAnimation(RectTransform rectTransform)` | `void` | Description |
+| - `PlayLockedAnimation(RectTransform rectTransform)` | `void` | Description |
+
 
 ## Source
 More info about [Level Button Animation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/LevelButtonAnimation.cs).
-
----
-
-# Delete Player Prefs
-> Written by [author name]
-
-Description to be added.
-
-## Usage
-
-| Methods | Return | Description |
-|---|---|---|
-| `Name of Method()` | `Return value` | Description |
-| `Name of Method()` | `Return value` | Description |
-
-## Source
-More info about [Delete Player Prefs](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/DeletePlayerPrefs.cs).
 
 ---
 
@@ -292,10 +281,10 @@ Description to be added to everything and gif
 
 | Methods | Return | Description |
 |---|---|---|
-| `Pause()` | `void` | Description |
-| `Resume()` | `async void` | Description |
-| `Home()` | `void` | Description |
-| `Restart()` | `void` | Description |
+| + `Pause()` | `void` | Description |
+| + `Resume()` | `async void` | Description |
+| + `Home()` | `void` | Description |
+| + `Restart()` | `void` | Description |
 
 ## Source
 More info about [Pause Menu](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/PauseMenu.cs).
@@ -305,19 +294,19 @@ More info about [Pause Menu](https://github.com/Wispyru/MagicalDoctorPrettyClini
 # Pause Menu Animation
 > Written by [Ruben]
 
-Description to be added to everything and gif
+Description to be added to everything and gif (Needs to be added to main can't link it now)
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| `Pause()` | `void` | Description |
-| `Resume()` | `async void` | Description |
-| `Home()` | `void` | Description |
-| `Restart()` | `void` | Description |
+| + `PlayIntro()` | `void` | Description |
+| + `PlayOutro()` | `async task` | Description |
+| - `FadeOverlay(float targetAlpha)` | `void` | Description |
+| - `SlidePanel(float targetY)` | `void` | Description |
 
 ## Source
-More info about [Pause Menu](). <!-- Add later to main -->
+More info about [Pause Menu Animation](). <!-- Add later to main -->
  
 ---
 

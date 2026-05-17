@@ -573,13 +573,13 @@ Description to be added to everything and gif
 ## Panel State
 
 <details>
-<summary>Illness Detail</summary>
+<summary>Panel State</summary>
 
 Illness Detail usage
 
-![Schermafbeelding]("https://github.com/user-attachments/assets/b36d22ce-ed8f-443e-8190-40f37ee8d70e")
-
+![Schermafbeelding](https://github.com/user-attachments/assets/8a8b5129-ed6c-4790-8f09-7c71203e2397)
 </details>
+
 
 ## Source
 More info about [Illness Dex Navigation](). <!-- needs to be pushed to main -->

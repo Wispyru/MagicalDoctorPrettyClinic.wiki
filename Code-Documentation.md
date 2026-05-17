@@ -26,6 +26,7 @@
 - [Combo System](#combo-system) - Kees
 - [Illenss Dex](#illness-dex) - Ruben
 - [Illness Detail](#illness-detail) - Ruben
+- [Illness Data](#illness-data) - Ruben
 - [Illness Panel Animation](#illness-panel-animation) - Ruben
 - [Illness Dex Navigation](#illness-dex-navigation) - Ruben
 
@@ -507,7 +508,7 @@ Description to be added to everything and gif
 
 
 ## Source
-More info about [Illness Ddetail](). <!-- needs to be pushed to main -->
+More info about [Illness Detail](). <!-- needs to be pushed to main -->
 
 ---
 
@@ -529,4 +530,24 @@ Illness Detail usage
 
 
 ## Source
-[Illness Detail](). <!-- needs to be pushed to main -->
+[Illness Detail]() <!-- needs to be pushed to main -->
+
+---
+
+# Panel Slide Animation
+> Written by Ruben
+
+Description to be added to everything and gif
+
+## Usage
+
+| Methods | Return | Description |
+|---|---|---|
+| - `HidePanelInstant()` | `void` | Description |
+| + `ShowPanel()` | `void` | Description |
+| + `HidePanel()` | ` async void` | Description |
+
+
+## Source
+More info about [Panel Slide Animation](). <!-- needs to be pushed to main -->
+

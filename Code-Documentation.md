@@ -518,9 +518,13 @@ Description to be added to everything and gif
 
 ## Usage
 
-| Methods | Return | Description |
-|---|---|---|
-| + `ShowDetail(IllnessData data)` | `void` | Description |
+<details>
+<summary>Vector3 use case</summary>
+
+![Vector3 use case](<img width="389" height="169" alt="image" src="https://github.com/user-attachments/assets/50499392-1a34-45e3-bc8b-051fdd641317" />) 
+
+
+</details>
 
 
 ## Source

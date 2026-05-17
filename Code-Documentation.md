@@ -551,3 +551,36 @@ Description to be added to everything and gif
 ## Source
 More info about [Panel Slide Animation](). <!-- needs to be pushed to main -->
 
+---
+
+# Illness Dex Navigation
+> Written by Ruben
+
+Description to be added to everything and gif
+
+## Usage
+
+| Methods | Return | Description |
+|---|---|---|
+| - `HideContainer()` | `void` | Description |
+| - `ShowContainer()` | `void` | Description |
+| + `OpenDex()` | `void` | Description |
+| + `OpenDetail()` | `void` | Description |
+| + `OnBackButtonClicked()` | `void` | Description |
+| - `ReturnToDex()` | `void` | Description |
+| - `CloseDex()` | `void` | Description |
+
+## Panel State
+
+<details>
+<summary>Illness Detail</summary>
+
+Illness Detail usage
+
+![Schermafbeelding]("https://github.com/user-attachments/assets/b36d22ce-ed8f-443e-8190-40f37ee8d70e")
+
+</details>
+
+## Source
+More info about [Illness Dex Navigation](). <!-- needs to be pushed to main -->
+

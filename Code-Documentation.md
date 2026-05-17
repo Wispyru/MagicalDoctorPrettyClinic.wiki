@@ -232,16 +232,15 @@ More info about [Level Menu](https://github.com/Wispyru/MagicalDoctorPrettyClini
 ---
 
 # Main Menu
-> Written by [author name]
+> Written by [Ruben]
 
-Description to be added.
+Description to be added to everything and gif (rename script)
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| `Name of Method()` | `Return value` | Description |
-| `Name of Method()` | `Return value` | Description |
+| `QuitGame()` | `void` | Description |
 
 ## Source
 More info about [Main Menu](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/MainMenu.cs).
@@ -284,16 +283,18 @@ More info about [New Level UI](https://github.com/Wispyru/MagicalDoctorPrettyCli
 ---
 
 # Pause Menu
-> Written by [author name]
+> Written by [Ruben]
 
-Description to be added.
+Description to be added to everything and gif
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| `Name of Method()` | `Return value` | Description |
-| `Name of Method()` | `Return value` | Description |
+| `Pause()` | `void` | Description |
+| `Resume()` | `async void` | Description |
+| `Home()` | `void` | Description |
+| `Restart()` | `void` | Description |
 
 ## Source
 More info about [Pause Menu](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/PauseMenu.cs).

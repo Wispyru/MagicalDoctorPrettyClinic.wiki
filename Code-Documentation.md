@@ -575,11 +575,10 @@ Description to be added to everything and gif
 <details>
 <summary>Panel State</summary>
 
-Illness Detail usage
+Panel State usage
 
-![Schermafbeelding](https://github.com/user-attachments/assets/8a8b5129-ed6c-4790-8f09-7c71203e2397)
+![Schermafbeelding](https://github.com/user-attachments/assets/4df3e7e8-825c-424e-87e4-961944f0f04b)
 </details>
-
 
 ## Source
 More info about [Illness Dex Navigation](). <!-- needs to be pushed to main -->

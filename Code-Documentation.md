@@ -11,13 +11,14 @@
 - [Delete Player Prefs](#delete-player-prefs) - [author name]
 - [Game UI](#game-ui) - [author name]
 - [Level Menu](#level-menu) - Sepp
-- [Main Menu](#main-menu) - [author name]
-- [Main Menu Animation](#main-menu-animation) - [author name]
+- [Main Menu](#main-menu) - [Ruben]
+- [Main Menu Animation](#main-menu-animation) - [Ruben]
 - [New Level UI](#new-level-ui) - [author name]
 - [Pause Menu](#pause-menu) - [author name]
 - [Star Rating](#star-rating) - [author name]
 - [Audio Manager](#audio-manager) - Ruben
 - [Volume Settings](#volume-settings) - [author name]
+- [Audio Clip](#audio-clip) - Ruben
 - [Game Data](#game-data) - Eliza
 - [Swap Scene](#swap-scene) - [author name]
 - [Yokai Data](#yokai-data) - [author name]
@@ -248,16 +249,17 @@ More info about [Main Menu](https://github.com/Wispyru/MagicalDoctorPrettyClinic
 ---
 
 # Main Menu Animation
-> Written by [author name]
+> Written by [Ruben]
 
-Description to be added.
+Description to be added to everything plus gif
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| `Name of Method()` | `Return value` | Description |
-| `Name of Method()` | `Return value` | Description |
+| - `AnimateButtonsIn()` | `async void` | Description |
+| - ` SetButtonsOffScreen()` | `void` | Description |
+| - ` DropButtonsIn()` | `async Task` | Description |
 
 ## Source
 More info about [Main Menu Animation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/MainMenuAnimation.cs).
@@ -348,6 +350,23 @@ Description to be added.
 
 ## Source
 More info about [Volume Settings](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Audio/VolumeSettings.cs).
+
+---
+
+# Audio Clip
+> Written by [Ruben]
+
+Description to be added.
+
+## Usage
+
+| Methods | Return | Description |
+|---|---|---|
+| `Name of Method()` | `Return value` | Description |
+| `Name of Method()` | `Return value` | Description |
+
+## Source
+More info about [Audio Clip]().
 
 ---
 

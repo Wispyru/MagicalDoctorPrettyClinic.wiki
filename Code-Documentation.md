@@ -14,10 +14,11 @@
 - [Main Menu](#main-menu) - [Ruben]
 - [Main Menu Animation](#main-menu-animation) - [Ruben]
 - [New Level UI](#new-level-ui) - [author name]
-- [Pause Menu](#pause-menu) - [author name]
+- [Pause Menu](#pause-menu) - [Ruben]
+- [Pause Menu Animation](#pause-menu-animation) - [Ruben]
 - [Star Rating](#star-rating) - [author name]
 - [Audio Manager](#audio-manager) - Ruben
-- [Volume Settings](#volume-settings) - [author name]
+- [Volume Settings](#volume-settings) - [Ruben]
 - [Audio Clip](#audio-clip) - Ruben
 - [Game Data](#game-data) - Eliza
 - [Swap Scene](#swap-scene) - [author name]
@@ -299,6 +300,25 @@ Description to be added to everything and gif
 ## Source
 More info about [Pause Menu](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/PauseMenu.cs).
 
+---
+
+# Pause Menu Animation
+> Written by [Ruben]
+
+Description to be added to everything and gif
+
+## Usage
+
+| Methods | Return | Description |
+|---|---|---|
+| `Pause()` | `void` | Description |
+| `Resume()` | `async void` | Description |
+| `Home()` | `void` | Description |
+| `Restart()` | `void` | Description |
+
+## Source
+More info about [Pause Menu](). <!-- Add later to main -->
+ 
 ---
 
 # Star Rating

@@ -27,7 +27,7 @@
 - [Illenss Dex](#illness-dex) - Ruben
 - [Illness Detail](#illness-detail) - Ruben
 - [Illness Data](#illness-data) - Ruben
-- [Illness Panel Animation](#illness-panel-animation) - Ruben
+- [Panel Slide Animation](#panel-slide-animation) - Ruben
 - [Illness Dex Navigation](#illness-dex-navigation) - Ruben
 
 ---

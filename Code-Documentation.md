@@ -35,7 +35,7 @@
 # Grid
 
 # Grid Generation
-> Written by Eliza
+> Written by Eliza, Sepp and Kees
 
 Grid Generation is responsible for building the entire game board at the start of a level. It creates a 2D grid of medicine tiles at the correct world positions, making sure no matches exist on the board when the game begins. It also handles spawning individual tiles during gameplay, which is used by the cascade system when new tiles need to fill empty slots after a match.
 
@@ -97,7 +97,7 @@ More info about [Grid Cascade](https://github.com/Wispyru/MagicalDoctorPrettyCli
 # Medicine
 
 # Medicine Match
-> Written by [author name]
+> Written by Eliza, Sepp and Kees
 
 Medicine Match is the core gameplay script that handles everything related to matching tiles. When a player swaps two tiles or a cascade lands new tiles, Medicine Match checks whether a valid match of 3 or more exists. If a match is found it calculates the points earned, updates the score, destroys the matched tiles and triggers a cascade. It also manages the combo system, tracking how quickly the player makes consecutive matches and applying a multiplier to the points accordingly.
 
@@ -124,7 +124,7 @@ More info about [Medicine Match](https://github.com/Wispyru/MagicalDoctorPrettyC
 ---
 
 # Medicine Data
-> Written by [author name]
+> Written by Eliza (with a small add from Kees)
 
 Medicine Data is a component attached to every tile in the game. It stores the tile's medicine type, its point value, and the sprites used to visually represent each type. When a tile is spawned its type is assigned and Medicine Data sets the correct sprite accordingly.
 
@@ -140,7 +140,7 @@ More info about [Medicine Data](https://github.com/Wispyru/MagicalDoctorPrettyCl
 ---
 
 # Medicine Select
-> Written by [author name]
+> Written by Eliza and Kees
 
 Medicine Select handles player input for individual tiles. When a player taps a tile it becomes selected and scales up slightly to give visual feedback. If the player then taps an adjacent tile the two are swapped. If the player taps the same tile again it deselects. If the player taps a non-adjacent tile the selection moves to the new tile instead. Input is blocked entirely while tiles are animating.
 
@@ -158,7 +158,7 @@ More info about [Medicine Select](https://github.com/Wispyru/MagicalDoctorPretty
 ---
 
 # Medicine Type
-> Written by [author name]
+> Written by Eliza
 
 Description to be added.
 
@@ -170,7 +170,7 @@ More info about [Medicine Type](https://github.com/Wispyru/MagicalDoctorPrettyCl
 # UI
 
 # Level Button Animation
-> Written by [Ruben]
+> Written by Ruben
 
 Description to be added to everything and gif
 
@@ -193,7 +193,7 @@ More info about [Level Button Animation](https://github.com/Wispyru/MagicalDocto
 ---
 
 # Game UI
-> Written by [author name]
+> Written by Kees
 
 Description to be added.
 
@@ -227,7 +227,7 @@ More info about [Level Menu](https://github.com/Wispyru/MagicalDoctorPrettyClini
 ---
 
 # Main Menu
-> Written by [Ruben]
+> Written by Ruben
 
 Description to be added to everything and gif (rename script)
 
@@ -243,7 +243,7 @@ More info about [Main Menu](https://github.com/Wispyru/MagicalDoctorPrettyClinic
 ---
 
 # Main Menu Animation
-> Written by [Ruben]
+> Written by Ruben
 
 Description to be added to everything plus gif
 
@@ -261,7 +261,7 @@ More info about [Main Menu Animation](https://github.com/Wispyru/MagicalDoctorPr
 ---
 
 # New Level UI
-> Written by [author name]
+> Written by Ruben
 
 Description to be added.
 
@@ -278,7 +278,7 @@ More info about [New Level UI](https://github.com/Wispyru/MagicalDoctorPrettyCli
 ---
 
 # Pause Menu
-> Written by [Ruben]
+> Written by Ruben and Kees
 
 Description to be added to everything and gif
 
@@ -297,7 +297,7 @@ More info about [Pause Menu](https://github.com/Wispyru/MagicalDoctorPrettyClini
 ---
 
 # Pause Menu Animation
-> Written by [Ruben]
+> Written by Ruben
 
 Description to be added to everything and gif (Needs to be added to main can't link it now)
 
@@ -354,7 +354,7 @@ More info about [Audio Manager](https://github.com/Wispyru/MagicalDoctorPrettyCl
 ---
 
 # Volume Settings
-> Written by [author name]
+> Written by Ruben and Kees
 
 Description to be added to everything and gif
 
@@ -376,7 +376,7 @@ More info about [Volume Settings](https://github.com/Wispyru/MagicalDoctorPretty
 ---
 
 # UI Sound
-> Written by [Ruben]
+> Written by Ruben
 
 Description to be added to everything and gif
 
@@ -410,7 +410,7 @@ More info about [Game Data](https://github.com/Wispyru/MagicalDoctorPrettyClinic
 ---
 
 # Swap Scene
-> Written by [author name]
+> Written by Eliza
 
 Description to be added.
 
@@ -427,7 +427,7 @@ More info about [Swap Scene](https://github.com/Wispyru/MagicalDoctorPrettyClini
 ---
 
 # Yokai Data
-> Written by [author name]
+> Written by Sepp
 
 Description to be added.
 

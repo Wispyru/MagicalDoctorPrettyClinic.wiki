@@ -805,17 +805,17 @@ Extra notes: ...
 </details>
 
 <details>
-<summary>Day ...</summary>
+<summary>Day 18/05</summary>
 
 ```Stand-Up
 •	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+•	Sanne: hair renderen en animation fixes so they can work on documentation right after 
+•	Charlie: documentation! (i feel that one)
+•	Valerie: Retopo finishing and some animation 
+•	Kees: first finishing up the code documentation for as far as can be today and then continue on the rest of the wiki
+•	Elize: cheking up on the flow chart, and going to work 
+•	Sepp: Tile swiping clean up, and look through the Wiki 
+•	Ruben: Making the menu's "phone ready" and adding some UI sound affects to the buttons 
 Stand-Down
 •	Zico: 
 •	Sanne: 

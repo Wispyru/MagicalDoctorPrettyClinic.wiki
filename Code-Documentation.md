@@ -16,7 +16,7 @@
 - [New Level UI](#new-level-ui) - Ruben
 - [Pause Menu](#pause-menu) - Ruben & Kees
 - [Pause Menu Animation](#pause-menu-animation) - Ruben
-- [Star Rating](#star-rating) - ???
+- [Star Rating](#star-rating) - Sepp
 - [Audio Manager](#audio-manager) - Ruben
 - [Volume Settings](#volume-settings) - Ruben & Kees
 - [UI Sound](#ui-sound) - Ruben 

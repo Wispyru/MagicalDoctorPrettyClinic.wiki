@@ -11,7 +11,6 @@
 - [Delete Player Prefs](#delete-player-prefs) - Ruben
 - [Game UI](#game-ui) - Kees
 - [Level Menu](#level-menu) - Sepp
-- [Main Menu](#main-menu) - Ruben
 - [Main Menu Animation](#main-menu-animation) - Ruben
 - [New Level UI](#new-level-ui) - Ruben
 - [Pause Menu](#pause-menu) - Ruben & Kees

@@ -1,28 +1,28 @@
 # Code Documentation
 
-- [Grid Generation](#grid-generation) - Eliza
+- [Grid Generation](#grid-generation) - Eliza, Sepp & Kees 
 - [Grid Tile Swapping](#grid-tile-swapping) - Eliza & Kees
 - [Grid Cascade](#grid-cascade) - Kees
-- [Medicine Match](#medicine-match) - [author name]
-- [Medicine Data](#medicine-data) - [author name]
-- [Medicine Select](#medicine-select) - [author name]
-- [Medicine Type](#medicine-type) - [author name]
-- [Level Button Animation](#level-button-animation) - [author name]
-- [Delete Player Prefs](#delete-player-prefs) - [author name]
-- [Game UI](#game-ui) - [author name]
+- [Medicine Match](#medicine-match) - Eliza, Sepp & Kees
+- [Medicine Data](#medicine-data) - Eliza
+- [Medicine Select](#medicine-select) - Eliza & Kees
+- [Medicine Type](#medicine-type) - Eliza
+- [Level Button Animation](#level-button-animation) - Ruben
+- [Delete Player Prefs](#delete-player-prefs) - Ruben
+- [Game UI](#game-ui) - Kees
 - [Level Menu](#level-menu) - Sepp
-- [Main Menu](#main-menu) - [Ruben]
-- [Main Menu Animation](#main-menu-animation) - [Ruben]
-- [New Level UI](#new-level-ui) - [author name]
-- [Pause Menu](#pause-menu) - [Ruben]
-- [Pause Menu Animation](#pause-menu-animation) - [Ruben]
-- [Star Rating](#star-rating) - [author name]
+- [Main Menu](#main-menu) - Ruben
+- [Main Menu Animation](#main-menu-animation) - Ruben
+- [New Level UI](#new-level-ui) - Ruben
+- [Pause Menu](#pause-menu) - Ruben & Kees
+- [Pause Menu Animation](#pause-menu-animation) - Ruben
+- [Star Rating](#star-rating) - ???
 - [Audio Manager](#audio-manager) - Ruben
-- [Volume Settings](#volume-settings) - [Ruben]
-- [UI Sound](#ui-sound) - Ruben
-- [Game Data](#game-data) - Eliza
-- [Swap Scene](#swap-scene) - [author name]
-- [Yokai Data](#yokai-data) - [author name]
+- [Volume Settings](#volume-settings) - Ruben & Kees
+- [UI Sound](#ui-sound) - Ruben 
+- [Game Data](#game-data) - Eliza & Kees
+- [Swap Scene](#swap-scene) - Eliza
+- [Yokai Data](#yokai-data) - Sepp
 - [Combo System](#combo-system) - Kees
 - [Illness Dex](#illness-dex) - Ruben
 - [Illness Detail](#illness-detail) - Ruben

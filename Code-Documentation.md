@@ -228,22 +228,6 @@ More info about [Level Menu](https://github.com/Wispyru/MagicalDoctorPrettyClini
 
 ---
 
-# Main Menu
-> Written by Ruben
-
-Description to be added to everything and gif (rename script)
-
-## Usage
-
-| Methods | Return | Description |
-|---|---|---|
-| `QuitGame()` | `void` | Description |
-
-## Source
-More info about [Main Menu](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/MainMenu.cs).
-
----
-
 # Main Menu Animation
 > Written by Ruben
 
@@ -260,7 +244,8 @@ Description to be added to everything plus gif
 | - ` DropButtonsIn()` | `async Task` | Description |
 
 ## Source
-More info about [Main Menu Animation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/MainMenuAnimation.cs).
+[Main Menu Animation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/MainMenuAnimation.cs).
+[Quit Game](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/MainMenu.cs).
 
 ---
 

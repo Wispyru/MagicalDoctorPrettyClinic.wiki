@@ -818,13 +818,13 @@ Extra notes: ...
 •	Ruben: Making the menu's "phone ready" and adding some UI sound affects to the buttons 
 Stand-Down
 •	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+•	Sanne: added the nurse animations to github
+•	Charlie: documentation!!!! (going well)
+•	Valerie: had to go to the doctor for a emergency (did not get much done ofc)
+•	Kees: updated the documentation and will add the visual sheets tonight, and tomorrow morning fix the tile swapping bugs 
+•	Elize: win lose condition is almost done (its just missing animatios)
+•	Sepp: busy with the swiping it works now but it needs to be made visual (will do it tomorrow)
+•	Ruben: Illness deck branch has been pushed! and tomorrow will be spend on documentation
 Extra notes: ...
 
 ```

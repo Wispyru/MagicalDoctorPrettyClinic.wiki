@@ -39,7 +39,8 @@
 
 Grid Generation is responsible for building the entire game board at the start of a level. It creates a 2D grid of medicine tiles at the correct world positions, making sure no matches exist on the board when the game begins. It also handles spawning individual tiles during gameplay, which is used by the cascade system when new tiles need to fill empty slots after a match.
 
-![GridGeneration](https://github.com/user-attachments/assets/<img width="1890" height="1063" alt="Grid Generation" src="https://github.com/user-attachments/assets/237bfcd3-e3ba-4387-b0d8-d23fe366f9ea" />)
+<img width="1890" height="1063" alt="Grid Generation" src="https://github.com/user-attachments/assets/82324fe2-4326-4ea3-9676-4f35ea10069a" />
+
 ## Usage
 
 | Methods | Return | Description |
@@ -60,7 +61,6 @@ More info about [Grid Generation](https://github.com/Wispyru/MagicalDoctorPretty
 
 When the player selects two adjacent tiles, Grid Tile Swapping handles the swap between them. It moves both tiles to each other's positions in both world space and the grid array, then checks if either tile is now part of a valid match. If neither tile creates a match, the swap is immediately reverted, making it as if nothing happened.
 
-![GridTileSwapping](https://github.com/user-attachments/assets/YOUR-IMAGE-ID-HERE)
 ## Usage
 
 | Methods | Return | Description |
@@ -78,7 +78,7 @@ More info about [Grid Tile Swapping](https://github.com/Wispyru/MagicalDoctorPre
 
 When a match is made and tiles are destroyed, the Grid Cascade handles everything that happens next. It shifts existing tiles down to fill the gaps, spawns new tiles at the top of each column to replace the missing ones, animates all falling tiles simultaneously, and then checks if the newly placed tiles created any new matches. If they did, the whole process repeats until no more matches are found. Player input is blocked during the entire cascade to prevent interactions while tiles are still moving.
 
-<img width="800" height="403" alt="GridCascade" src="https://github.com/user-attachments/assets/f94f904b-a45b-49e1-988c-ab1f4a767702" />
+<img width="2690" height="1863" alt="Grid Cascading" src="https://github.com/user-attachments/assets/2124bd9a-9afc-405c-82e6-906c4e9b7c14" />
 
 ## Usage
 
@@ -249,7 +249,8 @@ More info about [Main Menu](https://github.com/Wispyru/MagicalDoctorPrettyClinic
 
 Description to be added to everything plus gif
 
-![MainMenuAnimation](https://github.com/user-attachments/assets/YOUR-IMAGE-ID-HERE)
+<img width="1256" height="707" alt="Main Menu" src="https://github.com/user-attachments/assets/976b4514-54cd-47c3-9796-f5c41ddb65d0" />
+
 ## Usage
 
 | Methods | Return | Description |
@@ -443,7 +444,9 @@ More info about [Yokai Data](https://github.com/Wispyru/MagicalDoctorPrettyClini
 > Written by Kees
 
 When the player makes a successful match of 3 or more tiles, they earn points. If they make a second match within the combo time window, a multiplier kicks in and increases the points earned. Each additional match within the window increases the multiplier further, capped at x5. Cascading matches (chain reactions caused by tiles falling) do not increase the combo counter but do inherit the current multiplier. When the timer expires without a new player match, the multiplier resets to x1.
-![ComboSystem](https://github.com/user-attachments/assets/YOUR-IMAGE-ID-HERE)
+
+<img width="1223" height="936" alt="Combo System" src="https://github.com/user-attachments/assets/85e25a55-5a2f-4b9b-8f34-20c70d1631ab" />
+
 ## Usage
 
 ### MedicineMatch
@@ -585,4 +588,3 @@ Panel State usage
 
 ## Source
 More info about [Illness Dex Navigation](). <!-- needs to be pushed to main -->
-

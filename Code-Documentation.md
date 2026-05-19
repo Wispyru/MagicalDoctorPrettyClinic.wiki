@@ -452,7 +452,7 @@ When the player makes a successful match of 3 or more tiles, they earn points. I
 # Illness Dex
 > Written by Ruben
 
-Loops through all the buttons inside the Illness Dex and assigns the right sprites to each button based on whether they are unlocked or not. 
+Loops through all the buttons inside the Illness Dex and assigns the either the locked or unlocked sprites to each button based on their availability 
 
 ## Usage
 
@@ -473,14 +473,14 @@ More info about [Illness Dex](). <!-- needs to be pushed to main -->
 # Illness Detail
 > Written by Ruben
 
-Fills in the detail panel with the right sprite, description and name of all the yokai's.
+Fills in the Detail Panel with the given Illness Data and assigns the correct UI elements.
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| + `ShowDetail(IllnessData data)` | `void` | Description |
-| - `PopulatePanel(IllnessData data)` | `void` | Description |
+| + `ShowDetail(IllnessData data)` | `void` | Populates the Detail Panel with the given Illness Data. |
+| - `PopulatePanel(IllnessData data)` | `void` | Fills the panel UI elements with the illness name, description and colored sprite. |
 
 
 ## Source

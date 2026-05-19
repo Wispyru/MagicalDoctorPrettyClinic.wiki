@@ -37,7 +37,7 @@
 
 Grid Generation is responsible for building the entire game board at the start of a level. It creates a 2D grid of medicine tiles at the correct world positions, making sure no matches exist on the board when the game begins. It also handles spawning individual tiles during gameplay, which is used by the cascade system when new tiles need to fill empty slots after a match.
 
-<img width="1890" height="1063" alt="Grid Generation" src="https://github.com/user-attachments/assets/82324fe2-4326-4ea3-9676-4f35ea10069a" />
+<img height="400" alt="Grid Generation" src="https://github.com/user-attachments/assets/82324fe2-4326-4ea3-9676-4f35ea10069a" />
 
 ## Usage
 

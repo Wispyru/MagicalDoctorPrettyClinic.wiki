@@ -250,36 +250,19 @@ Makes the buttons for Main Menu move off screen and then makes them fall one by 
 
 ---
 
-# New Level UI
-> Written by Ruben
-
-Description to be added.
-
-## Usage
-
-| Methods | Return | Description |
-|---|---|---|
-| `Name of Method()` | `Return value` | Description |
-| `Name of Method()` | `Return value` | Description |
-
-## Source
-More info about [New Level UI](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/NewLevelUI.cs).
-
----
-
 # Pause Menu
 > Written by Ruben and Kees
 
-Description to be added to everything and gif
+Pauses the game when you click on it. You can either resume time, go to the Main Menu or restart the level.
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| + `Pause()` | `void` | Description |
-| + `Resume()` | `async void` | Description |
-| + `Home()` | `void` | Description |
-| + `Restart()` | `void` | Description |
+| + `Pause()` | `void` | Activates the pause menu, stops time and plays the intro animation |
+| + `Resume()` | `async void` | Plays the outro animation and resumes time |
+| + `Home()` | `void` | restores time and loads in the main menu scene |
+| + `Restart()` | `void` | restores time and reloads the current scene |
 
 ## Source
 More info about [Pause Menu](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/PauseMenu.cs).
@@ -289,16 +272,17 @@ More info about [Pause Menu](https://github.com/Wispyru/MagicalDoctorPrettyClini
 # Pause Menu Animation
 > Written by Ruben
 
-Description to be added to everything and gif (Needs to be added to main can't link it now)
+Handles the fade overlay opacity and handles the Slide in animation of Pause Menu when you click on it while awaiting the animations completion.  
+(Needs to be added to main can't link it now)
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| + `PlayIntro()` | `void` | Description |
-| + `PlayOutro()` | `async task` | Description |
-| - `FadeOverlay(float targetAlpha)` | `void` | Description |
-| - `SlidePanel(float targetY)` | `void` | Description |
+| + `PlayIntro()` | `void` | Fades the overlay in and slides the pause panel into view. |
+| + `PlayOutro()` | `async task` | Fades the overlay out and slides the Pause Menu away, Awaits Resume() so that the animation can finish. |
+| - `FadeOverlay(float targetAlpha)` | `void` | Fades the overlay to dark with the right alpha. |
+| - `SlidePanel(float targetY)` | `` | Slides the Pause Menu to the target position and returns a task so it awaits the animation to finish. |
 
 ## Source
 More info about [Pause Menu Animation](). <!-- Add later to main -->

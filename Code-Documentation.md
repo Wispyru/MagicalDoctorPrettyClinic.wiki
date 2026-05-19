@@ -177,7 +177,7 @@ it adds a shake rotation animation on locked Level Buttons. It waits until the a
 
 <img src="https://github.com/user-attachments/assets/a7276942-a902-4078-9036-54632eb07a02" width="250" />
 
->
+
 
 | Methods | Return | Description |
 |---|---|---|

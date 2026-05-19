@@ -8,7 +8,6 @@
 - [Medicine Select](#medicine-select) - Eliza & Kees
 - [Medicine Type](#medicine-type) - Eliza
 - [Level Button Animation](#level-button-animation) - Ruben
-- [Delete Player Prefs](#delete-player-prefs) - Ruben
 - [Game UI](#game-ui) - Kees
 - [Level Menu](#level-menu) - Sepp
 - [Main Menu Animation](#main-menu-animation) - Ruben

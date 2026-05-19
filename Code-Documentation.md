@@ -185,7 +185,8 @@ it adds a shake rotation animation on locked Level Buttons. It waits until the a
 | - `RegisterHoverListeners()` | `void` | Loops through all level buttons and adds a PointEnter EvenTrigger to each one |
 | - `GetOrAddEventTrigger(Button button)` | `EventTrigger` | Returns the EventTrigger on a button, adding one if it doesn't exist |
 | - `AddHoverEntry(EventTrigger trigger, Button button)` | `void` | Adds a PointEnter entry to the EventTrigger that fires OnButtonHovered |
-| - `OnButtonHovered(Button button)()` | `void` | Plays when the player hovers over a button. Checks if it the button is locked and plays the correct animation. Ignores the animation if it is already animating |
+| - `OnButtonHovered(Button button)()` | `void` | Plays when the player hovers over a button. 
+Checks if it the button is locked and plays the correct animation. Ignores the animation if it is already animating |
 | - `PlayUnlockedAnimation(RectTransform rectTransform)` | `void` | Gives the button a punch animation |
 | - `PlayLockedAnimation(RectTransform rectTransform)` | `void` | Gives the button a shake rotation animation |
 

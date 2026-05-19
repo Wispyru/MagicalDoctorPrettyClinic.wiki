@@ -185,8 +185,7 @@ it adds a shake rotation animation on locked Level Buttons. It waits until the a
 | - `RegisterHoverListeners()` | `void` | Loops through all level buttons and adds a PointEnter EvenTrigger to each one |
 | - `GetOrAddEventTrigger(Button button)` | `EventTrigger` | Returns the EventTrigger on a button, adding one if it doesn't exist |
 | - `AddHoverEntry(EventTrigger trigger, Button button)` | `void` | Adds a PointEnter entry to the EventTrigger that fires OnButtonHovered |
-| - `OnButtonHovered(Button button)()` | `void` | Plays when the player hovers over a button. 
-Checks if it the button is locked and plays the correct animation. Ignores the animation if it is already animating |
+| - `OnButtonHovered(Button button)()` | `void` | Plays when the player hovers over a button. Checks if it the button is locked and plays the correct animation. Ignores the animation if it is already animating |
 | - `PlayUnlockedAnimation(RectTransform rectTransform)` | `void` | Gives the button a punch animation |
 | - `PlayLockedAnimation(RectTransform rectTransform)` | `void` | Gives the button a shake rotation animation |
 
@@ -233,17 +232,17 @@ More info about [Level Menu](https://github.com/Wispyru/MagicalDoctorPrettyClini
 # Main Menu Animation
 > Written by Ruben
 
-Description to be added to everything plus gif
+Makes the buttons for Main Menu move off screen and then makes them fall one by one with a delay for each button dropped 
 
-<img width="1256" height="707" alt="Main Menu" src="https://github.com/user-attachments/assets/976b4514-54cd-47c3-9796-f5c41ddb65d0" />
+
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| - `AnimateButtonsIn()` | `async void` | Description |
-| - ` SetButtonsOffScreen()` | `void` | Description |
-| - ` DropButtonsIn()` | `async Task` | Description |
+| - `AnimateButtonsIn()` | `async void` | Moves all buttons off screen instantly, then drops them in one by one  |
+| - ` SetButtonsOffScreen()` | `void` | Move all the buttons to the start screen before animating |
+| - ` DropButtonsIn()` | `async Task` | Drops each buttons down with a stagger to let the animation play out |
 
 ## Source
 [Main Menu Animation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/MainMenuAnimation.cs).

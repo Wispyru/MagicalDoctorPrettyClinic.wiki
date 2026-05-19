@@ -174,7 +174,7 @@ More info about [Medicine Type](https://github.com/Wispyru/MagicalDoctorPrettyCl
 
 Description to be added to everything and gif
 
-(https://github.com/user-attachments/assets/a7276942-a902-4078-9036-54632eb07a02)
+![description](https://github.com/user-attachments/assets/a7276942-a902-4078-9036-54632eb07a02)
 
 
 

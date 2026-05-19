@@ -311,16 +311,16 @@ More info about [Star Rating](https://github.com/Wispyru/MagicalDoctorPrettyClin
 # Audio Manager
 > Written by Ruben
 
-Description to be added to everything and gif
+Assigns and plays all the Music and SFX sources across all scenes and ensures there is only one Audio Manager at a time.
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| - `SetupSingleton()` | `void` | Description |
-| - `PlayMusic()` | `void` | Description |
-| + `PlaySFX(AudioClip clip)` | `void` | Description |
-| + `PlayLockedSFX()` | `void` | Description |
+| - `SetupSingleton()` | `void` | Ensures only one Audio Manager exists across all scenes. DontDestroyOnLoad keeps it alive in all scenes and if there is a duplicate it will get destroyed.  |
+| - `PlayMusic()` | `void` | Assigns and plays the background music clip. |
+| + `PlaySFX(AudioClip clip)` | `void` | Plays any given SFX clip once through the SFX audio source. |
+| + `PlayLockedSFX()` | `void` | Plays a universal sound effect for locked buttons |
 
 ## Source
 More info about [Audio Manager](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Audio/AudioManager.cs).
@@ -330,18 +330,18 @@ More info about [Audio Manager](https://github.com/Wispyru/MagicalDoctorPrettyCl
 # Volume Settings
 > Written by Ruben and Kees
 
-Description to be added to everything and gif
+Checks for PlayerPrefs and applies them to the Music and SFX sliders along with the Audio Mixer, it will default to base volume if there aren't any PlayerPrefs. 
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| - `LoadVolumeNextFrame()` | `IEnumerator` | Description |
-| - `LoadVolume()` | `void` | Description |
-| + `SetMusicVolume()` | `void` | Description |
-| + `SetSFXVolume()` | `void` | Description |
-| - `ApplyVolume(string mixerParam, float volume)` | `void` | Description |
-| - `SaveVolume(string key, float volume)` | `void` | Description |
+| - `LoadVolumeNextFrame()` | `IEnumerator` | Wait one frame before applying volume to the Audio Mixer so it can be initialized correctly. |
+| - `LoadVolume()` | `void` | Loads saved volume values from PlayerPrefs and applies them to both sliders and the mixer. Defaults to 1 if not saved yet. |
+| + `SetMusicVolume()` | `void` | Called by the music slider OnValueChanged event in the Inspector. |
+| + `SetSFXVolume()` | `void` | Called by the SFX slider OnValueChanged event in the Inspector. |
+| - `ApplyVolume(string mixerParam, float volume)` | `void` | Converts a linear slider value to logarithmic decibels and applies it to the given Audio Mixer parameter. |
+| - `SaveVolume(string key, float volume)` | `void` | Saves a volume value to PlayerPrefs under the given key. |
 
 
 ## Source
@@ -352,14 +352,14 @@ More info about [Volume Settings](https://github.com/Wispyru/MagicalDoctorPretty
 # UI Sound
 > Written by Ruben
 
-Description to be added to everything and gif
+Plays the given SFX sound effect for locked and unlocked buttons. Can be attached to any button.
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| + `PlayButtonSound()` | `void` | Description |
-| + `SetLocked(bool isLocked)` | `void` | Description |
+| + `PlayButtonSound()` | `void` | Plays the locked or the unlocked SFX based on its availability. Can be accessed to OnClick in Inspector  |
+| + `SetLocked(bool isLocked)` | `void` | Updates the locked state from other scripts |
 
 ## Source
 More info about [UI Sound](). <!-- isn't pushed to main yet -->
@@ -452,17 +452,17 @@ When the player makes a successful match of 3 or more tiles, they earn points. I
 # Illness Dex
 > Written by Ruben
 
-Description to be added.
+Loops through all the buttons inside the Illness Dex and assigns the right sprites to each button based on whether they are unlocked or not. 
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| - `SetupIllnessButtons()` | `void` | Description |
-| - `SetupButton(Button button, IllnessData data, int index)` | `void` | Description |
-| - `SetButtonUnlocked(Button button, int index)` | `void` | Description |
-| - `SetButtonLocked(Button button)` | `void` | Description |
-| - `OnIllnessButtonClicked(int index)` | `void` | Description |
+| - `SetupIllnessButtons()` | `void` | Loops through all illness buttons and sets up their sprite and click behaviour based on whether they are unlocked. |
+| - `SetupButton(Button button, IllnessData data, int index)` | `void` | Assigns the correct sprites to the button image and registers the click listener. Locked buttons are greyed out to show that they are not available |
+| - `SetButtonUnlocked(Button button, int index)` | `void` | Enables the button and restores color tint transition and adds the click listener. |
+| - `SetButtonLocked(Button button)` | `void` | Disables the button interaction and removes the color tint transition |
+| - `OnIllnessButtonClicked(int index)` | `void` | Called when an unlocked illness button is clicked. Passes the illness data to the detail panel and tells navigation to switch panels. |
 
 
 ## Source
@@ -473,7 +473,7 @@ More info about [Illness Dex](). <!-- needs to be pushed to main -->
 # Illness Detail
 > Written by Ruben
 
-Description to be added to everything and gif
+Fills in the detail panel with the right sprite, description and name of all the yokai's.
 
 ## Usage
 
@@ -491,7 +491,7 @@ More info about [Illness Detail](). <!-- needs to be pushed to main -->
 # Illness Data
 > Written by Ruben
 
-Description to be added to explain how DetailPanel and IllnessDexPanel use this
+Stores the unlocked and locked versions of the sprites along with their names and description and whether they are unlocked or not.
 
 ## Usage
 
@@ -513,15 +513,15 @@ Illness Detail usage
 # Panel Slide Animation
 > Written by Ruben
 
-Description to be added to everything and gif
+Handels the slide in animation for the Illnes Dex and makes the transition look smooth.
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| - `HidePanelInstant()` | `void` | Description |
-| + `ShowPanel()` | `void` | Description |
-| + `HidePanel()` | ` async void` | Description |
+| - `HidePanelInstant()` | `void` | Snaps the panel off screen instantly on startup without animation. |
+| + `ShowPanel()` | `void` | Activates the panel and slides it into view. |
+| + `HidePanel()` | ` async void` |  Slides the panel off screen and deactivates it once finished. |
 
 
 ## Source
@@ -532,19 +532,19 @@ More info about [Panel Slide Animation](). <!-- needs to be pushed to main -->
 # Illness Dex Navigation
 > Written by Ruben
 
-Description to be added to everything and gif
+Illness Dex Navigation manages the order in which the Panel Slide Animations occur and interact with each other. Also makes the panels invisible but keeps them initialized for easier use.
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| - `HideContainer()` | `void` | Description |
-| - `ShowContainer()` | `void` | Description |
-| + `OpenDex()` | `void` | Description |
-| + `OpenDetail()` | `void` | Description |
-| + `OnBackButtonClicked()` | `void` | Description |
-| - `ReturnToDex()` | `void` | Description |
-| - `CloseDex()` | `void` | Description |
+| - `HideContainer()` | `void` | Makes the entire Illness Dex invisible and unclickable without deactivating the GameObject so all scripts stay initialized. |
+| - `ShowContainer()` | `void` | Makes the entire Illness Dex visible and interactable. |
+| + `OpenDex()` | `void` | Opens the illness dex and is called by the Illness Dex Button via Unity Events. |
+| + `OpenDetail()` | `void` | Opens the Detail Panel and hides the Dex Panel simultaneously. Called by IllnessDex when one of the yokai's buttons is clicked. |
+| + `OnBackButtonClicked()` | `void` | Single back button handler that checks the current state and navigates to the correct previous screen. |
+| - `ReturnToDex()` | `void` | Hides the Detail Panel and shows the Dex Panel simultaneously. |
+| - `CloseDex()` | `void` | Hides the dex panel and makes the entire container invisible again. |
 
 ## Panel State
 

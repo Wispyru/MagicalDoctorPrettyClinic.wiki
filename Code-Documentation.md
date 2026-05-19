@@ -491,7 +491,7 @@ More info about [Illness Detail](). <!-- needs to be pushed to main -->
 # Illness Data
 > Written by Ruben
 
-Stores the unlocked and locked versions of the sprites along with their names and description and whether they are unlocked or not.
+Stores all the data for the Illness Dex and gives and makes it accessible for other scripts to use 
 
 ## Usage
 
@@ -513,7 +513,7 @@ Illness Detail usage
 # Panel Slide Animation
 > Written by Ruben
 
-Handels the slide in animation for the Illnes Dex and makes the transition look smooth.
+Handels the slide in animation for the Detail Panel and Dex Panel, makes it so you can alternate between panels easily
 
 ## Usage
 
@@ -532,7 +532,7 @@ More info about [Panel Slide Animation](). <!-- needs to be pushed to main -->
 # Illness Dex Navigation
 > Written by Ruben
 
-Illness Dex Navigation manages the order in which the Panel Slide Animations occur and interact with each other. Also makes the panels invisible but keeps them initialized for easier use.
+Illness Dex Navigation manages the order in which the Panel Slide Animations occur and interact with each other. At the start of the game makes the panels invisible but keeps them initialized for easier use.
 
 ## Usage
 

@@ -177,7 +177,7 @@ Description to be added to everything and gif
 ![description](https://github.com/user-attachments/assets/a7276942-a902-4078-9036-54632eb07a02)
 
 
-<img src="https://github.com/user-attachments/assets/a7276942-a902-4078-9036-54632eb07a02" width="600" />
+<img src="https://github.com/user-attachments/assets/a7276942-a902-4078-9036-54632eb07a02" width="300" />
 
 
 

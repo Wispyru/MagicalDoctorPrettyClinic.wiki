@@ -172,10 +172,8 @@ More info about [Medicine Type](https://github.com/Wispyru/MagicalDoctorPrettyCl
 # Level Button Animation
 > Written by Ruben
 
-Description to be added to everything and gif
-
-![description](https://github.com/user-attachments/assets/a7276942-a902-4078-9036-54632eb07a02)
-
+Level Button Animation handles the hover animation of the Level Buttons. It makes use of DOTween and plays a punch animation on unlocked buttons,
+it adds a shake rotation animation on locked Level Buttons. It waits until the animation is fully played out before starting the next one.
 
 <img src="https://github.com/user-attachments/assets/a7276942-a902-4078-9036-54632eb07a02" width="250" />
 
@@ -183,13 +181,13 @@ Description to be added to everything and gif
 
 | Methods | Return | Description |
 |---|---|---|
-| - `OnDestroy()` | `void` | Description |
-| - `RegisterHoverListeners()` | `void` | Description |
-| - `GetOrAddEventTrigger(Button button)` | `EventTrigger` | Description |
-| - `AddHoverEntry(EventTrigger trigger, Button button)` | `void` | Description |
-| - `OnButtonHovered(Button button)()` | `void` | Description |
-| - `PlayUnlockedAnimation(RectTransform rectTransform)` | `void` | Description |
-| - `PlayLockedAnimation(RectTransform rectTransform)` | `void` | Description |
+| - `OnDestroy()` | `void` | Kills all active tweens when the GameObject is destroyed, to prevent OnComplete callbacks firing on destroyed objects. |
+| - `RegisterHoverListeners()` | `void` | Loops through all level buttons and adds a PointEnter EvenTrigger to each one |
+| - `GetOrAddEventTrigger(Button button)` | `EventTrigger` | Returns the EventTrigger on a button, adding one if it doesn't exist |
+| - `AddHoverEntry(EventTrigger trigger, Button button)` | `void` | Adds a PointEnter entry to the EventTrigger that fires OnButtonHovered |
+| - `OnButtonHovered(Button button)()` | `void` | Plays when the player hovers over a button. Checks if it the button is locked and plays the correct animation. Ignores the animation if it is already animating |
+| - `PlayUnlockedAnimation(RectTransform rectTransform)` | `void` | Gives the button a punch animation |
+| - `PlayLockedAnimation(RectTransform rectTransform)` | `void` | Gives the button a shake rotation animation |
 
 
 ## Source

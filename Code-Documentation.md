@@ -76,7 +76,7 @@ More info about [Grid Tile Swapping](https://github.com/Wispyru/MagicalDoctorPre
 
 When a match is made and tiles are destroyed, the Grid Cascade handles everything that happens next. It shifts existing tiles down to fill the gaps, spawns new tiles at the top of each column to replace the missing ones, animates all falling tiles simultaneously, and then checks if the newly placed tiles created any new matches. If they did, the whole process repeats until no more matches are found. Player input is blocked during the entire cascade to prevent interactions while tiles are still moving.
 
-<img height="600" alt="Grid Cascading" src="https://github.com/user-attachments/assets/2124bd9a-9afc-405c-82e6-906c4e9b7c14" />
+<img height="650" alt="Grid Cascading" src="https://github.com/user-attachments/assets/2124bd9a-9afc-405c-82e6-906c4e9b7c14" />
 
 ## Usage
 

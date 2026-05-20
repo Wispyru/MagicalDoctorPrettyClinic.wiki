@@ -1,10 +1,6 @@
 # Product Backlog
 
 
-
-## Sprint 1
-
-
 User Test [1]
 
 > Written by Sepp
@@ -40,7 +36,3 @@ As a player I want to be able to see Level Description I have beaten and the lev
 
 ---
 
-## Sprint 2
-
-
-## Sprint 3

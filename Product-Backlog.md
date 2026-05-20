@@ -34,5 +34,15 @@ User Story [4]
 
 As a player I want to be able to see Level Description I have beaten and the level I have unlocked
 
+<br> 
+<br>
+
+User Story [5]
+
+As player I would like to have music when I start the game up to get a feel for the game
+
+
+> Written by Sepp
+
 ---
 

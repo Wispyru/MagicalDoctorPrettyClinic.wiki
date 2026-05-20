@@ -1,7 +1,7 @@
 # Product Backlog
 
 
-User Test [1]
+User Story [1]
 
 > Written by Sepp
 
@@ -10,7 +10,7 @@ As player I would like to have a clear and nice looking starting screen so I can
 <br> 
 <br>
 
-User Test [2]
+User Story [2]
 
 > Written by Ruben
 
@@ -19,7 +19,7 @@ As a player I would like to have a settings screen so I can adjust different asp
 <br> 
 <br>
 
-User Test [3]
+User Story [3]
 
 > Written by Eliza
 
@@ -28,7 +28,7 @@ As player I would like to see which levels I can and cannot play so I can clearl
 <br> 
 <br>
 
-User Test [4]
+User Story [4]
 
 > Written by Sepp
 

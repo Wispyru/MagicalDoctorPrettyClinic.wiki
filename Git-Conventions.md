@@ -30,8 +30,13 @@ For developers there are two options for branch naming.
 
 
 ## Commit conventions
-it's important that your commits are quick and simple. for the summary, try to keep it between five to seven words. 
+it's important that your commits are quick and simple. 
+
+for the summary, try to keep it between five to seven words. 
 You can use as many words as you'd like in the description.
+
+<img width="455,75" height="308,25" alt="image" src="https://github.com/user-attachments/assets/f58b969b-88d1-4a8f-9881-62311a5d29d2" />
+
 
 # Pull request guide
 

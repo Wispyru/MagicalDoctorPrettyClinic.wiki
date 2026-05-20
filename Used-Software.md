@@ -9,6 +9,8 @@
 | Google Docs | Used for all meeting notes, documentation and sprint reviews | |
 | Google Slides | Used to create all presentations and sometimes for quick mock-ups | |
 
+---
+
 | Artist software | Description | Notes |
 | --- | --- | --- |
 | Blender | Used to create models, animations and scene composition | |
@@ -17,6 +19,8 @@
 | Illustrator | Used to create all UI and sheets | |
 | Clip Studio Paint | Used for illustrations and concept art | |
 | Miro | Used for moodboards and art style reviews | |
+
+---
 
 | Developer software | Description | Notes |
 | --- | --- | --- |
@@ -37,8 +41,3 @@ This is our game engine of choice. This is the one we have the most experience i
   * There could be problems for mobile development.
 - Why not Godot?
   * Nobody on the team has used this yet.
-
-| Links | Description |
-| --- | --- |
-| [Code Documentation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Code-Documentation) | The full documentation of each feature and class |
-| [Code Conventions](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Code-conventions) | The code conventions used for this project |

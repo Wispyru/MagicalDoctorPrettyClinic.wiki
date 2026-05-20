@@ -1,4 +1,4 @@
-# MagicalDoctorPrettyClinic
+# Magical Doctor - Pretty Clinic
 ## Team 10 - Proef van Bekwaamheid - Software Development - Mediacollege Amsterdam 2025-2026
 
 # Wiki Overview

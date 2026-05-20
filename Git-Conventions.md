@@ -38,3 +38,21 @@ Some examples:
 - `Added game icon`
 - `Created class summary`
 - `Changes mesh for chefs hat & updated textures for penguin eyes`
+
+# Pull request guide
+
+Pull Request
+below here you can see the pull request tab:
+
+<img width="2013" height="750" alt="image" src="https://github.com/user-attachments/assets/bbf2eb5b-3839-4d3f-b9aa-2c636c663037"/>
+
+
+There are some VERY important steps.
+above the green line you can find the branch you are merging into, and what branch will be merged into the branch you selected in the first box.
+ALWAYS open a pull request to develop.
+
+in the yellow box you will add the description of your pull request.
+for the developers it would be very handy to add all the scripts you edited by adding the path to the scripts you edited between the symbols: "\```". (E.G: ```map/another_map/script.cs```)
+Describe what you have changed and feel free to add images or videos fitting the pull request.
+
+above the red like you must assign your lead developer or lead artist depending on the nature of the pull request.

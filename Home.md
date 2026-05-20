@@ -40,7 +40,7 @@ Here you can find all the information about our game and its development process
 |-----|
 |[Notula Sprintplanning]()|
 |[Notula Sprint Refinement]()|
-|[Notula daily SCRUM]()|
+|[Notula daily SCRUM](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Notula-daily-scrum)|
 
 |Reviews and Retrospectives|
 |-----|

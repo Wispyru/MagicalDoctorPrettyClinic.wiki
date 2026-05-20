@@ -1,5 +1,7 @@
-# Welcome to the MagicalDoctorPrettyClinic wiki!
+# MagicalDoctorPrettyClinic
+## Team 10 - Proef van Bekwaamheid - Software Development - Mediacollege Amsterdam 2025-2026
 
+# Wiki Overview
 Here you can find all the information about our game and its development process that you might have been looking for.
 
 |Links|Description|
@@ -14,3 +16,7 @@ Here you can find all the information about our game and its development process
 |[Work Flow](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Work-Flow)||
 |[Used Software](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Used-Software)||
 |[User Tests](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/User-Tests)||
+
+# Project Overview
+
+Magical doctor pretty clinic is a connect 3 game where a nurse with her trusty companion, Stoffel, helps cure the illnesses of patients with all types of symptoms. These illnesses are portrayed as Yokai. These Yokai have weaknesses. The player will have to match the type of medicine the Yokai is weak to.  The points get a multiplier based on matching combos and the 2x modifier if you collected a lot of the medicine the yokai is weak to. If the point requirement is met the nurse defeats the yokai and you win the level.

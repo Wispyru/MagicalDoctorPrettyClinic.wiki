@@ -5,7 +5,7 @@
 Here you can find all the information about our game and its development process that you might have been looking for.
 
 |Links|
-||
+|-----|
 |[Work Flow](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Work-Flow)|
 |[Used Software](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Used-Software)|
 |[User Tests](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/User-Tests)|
@@ -13,18 +13,18 @@ Here you can find all the information about our game and its development process
 
 
 |Trello|
-||
+|-----|
 |[Product Backlog]()|
 |[Userstories and tasks]()|
 || 
 
 |Design|
-||
+|-----|
 |[Functional Design](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Functional-Design)|
 |[Technical Design](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Technical-Design)|
 
 |Conventions|
-||
+|-----|
 |[Code Conventions](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Code-conventions)|
 |[Git Conventions](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Git-Conventions)|
 |[Art Conventions](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Art-Conventions)|
@@ -32,12 +32,12 @@ Here you can find all the information about our game and its development process
 |[Product Build]()| 
 
 |Usertests and Feedback|
-||
+|-----|
 |[Usertests]()|
 |[Userstory Optimalisation]()|
 
 |Scrum|
-||
+|-----|
 |[Notula Sprintplanning]()|
 |[Notula Sprint Refinement]()|
 |[Notula daily SCRUM]()|

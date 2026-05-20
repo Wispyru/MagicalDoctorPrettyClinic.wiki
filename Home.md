@@ -43,6 +43,7 @@ Here you can find all the information about our game and its development process
 |Reviews and Retrospectives|
 |-----|
 |[Notula Sprint Retrospective]()|
+|[Notula Sprint Review]()|
 |[Completed Userstory HandIn]()|
 
 

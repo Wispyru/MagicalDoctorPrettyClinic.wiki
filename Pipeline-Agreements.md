@@ -22,3 +22,9 @@
 2. Make visual sheet for each feature and script you've made.
 3. Check the git conventions
 4. Add visual sheets and scripts you have edited.  [Without visual sheet, your review will not get checked]
+
+### 4. Review
+1. When feedback received, apply feedback
+2. If everything was approved, merge branch into develop.
+3. for developers: Delete the feature branch.
+4. Add documentation for your feature into the wiki

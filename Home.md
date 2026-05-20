@@ -38,8 +38,8 @@ Here you can find all the information about our game and its development process
 
 |Scrum|
 |-----|
-|[Notula Sprintplanning]()|
-|[Notula Sprint Refinement]()|
+|[Notula Sprintplanning](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Notula-Sprintplanning)|
+|[Notula Sprint Refinement](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Notula-Sprint-Refinement)|
 |[Notula daily SCRUM](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Notula-daily-scrum)|
 
 |Reviews and Retrospectives|

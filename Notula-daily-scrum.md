@@ -884,14 +884,14 @@ Extra notes: ...
 <summary>Day 20/5</summary>
 
 ```Stand-Up
-•	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+•	Zico: documentation
+•	Sanne: animation polish plus documentation
+•	Charlie: documentation
+•	Valerie: documentaion
+•	Kees: scrum page documentation based on the new changes
+•	Elize: Liz and Ruben had gotten a lot of feedback on our wiki so now they w
+•	Sepp: fixing a bug with the swiping and documentation
+•	Ruben: look at what i put down for Liz
 Stand-Down
 •	Zico: 
 •	Sanne: 
@@ -901,7 +901,7 @@ Stand-Down
 •	Elize: 
 •	Sepp: 
 •	Ruben: 
-Extra notes: ...
+Extra notes: EVERYONE IS WORKING ON DOCUMENTATION!!!!!
 
 ```
 </details>

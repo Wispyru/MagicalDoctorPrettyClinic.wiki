@@ -6,9 +6,6 @@
 * Branch naming conventions developers
 * commit conventions
 
-## Pull request
-Rules:
-
 all the words written in your branch will be lowercase. (see why in github guide)
 your branch is your branch. no one else will work on it unless permitted to.
 make sure the naming of your branch is clear and direct.
@@ -55,3 +52,5 @@ for the developers it would be very handy to add all the scripts you edited by a
 Describe what you have changed and feel free to add images or videos fitting the pull request.
 
 above the red like you must assign your lead developer or lead artist depending on the nature of the pull request.
+
+# NOTE: The lead developer will NOT look at your pull request if they do not see a visual sheet in the description.

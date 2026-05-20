@@ -1,43 +1,37 @@
 # Git Conventions
 
-1. Pull latest version of develop
-2. Make a new branch, [examples](#branch-naming)
-3. Make your commits
-4. Make a pull request
-  - Need help? [check this page](https://github.com/Team-Swamp/IceBites/wiki/Artist-git-cheatsheet)
-5. Pull newest version of develop
-  - For the new stuff that has been added
-6. Merge if pull request is approved
-  - Approving is done by the lead artist, lead developer or git master
-7. The creator of the pull request will merge it.
+## Important info:
+* Rules
+* Branch naming conventions artists
+* Branch naming conventions developers
+* commit conventions
 
----
+## Pull request
+Rules:
 
-# Branch naming
+all the words written in your branch will be lowercase. (see why in github guide)
+your branch is your branch. no one else will work on it unless permitted to.
+make sure the naming of your branch is clear and direct.
 
-Every branch name is in English and are all lower case.  
-Prefix: `art`, `feature` or `hotfix`  
-Subfix: name of asset or feature  
-Examples:
+## Branch naming conventions artists:
+For you there is not much to do in git hub other than implement your art.
 
-- `art/new-asset`
-- `feature/player-movement`
-- `hotfix/cannot-walk-trough-wall`
+the branch naming should be:
+```art/your-name-art```
 
-For readme.md updates you need to name the branch like this: `readme/patch-X`; `X` is standing for the revision of the readme files.
+## Branch naming conventions developers
+For developers there are two options for branch naming. 
 
----
+**For features:**
+```feature/feature-name```
 
-# Commit messages
+**for bugfixes:**
+```bugfix/feature-youre-fixing```
 
-Every commit is in English. It is treated as a regular sentence. The message needs to start with a verb.
 
-Some examples:
-
-- `Removed comment line`
-- `Added game icon`
-- `Created class summary`
-- `Changes mesh for chefs hat & updated textures for penguin eyes`
+## Commit conventions
+it's important that your commits are quick and simple. for the summary, try to keep it between five to seven words. 
+You can use as many words as you'd like in the description.
 
 # Pull request guide
 

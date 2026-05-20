@@ -8,7 +8,7 @@ example text
 </details>
 
 <details>
-<summary> Sprint PLannin 2</summary>
+<summary> Sprint Planning 2</summary>
 ```
 example text
 ```

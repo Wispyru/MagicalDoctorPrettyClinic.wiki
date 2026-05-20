@@ -187,6 +187,8 @@ User Story [21]
 
 As a player I want the bosses to have weaknesses and advantages based on cells their typing
 
+<br> 
+<br>
 
 User Story [22]
 

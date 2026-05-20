@@ -1,5 +1,5 @@
 # Magical Doctor - Pretty Clinic
-## Team 10 - Proef van Bekwaamheid - Software Development - Mediacollege Amsterdam 2025-2026
+> Team 10 - Proef van Bekwaamheid - Software Development - Mediacollege Amsterdam 2025-2026
 
 # Wiki Overview
 Here you can find all the information about our game and its development process that you might have been looking for.

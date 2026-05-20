@@ -38,7 +38,7 @@ You can use as many words as you'd like in the description.
 Pull Request
 below here you can see the pull request tab:
 
-<img width="2013" height="750" alt="image" src="https://github.com/user-attachments/assets/bbf2eb5b-3839-4d3f-b9aa-2c636c663037"/>
+<img width="2013" height="550" alt="image" src="https://github.com/user-attachments/assets/bbf2eb5b-3839-4d3f-b9aa-2c636c663037"/>
 
 
 There are some VERY important steps.

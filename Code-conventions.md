@@ -1,11 +1,3 @@
-## Miro document
-
-This is a document that i made myself in miro. Our miro was used so that other people in our team could easily look over everything they needed. In this Wiki i will lay it all out once more.
-
-<img width="478.5" height="677.5" alt="Code Conventions" src="https://github.com/user-attachments/assets/61f071e9-1b63-4373-9a7c-d7ae697d02f0" />
-
----
-
 ## Code conventions
 
 Code conventies zijn vastgestelde regels waar wij ons aan moeten houden wanneer wij aan het coderen zijn. Deze zijn opgedeeld in drie categorieën:

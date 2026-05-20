@@ -1,0 +1,1 @@
+# [Notula Sprintplanning](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/)

@@ -7,7 +7,6 @@ Here you can find all the information about our game and its development process
 |General|
 |-----|
 |[Used Software](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Used-Software)|
-|[Scrum](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Scrum)|
 
 
 |Trello|

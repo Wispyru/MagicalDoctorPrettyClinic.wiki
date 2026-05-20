@@ -39,10 +39,136 @@ As a player I want to be able to see Level Description I have beaten and the lev
 
 User Story [5]
 
+> Written by Sepp
+
 As player I would like to have music when I start the game up to get a feel for the game
 
+<br> 
+<br>
+
+User Story [6]
+
+> Written by Eliza
+
+As a player I would like to adjust the volume of sound effects, Music, Enemy sounds and player sounds.
+
+<br> 
+<br>
+
+User Story [7]
+
+> Written by Kees
+
+As a player i want there to be a way to lose so that winning means more.
+
+<br> 
+<br>
+
+User Story [8]
+
+> Written by Kees
+
+As a player I want there to be able to win so that the game has a feeling of successfulness.
+
+<br> 
+<br>
+
+User Story [9]
+
+> Written by Kees
+
+As a player I want there to be a scoring system on the levels i play so that I can understand how well I did.
+
+<br> 
+<br>
+
+User Story [10]
+
+> Written by Elzia
+
+As developer I would like my levels to load in without any problems so the player will have a smooth playing experience
+
+<br> 
+<br>
+
+User Story [11]
+
+> Written by Kees
+
+As a player I want there to be index on the illnesses i collect so i can learn more about the game.
+
+<br> 
+<br>
+
+User Story [12]
+
+> Written by Ruben
+
+As a player when I collect a Virus/Mental illness i would like the illness dex to be updated accordingly
+
+<br> 
+<br>
+
+User Story [13]
 
 > Written by Sepp
 
----
+
+As a Developer i want to have a grid where the player can play the match 3 game in
+
+User Story [14]
+
+> Written by Sepp
+
+as a player i want to be able to move the pieces if they are a correct match and the piece to return if it fails
+
+User Story [15]
+
+> Written by Sepp
+
+As a player i would like to be rewarded for getting matches by getting a multiplier to damage when you get a certain amount of matches per cell.
+
+User Story [16]
+
+> Written by Ruben
+
+As a player I would like to see the heart monitor of both the virus and my character to get a sense of progression
+
+User Story [17]
+
+> Written by Ruben
+
+As a player I would like to see the amounts of turns I have left so I now how many turns I have left
+
+User Story [18]
+
+> Written by Kees
+
+As a player want new cures to drop in after making a match so that I can keep making more matches.
+
+User Story [19]
+
+> Written by Kees
+
+As a player I want to be able to use captured illnesses as buffs during other levels so that the games rewards are usable.
+
+User Story [20]
+
+> Written by Kees
+
+As a player I want to be able to battle illnesses so i can beat the levels and feel triumph as I do so
+
+User Story [21]
+
+> Written by Sepp
+
+As a player I want the bosses to have weaknesses and advantages based on cells their typing
+
+User Story [22]
+
+> Written by Ruben
+
+As a player I want to see the Illnesses that I have defeated or haven't seen yet to show in a dex format where I can see more information about them.
+
+
 

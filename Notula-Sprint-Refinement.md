@@ -1,16 +1,4 @@
-
-
-# Sprint Refinement 
-<details>
-<summary> Sprint Refinement 1</summary>
-```
-example text
-```
-</details>
+# Sprint Refinement
 
 <details>
-<summary> Sprint Refinement 2</summary>
-```
-example text
-```
-</details>
+<summary>Sprint Refinement 1</summary>

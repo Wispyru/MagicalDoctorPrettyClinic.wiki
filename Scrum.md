@@ -803,32 +803,34 @@ Extra notes: ...
 
 ```
 </details>
-
 <details>
-<summary>Day 18/05</summary>
+<summary>Day ...</summary>
 
 ```Stand-Up
 •	Zico: 
-•	Sanne: hair renderen en animation fixes so they can work on documentation right after 
-•	Charlie: documentation! (i feel that one)
-•	Valerie: Retopo finishing and some animation 
-•	Kees: first finishing up the code documentation for as far as can be today and then continue on the rest of the wiki
-•	Elize: cheking up on the flow chart, and going to work 
-•	Sepp: Tile swiping clean up, and look through the Wiki 
-•	Ruben: Making the menu's "phone ready" and adding some UI sound affects to the buttons 
+•	Sanne: 
+•	Charlie: 
+•	Valerie: 
+•	Kees: 
+•	Elize: 
+•	Sepp: 
+•	Ruben: 
 Stand-Down
 •	Zico: 
-•	Sanne: added the nurse animations to github
-•	Charlie: documentation!!!! (going well)
-•	Valerie: had to go to the doctor for a emergency (did not get much done ofc)
-•	Kees: updated the documentation and will add the visual sheets tonight, and tomorrow morning fix the tile swapping bugs 
-•	Elize: win lose condition is almost done (its just missing animatios)
-•	Sepp: busy with the swiping it works now but it needs to be made visual (will do it tomorrow)
-•	Ruben: Illness deck branch has been pushed! and tomorrow will be spend on documentation
+•	Sanne: 
+•	Charlie: 
+•	Valerie:
+•	Kees: 
+•	Elize: 
+•	Sepp: 
+•	Ruben: 
 Extra notes: ...
 
 ```
 </details>
+
+
+
 
 <details>
 <summary>Day ...</summary>
@@ -859,33 +861,33 @@ Extra notes: ...
 
 ### Week 10
 <details>
-<summary>Day ...</summary>
+<summary>Day 18/05</summary>
 
 ```Stand-Up
 •	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie: 
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+•	Sanne: hair renderen en animation fixes so they can work on documentation right after 
+•	Charlie: documentation! (i feel that one)
+•	Valerie: Retopo finishing and some animation 
+•	Kees: first finishing up the code documentation for as far as can be today and then continue on the rest of the wiki
+•	Elize: cheking up on the flow chart, and going to work 
+•	Sepp: Tile swiping clean up, and look through the Wiki 
+•	Ruben: Making the menu's "phone ready" and adding some UI sound affects to the buttons 
 Stand-Down
 •	Zico: 
-•	Sanne: 
-•	Charlie: 
-•	Valerie:
-•	Kees: 
-•	Elize: 
-•	Sepp: 
-•	Ruben: 
+•	Sanne: added the nurse animations to github
+•	Charlie: documentation!!!! (going well)
+•	Valerie: had to go to the doctor for a emergency (did not get much done ofc)
+•	Kees: updated the documentation and will add the visual sheets tonight, and tomorrow morning fix the tile swapping bugs 
+•	Elize: win lose condition is almost done (its just missing animatios)
+•	Sepp: busy with the swiping it works now but it needs to be made visual (will do it tomorrow)
+•	Ruben: Illness deck branch has been pushed! and tomorrow will be spend on documentation
 Extra notes: ...
 
 ```
 </details>
 
 <details>
-<summary>Day ...</summary>
+<summary>Day 20/5</summary>
 
 ```Stand-Up
 •	Zico: 

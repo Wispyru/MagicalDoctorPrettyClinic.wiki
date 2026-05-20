@@ -1,4 +1,4 @@
-# Notula Sprint Refinement
+
 
 # Sprint Refinement 
 <details>

@@ -37,6 +37,7 @@ User Test [4]
 > Written by Sepp
 
 As a player I want to be able to see Level Description I have beaten and the level I have unlocked
+
 ---
 
 ## Sprint 2

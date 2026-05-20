@@ -113,8 +113,10 @@ User Story [13]
 
 > Written by Sepp
 
-
 As a Developer i want to have a grid where the player can play the match 3 game in
+
+<br> 
+<br>
 
 User Story [14]
 
@@ -122,11 +124,17 @@ User Story [14]
 
 as a player i want to be able to move the pieces if they are a correct match and the piece to return if it fails
 
+<br> 
+<br>
+
 User Story [15]
 
 > Written by Sepp
 
 As a player i would like to be rewarded for getting matches by getting a multiplier to damage when you get a certain amount of matches per cell.
+
+<br> 
+<br>
 
 User Story [16]
 
@@ -134,11 +142,17 @@ User Story [16]
 
 As a player I would like to see the heart monitor of both the virus and my character to get a sense of progression
 
+<br> 
+<br>
+
 User Story [17]
 
 > Written by Ruben
 
 As a player I would like to see the amounts of turns I have left so I now how many turns I have left
+
+<br> 
+<br>
 
 User Story [18]
 
@@ -146,11 +160,17 @@ User Story [18]
 
 As a player want new cures to drop in after making a match so that I can keep making more matches.
 
+<br> 
+<br>
+
 User Story [19]
 
 > Written by Kees
 
 As a player I want to be able to use captured illnesses as buffs during other levels so that the games rewards are usable.
+
+<br> 
+<br>
 
 User Story [20]
 
@@ -158,11 +178,15 @@ User Story [20]
 
 As a player I want to be able to battle illnesses so i can beat the levels and feel triumph as I do so
 
+<br> 
+<br>
+
 User Story [21]
 
 > Written by Sepp
 
 As a player I want the bosses to have weaknesses and advantages based on cells their typing
+
 
 User Story [22]
 

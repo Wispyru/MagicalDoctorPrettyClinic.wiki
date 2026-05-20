@@ -53,4 +53,4 @@ Describe what you have changed and feel free to add images or videos fitting the
 
 above the red like you must assign your lead developer or lead artist depending on the nature of the pull request.
 
-# NOTE: The lead developer will NOT look at your pull request if they do not see a visual sheet in the description.
+## NOTE: The lead developer will NOT look at your pull request if they do not see a visual sheet in the description.

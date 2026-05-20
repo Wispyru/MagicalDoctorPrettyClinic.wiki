@@ -1,4 +1,4 @@
-# Workflow
+# Git Conventions
 
 1. Pull latest version of develop
 2. Make a new branch, [examples](#branch-naming)

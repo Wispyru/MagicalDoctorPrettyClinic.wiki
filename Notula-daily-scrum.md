@@ -1,0 +1,1 @@
+# Notula daily scrum

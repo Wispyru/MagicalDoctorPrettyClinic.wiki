@@ -28,3 +28,5 @@
 2. If everything was approved, merge branch into develop.
 3. for developers: Delete the feature branch.
 4. Add documentation for your feature into the wiki
+
+## Art Agreements

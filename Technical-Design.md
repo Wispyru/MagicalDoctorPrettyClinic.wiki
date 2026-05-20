@@ -1,4 +1,4 @@
-# Code Documentation
+# Technical Design page
 
 - [Grid Generation](#grid-generation) - Eliza, Sepp & Kees 
 - [Grid Tile Swapping](#grid-tile-swapping) - Eliza & Kees

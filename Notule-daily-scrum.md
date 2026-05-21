@@ -1,4 +1,4 @@
-# Notula daily scrum
+# Notule daily scrum
 
 <details>
 <summary> Sprint Format Notes</summary>

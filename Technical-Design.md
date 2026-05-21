@@ -11,7 +11,6 @@
 - [Game UI](#game-ui) - Kees
 - [Level Menu](#level-menu) - Sepp
 - [Main Menu Animation](#main-menu-animation) - Ruben
-- [New Level UI](#new-level-ui) - Ruben
 - [Pause Menu](#pause-menu) - Ruben & Kees
 - [Pause Menu Animation](#pause-menu-animation) - Ruben
 - [Star Rating](#star-rating) - Sepp

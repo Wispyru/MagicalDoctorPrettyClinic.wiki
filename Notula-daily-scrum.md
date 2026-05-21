@@ -455,7 +455,7 @@ Extra notes: we are doing the sprint retro today, despite missing two members (s
 ```
 Stand-Up
 ·      Zico: very, very sick
-·      Sanne: continuing with the array from the nurse
+·      Sanne: continuing with the rig from the nurse
 ·      Charlie: props, textures and the room as well, so that we can start on animations
 ·      Valerie: patient models (outfit mostly) will also work with Charlie on it.
 ·      Kees: will do pair programming with Ruben.
@@ -574,7 +574,7 @@ Extra notes: happy 420!
 ```
 Stand-Up
 ·      Zico: documentation + UI (the background testing)
-·      Sanne: rig of the nurse should be done and then they will work on the ray painting
+·      Sanne: rig of the nurse should be done and then they will work on the weight painting
 ·      Charlie: they are late because of an appointment, but they would keep working in the background  
 ·      Valerie: altering the size of things because the UI size change.
 ·      Kees: 1st hour I’m spending on Dutch exam prep, afterwards I’m going to fix up our Trello after second break work sprint presentation.
@@ -748,9 +748,9 @@ Extra notes: ...
 
 ```
 Stand-Up
-·      Zico: working on documentation in the wiki
+·      Zico: working on documentation
 ·      Sanne: working on all the idle animations and attacks, etc.
-·      Charlie: working on documentation in the wiki
+·      Charlie: working on documentation
 ·      Valerie: Sick
 ·      Kees: working on documentation in the wiki
 ·      Elize: working on documentation in the wiki & working on the win-lose condition
@@ -777,7 +777,7 @@ Extra notes: yes, I copy-pasted this, but it’s not a lie; we were all working 
 
 ```Stand-Up
 •	Zico: running very late because some really bad luck with the busses.
-•	Sanne: workling on the animations and then if they are done with that they will do the documentation for said animation.
+•	Sanne: working on the animations and then if they are done with that they will do the documentation for said animation.
 •	Charlie: documentation for the game loop & game feel as well as ducmentation on the art style.
 •	Valerie: documentation for the clothing models and if possible working on a second hair option for customazation.
 •	Kees: working on the github wiki all day and also i have my dutch exam at 14:10 (hope it goes well)
@@ -859,7 +859,7 @@ Extra notes: ...
 
 ```Stand-Up
 •	Zico: 
-•	Sanne: hair renderen en animation fixes so they can work on documentation right after 
+•	Sanne: Rendering animations so they can work on documentation right after 
 •	Charlie: documentation! (i feel that one)
 •	Valerie: Retopo finishing and some animation 
 •	Kees: first finishing up the code documentation for as far as can be today and then continue on the rest of the wiki
@@ -885,7 +885,7 @@ Extra notes: ...
 
 ```Stand-Up
 •	Zico: documentation
-•	Sanne: animation polish plus documentation
+•	Sanne: documentation
 •	Charlie: documentation
 •	Valerie: documentaion
 •	Kees: scrum page documentation based on the new changes

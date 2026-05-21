@@ -191,7 +191,7 @@ it adds a shake rotation animation on locked Level Buttons. It waits until the a
 
 
 ## Source
-More info about [Level Button Animation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/LevelButtonAnimation.cs).
+More info about [Level Button Animation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/feature/level-progression/Assets/Scripts/UI/LevelButtonAnimation.cs).
 
 ---
 

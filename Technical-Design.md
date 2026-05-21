@@ -385,23 +385,6 @@ More info about [Game Data](https://github.com/Wispyru/MagicalDoctorPrettyClinic
 
 ---
 
-# Swap Scene
-> Written by Eliza
-
-Description to be added.
-
-## Usage
-
-| Methods | Return | Description |
-|---|---|---|
-| `Name of Method()` | `Return value` | Description |
-| `Name of Method()` | `Return value` | Description |
-
-## Source
-More info about [Swap Scene](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/SwapScene.cs).
-
----
-
 # Yokai Data
 > Written by Sepp
 

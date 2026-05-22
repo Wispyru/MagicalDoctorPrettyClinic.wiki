@@ -27,7 +27,7 @@ Here you can find all the information about our game and its development process
 |[Art Conventions](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Art-Conventions)|
 |[Pipeline Agreements](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Pipeline-Agreements)|
 |[Complete Codebase](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/)| 
-|[Product Build]()| 
+|[Product Build](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Build)| 
 
 |Usertests and Feedback|
 |-----|

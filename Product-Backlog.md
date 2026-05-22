@@ -309,6 +309,12 @@ User Story [21]
 
 As a player I want the bosses to have weaknesses and advantages based on cells their typing.
 
+
+**To-Do's under this user story**
+*
+* 
+* 
+
 <br> 
 <br>
 
@@ -317,6 +323,12 @@ User Story [22]
 > Written by Ruben
 
 As a player I want to see the Illnesses that I have defeated or haven't seen yet to show in a dex format where I can see more information about them.
+
+
+**To-Do's under this user story**
+*
+* 
+* 
 
 
 

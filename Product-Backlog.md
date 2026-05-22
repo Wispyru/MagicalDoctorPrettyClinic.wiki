@@ -41,9 +41,11 @@ User Story [3]
 As player I would like to see which levels I can and cannot play so I can clearly see what my level options are
 
 **To-Do's under this user story**
-*
-* 
-* 
+* [3.1] Make level dots/circle
+* [3.2] Make level screen background
+* [3.3] Locked levels have a lock on them and are tinted black.
+* [3.4] Give the levels the earned stars underneath the level button
+* [3.5] Playable levels are brighten and clickable
 
 <br> 
 <br>
@@ -56,9 +58,9 @@ As a player I want to be able to see Level Description I have beaten and the lev
 
 
 **To-Do's under this user story**
-*
-* 
-* 
+* [4.1] Level description UI
+* [4.2] Load Level Data to display the description of the level
+* [4.3] Show Players previous score and stars
 
 <br> 
 <br>
@@ -71,9 +73,8 @@ As player I would like to have music when I start the game up to get a feel for 
 
 
 **To-Do's under this user story**
-*
-* 
-* 
+* [5.1] As a player I would like to change the music volume.
+
 
 <br> 
 <br>
@@ -86,9 +87,8 @@ As a player I would like to adjust the volume of sound effects, Music, Enemy sou
 
 
 **To-Do's under this user story**
-*
-* 
-* 
+* [6.1] As a player i want SFX added to bring more life to the game
+* [6.2] As a player I would like to change the volume of all SFX so i can adjust it to my liking.
 
 <br> 
 <br>
@@ -97,28 +97,30 @@ User Story [7]
 
 > Written by Kees
 
-As a player i want there to be a way to lose so that winning means more.
+As a player i want there to be a way to lose so that winning means more
 
 
 **To-Do's under this user story**
-*
-* 
-* 
+* [7.1] As a player I want there to be a losing screen to know that I did in fact not beat the level
+* [7.2]  running out of turns script.
+* [7.3] running out of time script.
+* [7.4] apply retry bonus script. (Scrapped)
+
 
 <br> 
 <br>
 
 User Story [8]
 
-> Written by Kees
+> Written by Eliza
 
-As a player I want there to be able to win so that the game has a feeling of successfulness.
+[8] As a player I want there to be a win condition so the game gives the brain some dopamine to keep the player playing.
 
 
 **To-Do's under this user story**
-*
-* 
-* 
+* [8.1] As a player i want there to be a win screen when i beat the level
+* [8.2 As a player I want to unlock the next level when i beat have beaten the previous level
+
 
 <br> 
 <br>
@@ -131,9 +133,7 @@ As a player I want there to be a scoring system on the levels i play so that I c
 
 
 **To-Do's under this user story**
-*
-* 
-* 
+* As a player I want the score to be updated to see how well I am doing 
 
 <br> 
 <br>
@@ -146,9 +146,11 @@ As developer I would like my levels to load in without any problems so the playe
 
 
 **To-Do's under this user story**
-*
-* 
-* 
+* [10.1] Load Level background
+* [10.2] Load Level UI
+* [10.3] Load Level buttons
+* [10.5] Level data base 
+* [10.6] Load level data 
 
 <br> 
 <br>
@@ -157,13 +159,13 @@ User Story [11]
 
 > Written by Kees
 
-As a player I want there to be index on the illnesses i collect so i can learn more about the game.
+As a player I want there to be index on the Yokai's i collect so i can learn more about the game.
 
 
 **To-Do's under this user story**
-*
-* 
-* 
+* As a player I want to have an oversight of all the Yokai's in a Dex.
+* As a player I want a description of all the Yokai's 
+* as a player I want to move through the descriptions and details smoothly
 
 <br> 
 <br>

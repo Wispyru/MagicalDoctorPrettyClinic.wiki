@@ -30,6 +30,7 @@
 - [Panel Slide Animation](#panel-slide-animation) - Ruben
 - [Illness Dex Navigation](#illness-dex-navigation) - Ruben
 - [Level Data Loading](#level-data-loading) - Eliza
+- [GameplayTimer](#GameplayTimer) - Eliza
 
 ---
 

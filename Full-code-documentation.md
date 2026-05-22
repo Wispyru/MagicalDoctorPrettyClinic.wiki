@@ -521,7 +521,7 @@ When the player makes a successful match of 3 or more tiles, they earn points. I
 
 Loops through all the buttons inside the Illness Dex and assigns the either the locked or unlocked sprites to each button based on their availability 
 
-<img width="400" alt="Visual sheet IllnessDex" src="https://github.com/user-attachments/assets/7081d05d-8eee-474a-8ad0-811866641a93" />
+<img width="800" alt="Visual sheet IllnessDex" src="https://github.com/user-attachments/assets/7081d05d-8eee-474a-8ad0-811866641a93" />
 
 ## Usage
 
@@ -535,7 +535,7 @@ Loops through all the buttons inside the Illness Dex and assigns the either the 
 
 >
 
-<img width="600" src="https://github.com/user-attachments/assets/8a7ea864-5716-476f-b747-70a5e95415c5" />
+<img width="400" src="https://github.com/user-attachments/assets/8a7ea864-5716-476f-b747-70a5e95415c5" />
 
 ## Source
 More info about [Illness Dex](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/UI/IllnessDex.cs). 
@@ -596,7 +596,7 @@ Handels the slide in animation for the Detail Panel and Dex Panel, makes it so y
 | + `HidePanel()` | ` async void` |  Slides the panel off screen and deactivates it once finished. |
 
 >
-<img width="600" alt="Visualsheet_IllnessDexAnimation" src="https://github.com/user-attachments/assets/e9c2e6f1-544f-488d-9acd-b87f5f864fce" />
+<img width="800" alt="Visualsheet_IllnessDexAnimation" src="https://github.com/user-attachments/assets/e9c2e6f1-544f-488d-9acd-b87f5f864fce" />
 
 ## Source
 More info about [Panel Slide Animation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/feature/level-progression/Assets/Scripts/UI/PanelSlideAnimation.cs).

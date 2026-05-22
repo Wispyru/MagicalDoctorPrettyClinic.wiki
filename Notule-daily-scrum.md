@@ -198,7 +198,7 @@ Stand-Down
 ·      Sepp: GRID BUSY WITH GRID! (and presentation one page)
 ·      Ruben: Sick
 
-Extra notes: sleepy as fuck!
+Extra notes:...
 ```
 </details>
 
@@ -228,7 +228,7 @@ Stand-Down
 ·      Sepp: match grid works, but we got a dumbass error now!
 ·      Ruben: Sick
 
-Extra notes: Rain drops falling on my head...
+Extra notes: Rain drops falling on my head... (it was raining hard)
 
 ```
 </details>
@@ -287,7 +287,7 @@ Stand-Down
 ·      Sepp: Worked on dragging and swapping, which was difficult
 ·      Ruben: Worked on dragging and swapping, which was difficult
 
-Extra notes: today was a hard day, I'll leave it at that.
+Extra notes: today was a hard day, most of us had some outside problems going this day.
 
 ```
 </details>
@@ -620,7 +620,7 @@ Stand-Down
 •	Sepp: 
 •	Ruben: 
 Extra notes: Ruben and Lizz where at the amusement park school trip while Sepp and I worked from home, 
-but I forget to right down the notes despite us actively talking with the artists online on what we where doing.
+but I forget to right down the notes despite us actively talking with the artists online on what we where doing so that was really dumb on my part
 
 ```
 </details>

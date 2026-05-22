@@ -249,7 +249,11 @@ More info about [Level Button Animation](https://github.com/Wispyru/MagicalDocto
 # Game UI
 > Written by Kees
 
-Description to be added.
+The GameUI script is responsible for updating and displaying the in-game user interface. It manages the score displays for each medicine type, the total points counter, and the combo multiplier text.
+
+When the UI updates, the script reads the current values stored in GameData and refreshes all related text elements. The total score is calculated by adding together all medicine type scores and storing the result back into GameData.CurrentPoints.
+
+The combo display also includes a fade-out animation using DOTween. If a combo is active, the combo text becomes visible and gradually fades away after a short delay. If no combo is active, the combo text is hidden immediately.
 
 ## Usage
 

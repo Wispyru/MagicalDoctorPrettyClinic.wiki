@@ -190,7 +190,7 @@ it adds a shake rotation animation on locked Level Buttons. It waits until the a
 
 
 ## Source
-More info about [Level Button Animation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/feature/level-progression/Assets/Scripts/UI/LevelButtonAnimation.cs).
+More info about [Level Button Animation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/UI/LevelButtonAnimation.cs).
 
 ---
 
@@ -244,8 +244,8 @@ Makes the buttons for Main Menu move off screen and then makes them fall one by 
 | - ` DropButtonsIn()` | `async Task` | Drops each buttons down with a stagger to let the animation play out |
 
 ## Source
-[Main Menu Animation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/MainMenuAnimation.cs).
-[Quit Game](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/MainMenu.cs).
+[Main Menu Animation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/UI/MainMenuAnimation.cs).
+[Quit Game](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/UI/QuitGame.cs).
 
 >
 Written by Eliza [Swap Scene](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/GameplayScripts/SwapScene.cs)

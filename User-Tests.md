@@ -17,9 +17,10 @@ We test in person with the tester and one or more team members present. We have 
 
 ## User test 1
 
-> Conducted by: [lead developer name]
+> Conducted by: Eliza Voets
 
-Full user test footage: <!-- add link here -->
+[Full user test footage](https://youtu.be/E7Kg9KvfxjQ) 
+
 
 <!-- Add numbered feedback points here, for example:
 1. "Quote from tester" - description of what happened
@@ -31,13 +32,11 @@ Full user test footage: <!-- add link here -->
 # Result
 
 ## Positive Feedback
-
-<!-- Add positive points here -->
+*
 
 ## Areas for Improvement
 
 <!-- Add improvement areas here -->
 
 ## Next Steps
-
-<!-- Add next steps here -->
+* 

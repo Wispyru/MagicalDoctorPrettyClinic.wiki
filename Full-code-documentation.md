@@ -652,5 +652,9 @@ What this functionality does is take the data from the scriptable object that is
 
 This is an extremely obvious script. It's a timer.
 
+| Methods | Return | Description |
+|---|---|---|
+|+ ```Timer```|Void|A timer based on the Time.deltaTime|
+
 ### References
 * [GameplayTimer](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/GameplayScripts/GameplayTimer.cs)

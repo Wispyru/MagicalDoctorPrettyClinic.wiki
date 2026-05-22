@@ -484,9 +484,9 @@ Stores all the data for the Illness Dex and gives and makes it accessible for ot
 ## Usage
 
 <details>
-<summary>Illness Detail</summary>
+<summary>Illness Data</summary>
 
-Illness Detail usage
+Illness Data usage
 
 ![Schermafbeelding](https://github.com/user-attachments/assets/96502039-5970-47c7-96a2-f3e568983170)
 

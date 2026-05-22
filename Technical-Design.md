@@ -23,4 +23,6 @@ The fix was to stop tracking CurrentPoints independently altogether. Instead, Up
 At first, we had an issue that when you made a match at the top row, it would snap into position rather than smoothly cascade down.
 
 **How did we fix this?**
+The fix was to rework the FillEmptySlots function that we had in GridCascade, the problem was that it was newly updated medicinedata.cs had made it so that when tiles where deleted the grid would see it as 0 instead of empty.
+And in Grid Generation we needed to alter both the medicine data and the vector spawn positions, most of the changes made in GridGeneration.cs where just to keep up with the new changes made in GridCascade.cs tbh.
 ---

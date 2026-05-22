@@ -211,7 +211,7 @@ More info about [Medicine Preview](https://github.com/Wispyru/MagicalDoctorPrett
 # Medicine Type
 > Written by Eliza
 
-Description to be added.
+Medicine Type declares the types of medicine that are used for the match 3 game.
 
 ## Source
 More info about [Medicine Type](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Medicine/MedicineType.cs).
@@ -454,7 +454,7 @@ More info about [Game Data](https://github.com/Wispyru/MagicalDoctorPrettyClinic
 # Yokai Data
 > Written by Sepp
 
-Description to be added.
+Yokai Data holds the Data of the yokai.
 
 ## Source
 More info about [Yokai Data](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/YokaiData.cs).

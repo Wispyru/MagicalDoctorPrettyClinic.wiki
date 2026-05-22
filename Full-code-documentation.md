@@ -29,7 +29,7 @@
 - [Illness Data](#illness-data) - Ruben
 - [Panel Slide Animation](#panel-slide-animation) - Ruben
 - [Illness Dex Navigation](#illness-dex-navigation) - Ruben
-- [Level Data Loading]() - Eliza
+- [Level Data Loading](#level-data-loading) - Eliza
 
 ---
 
@@ -628,6 +628,10 @@ Panel State usage
 More info about [Illness Dex Navigation](). <!-- needs to be pushed to main -->
 
 # Level Data Loading
+> Written by Eliza
+
+What this functionality does is take the data from the scriptable object that is given to the script and it gives it to the level you have to play. 
+
 
 <img width="567" height="319" alt="VisualSheetLevelLoading" src="https://github.com/user-attachments/assets/10440af1-3a5e-4475-89e9-684ba53353cf" />
 

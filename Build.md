@@ -1,0 +1,1 @@
+# [Link to release page with build](https://github.com/Wispyru/MagicalDoctorPrettyClinic/releases/tag/Build)

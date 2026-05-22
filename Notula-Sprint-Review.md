@@ -2,10 +2,15 @@
 
 ---
 
+[TEAM10_tussenpresentatie_(naam).pdf](https://github.com/user-attachments/files/28149470/TEAM10_tussenpresentatie_.naam.pdf)
+
 # Sprint Review
 
 <details>
 <summary>Sprint Review 1</summary>
+
+[TEAM10_Sprint1_(naam).pdf](https://github.com/user-attachments/files/28149446/TEAM10_Sprint1_.naam.pdf)
+
 
 ## Presentatie
 We stelden onszelf allemaal goed voor.
@@ -31,6 +36,8 @@ Er was ook een vraag over de sidekick en het hoofdpersonage, en over de onzekerh
 <details>
 <summary>Sprint Review 2</summary>
 
+[TEAM10_Sprint2_(naam).pdf](https://github.com/user-attachments/files/28149458/TEAM10_Sprint2_.naam.pdf)
+
 ## Presentatie
 We started the review by informing the client that our lead developer's laptop — which had the build on it — had just crashed, meaning we were unable to show a live build. However we let them know the build should be available on another developer's laptop after the review if they had time to look at it. To compensate we showed a gameplay video, which helped soften the situation, and the client was understanding about the unfortunate circumstances.
 
@@ -53,6 +60,8 @@ Stoffel was once again well received by the client. We had forgotten to update o
 
 <details>
 <summary>Sprint Review 3</summary>
+
+[TEAM10_Sprint3_(naam).pdf](https://github.com/user-attachments/files/28149464/TEAM10_Sprint3_.naam.pdf)
 
 ## Presentatie
 This presentation was held in front of all three clients and exam teachers, making it the largest audience we had presented to. We handed out 3 phones with the build on them, and informed the audience upfront that the pause button had stopped working since the build was made, and that the back button in the settings screen was off position — though this was not consistent across all phones.

@@ -10,7 +10,9 @@ Instead of checking the whole row, we used an flood fill algorithm to check if w
 ---
 
 ## Individual score multiplied times the amount of tiles matching
+
 We had a problem where the individual scores were multiplied, as if it was seeing 5 for each tile matched.
+
 **How did we fix this?**
 The root cause was that GameData.CurrentPoints and GameData.ScorePerType were being tracked independently and getting out of sync with each other. CurrentPoints was being incremented directly in MedicineMatch with GameData.CurrentPoints += points, while ScorePerType was being updated separately — meaning the total shown in the UI did not reflect the actual sum of the individual type scores.
 
@@ -23,6 +25,8 @@ The fix was to stop tracking CurrentPoints independently altogether. Instead, Up
 At first, we had an issue that when you made a match at the top row, it would snap into position rather than smoothly cascade down.
 
 **How did we fix this?**
+
 The fix was to rework the FillEmptySlots function that we had in GridCascade, the problem was that it was newly updated medicinedata.cs had made it so that when tiles where deleted the grid would see it as 0 instead of empty.
-And in Grid Generation we needed to alter both the medicine data and the vector spawn positions, most of the changes made in GridGeneration.cs where just to keep up with the new changes made in GridCascade.cs tbh.
+And in Grid Generation we needed to alter both the medicine data and the vector spawn positions, most of the changes made in GridGeneration.cs where just to keep up with the new changes made in GridCascade.cs.
+
 ---

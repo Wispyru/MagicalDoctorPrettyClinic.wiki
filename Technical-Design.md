@@ -486,7 +486,7 @@ Stores all the data for the Illness Dex and gives and makes it accessible for ot
 <details>
 <summary>Illness Data</summary>
 
-Illness Data usage
+Illness Data holds all the information that the Detail Panel uses
 
 ![Schermafbeelding](https://github.com/user-attachments/assets/96502039-5970-47c7-96a2-f3e568983170)
 

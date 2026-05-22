@@ -264,7 +264,7 @@ More info about [Game UI](https://github.com/Wispyru/MagicalDoctorPrettyClinic/b
 ---
 
 # Level Menu
-> Written by Sepp
+> Written by Sepp & Ruben
 
 Level Menu manages the level selection interface and the level description panel. It handles setting up level buttons with locked/unlocked states based on the player's progress, displaying a description panel with level details when a level is clicked, and loading the selected level when confirmed. The panel slides in with an animation and displays the level name, minimum score, best score, and star rating visualization.
 
@@ -325,7 +325,7 @@ Pauses the game when you click on it. You can either resume time, go to the Main
 | + `Restart()` | `void` | restores time and reloads the current scene |
 
 ## Source
-More info about [Pause Menu](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/PauseMenu.cs).
+More info about [Pause Menu](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/UI/PauseMenu.cs).
 
 ---
 
@@ -345,7 +345,7 @@ Handles the fade overlay opacity and handles the Slide in animation of Pause Men
 | - `SlidePanel(float targetY)` | `` | Slides the Pause Menu to the target position and returns a task so it awaits the animation to finish. |
 
 ## Source
-More info about [Pause Menu Animation](). <!-- Add later to main -->
+More info about [Pause Menu Animation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/UI/PauseMenuAnimation.cs).
  
 ---
 
@@ -383,7 +383,7 @@ Assigns and plays all the Music and SFX sources across all scenes and ensures th
 | + `PlayLockedSFX()` | `void` | Plays a universal sound effect for locked buttons |
 
 ## Source
-More info about [Audio Manager](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Audio/AudioManager.cs).
+More info about [Audio Manager](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/Audio/AudioManager.cs).
 
 ---
 
@@ -405,7 +405,7 @@ Checks for PlayerPrefs and applies them to the Music and SFX sliders along with 
 
 
 ## Source
-More info about [Volume Settings](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Audio/VolumeSettings.cs).
+More info about [Volume Settings](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/Audio/VolumeSettings.cs).
 
 ---
 
@@ -422,7 +422,7 @@ Plays the given SFX sound effect for locked and unlocked buttons. Can be attache
 | + `SetLocked(bool isLocked)` | `void` | Updates the locked state from other scripts |
 
 ## Source
-More info about [UI Sound](). <!-- isn't pushed to main yet -->
+More info about [UI Sound](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/Audio/UISound.cs). 
 
 ---
 
@@ -486,7 +486,7 @@ When the player makes a successful match of 3 or more tiles, they earn points. I
 
 ## Usage
 
-### MedicineMatch
+### Medicine Match
 
 | Methods | Return | Description |
 |---|---|---|
@@ -501,7 +501,7 @@ When the player makes a successful match of 3 or more tiles, they earn points. I
 | - `GetLineMatches(MedicineData, MedicineType, bool)` | `HashSet\<MedicineData\>` | Collects all tiles in a horizontal or vertical line that match the target type. |
 | - `IsValid(int, int)` | `bool` | Checks whether the given grid coordinates are within bounds. |
 
-### GameUI (Combo Display)
+### Game UI (Combo Display)
 
 | Methods | Return | Description |
 |---|---|---|
@@ -536,8 +536,7 @@ Loops through all the buttons inside the Illness Dex and assigns the either the 
 
 
 ## Source
-More info about [Illness Dex](). <!-- needs to be pushed to main -->
-
+More info about [Illness Dex](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/UI/IllnessDex.cs). 
 ---
 
 # Illness Detail
@@ -554,7 +553,7 @@ Fills in the Detail Panel with the given Illness Data and assigns the correct UI
 
 
 ## Source
-More info about [Illness Detail](). <!-- needs to be pushed to main -->
+More info about [Illness Detail](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/UI/IllnessDetail.cs). 
 
 ---
 
@@ -595,7 +594,7 @@ Handels the slide in animation for the Detail Panel and Dex Panel, makes it so y
 
 
 ## Source
-More info about [Panel Slide Animation](). <!-- needs to be pushed to main -->
+More info about [Panel Slide Animation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/feature/level-progression/Assets/Scripts/UI/PanelSlideAnimation.cs).
 
 ---
 
@@ -627,7 +626,7 @@ Panel State usage
 </details>
 
 ## Source
-More info about [Illness Dex Navigation](). <!-- needs to be pushed to main -->
+More info about [Illness Dex Navigation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/UI/IllnesDexNavigation.cs).
 
 # Level Data Loading
 > Written by Eliza

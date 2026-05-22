@@ -1,11 +1,13 @@
 # Full code documentation
 
 - [Grid Generation](#grid-generation) - Eliza, Sepp & Kees 
-- [Grid Tile Swapping](#grid-tile-swapping) - Eliza & Kees
+- [Grid Tile Swapping](#grid-tile-swapping) - Eliza, Sepp & Kees 
 - [Grid Cascade](#grid-cascade) - Kees
 - [Medicine Match](#medicine-match) - Eliza, Sepp & Kees
 - [Medicine Data](#medicine-data) - Eliza
-- [Medicine Select](#medicine-select) - Eliza & Kees
+- [Medicine Select](#medicine-select) - Eliza, Sepp & Kees
+- [Medicine Drag](#medicine-drag) - Sepp
+- [Medicine Preview](#medicine-preview) - Sepp
 - [Medicine Type](#medicine-type) - Eliza
 - [Level Button Animation](#level-button-animation) - Ruben
 - [Game UI](#game-ui) - Kees
@@ -20,6 +22,7 @@
 - [Game Data](#game-data) - Eliza & Kees
 - [Swap Scene](#swap-scene) - Eliza
 - [Yokai Data](#yokai-data) - Sepp
+- [Debug Level System](#debug-level-system) - Sepp
 - [Combo System](#combo-system) - Kees
 - [Illness Dex](#illness-dex) - Ruben
 - [Illness Detail](#illness-detail) - Ruben
@@ -54,7 +57,7 @@ More info about [Grid Generation](https://github.com/Wispyru/MagicalDoctorPretty
 ---
 
 # Grid Tile Swapping
-> Written by Eliza & Kees
+> Written by Eliza, Sepp & Kees
 
 When the player selects two adjacent tiles, Grid Tile Swapping handles the swap between them. It moves both tiles to each other's positions in both world space and the grid array, then checks if either tile is now part of a valid match. If neither tile creates a match, the swap is immediately reverted, making it as if nothing happened.
 
@@ -139,20 +142,66 @@ More info about [Medicine Data](https://github.com/Wispyru/MagicalDoctorPrettyCl
 ---
 
 # Medicine Select
-> Written by Eliza and Kees
+> Written by Eliza, Sepp and Kees
 
-Medicine Select handles player input for individual tiles. When a player taps a tile it becomes selected and scales up slightly to give visual feedback. If the player then taps an adjacent tile the two are swapped. If the player taps the same tile again it deselects. If the player taps a non-adjacent tile the selection moves to the new tile instead. Input is blocked entirely while tiles are animating.
+Medicine Select is a component attached to every tile that manages the selected state of that tile. When a tile is selected, it scales up and raises its sorting order to visually indicate it's the active selection. The component stores the tile's grid position (Position), manages the swappable state (Swapable), and integrates with GameData to track which tile is currently selected across the entire game.
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| + `Select()` | `void` | Marks this tile as the currently selected tile in GameData and scales it up to give visual feedback. |
-| + `Unselect()` | `void` | Clears the selected tile from GameData and restores the tile to its original scale. |
-| - `OnMouseDown()` | `void` | Handles all tap logic: blocks input during animation, selects or deselects the tile, and triggers a swap when an adjacent tile is tapped. |
+| + `Select()` | `void` | Marks this tile as the currently selected tile in GameData, scales it up to the selected scale, and raises its sorting order to 100 for visual prominence. |
+| + `Unselect()` | `void` | Clears the selected tile from GameData, restores the tile to its original scale, and returns the sorting order to its original value. |
+| - `Start()` | `void` | Initializes the SpriteRenderer reference, stores the original scale, and sets the selected scale to 0.6x. |
 
 ## Source
 More info about [Medicine Select](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Medicine/MedicineSelect.cs).
+
+---
+
+# Medicine Drag
+> Written by Sepp
+
+Medicine Drag handles player input for dragging tiles across the grid. When a player clicks and drags a tile, it tracks the drag distance and direction, allowing them to swap with adjacent tiles by dragging. The system clamps the drag movement to one tile width in a single direction and displays a preview of the potential swap. If the player releases outside a valid adjacent tile, the drag is cancelled and the tile returns to its original position. Dragging can also be triggered with a simple click on an already selected tile.
+
+## Usage
+
+| Methods | Return | Description |
+|---|---|---|
+| + `OriginalPosition` | `Vector3` | Property that returns the tile's original position before dragging began. |
+| + `ForceOriginalPosition(Vector3 pos)` | `void` | Sets the tile's original position directly, used when position needs to be updated externally. |
+| + `GetAuthorativePosition()` | `Vector3` | Returns the authorative grid position for this tile from the GridGeneration system. |
+| + `ResetToCurrentPosition()` | `void` | Resets the tile to its current grid position and updates the tile size based on grid spacing. |
+| + `CancelDrag()` | `void` | Cancels an active drag operation, returns the tile to its original position, and clears the preview. |
+| - `Start()` | `void` | Initializes references to GridTileSwapping, MedicineSelect, MedicinePreview components and calculates tile size. |
+| - `OnMouseDown()` | `void` | Handles the start of a potential drag. Stores the original position and mouse position for comparison. |
+| - `OnMouseDrag()` | `void` | Updates the tile position while dragging, respecting the drag threshold and clamping to valid directions. Updates the swap preview. |
+| - `OnMouseUp()` | `void` | Completes the drag operation. If a valid adjacent tile is targeted, performs the swap. Otherwise cancels the drag. |
+| - `HandleClick()` | `void` | Processes click input when no drag distance threshold is met. Selects/deselects tiles or swaps with adjacent selected tiles. |
+| - `ClampedPosition(Vector3 mouseWorldPos)` | `Vector3` | Constrains the mouse position to move only in one direction (horizontal or vertical) within the drag range multiplier. |
+| - `GetTileInDragDirection()` | `MedicineSelect` | Determines which adjacent tile is in the drag direction and returns it, or null if no valid tile is found. |
+| - `GetGridSpacing()` | `float` | Calculates the distance between adjacent tiles by finding a neighboring tile's position. |
+| - `GetMouseWorldPos()` | `Vector3` | Converts the current mouse screen position to world coordinates. |
+
+## Source
+More info about [Medicine Drag](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Medicine/MedicineDrag.cs).
+
+---
+
+# Medicine Preview
+> Written by Sepp
+
+Medicine Preview manages the visual preview of a tile swap before it's executed. When the player drags a tile toward an adjacent tile, Medicine Preview shows where the swap will occur by temporarily moving the target tile to the snap position. If the drag is cancelled or changes direction, it restores the target tile to its authoritative grid position. This gives players clear visual feedback of what will happen if they release the drag.
+
+## Usage
+
+| Methods | Return | Description |
+|---|---|---|
+| + `UpdatePreview(MedicineSelect newTarget, Vector3 snapPosition)` | `void` | Updates the preview to show the new target tile at the snap position. Restores the previous preview tile to its authoritative position if one exists. |
+| + `ClearPreview()` | `void` | Clears the current preview by restoring the preview tile to its authoritative grid position and removing the preview reference. |
+
+## Source
+More info about [Medicine Preview](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/Medicine/MedicinePreview.cs).
 
 ---
 
@@ -214,14 +263,20 @@ More info about [Game UI](https://github.com/Wispyru/MagicalDoctorPrettyClinic/b
 # Level Menu
 > Written by Sepp
 
-Description to be added.
+Level Menu manages the level selection interface and the level description panel. It handles setting up level buttons with locked/unlocked states based on the player's progress, displaying a description panel with level details when a level is clicked, and loading the selected level when confirmed. The panel slides in with an animation and displays the level name, minimum score, best score, and star rating visualization.
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| `Name of Method()` | `Return value` | Description |
-| `Name of Method()` | `Return value` | Description |
+| + `OnLevelButtonClicked(int levelId)` | `void` | Called when a level button is clicked. Shows the description panel with the selected level's data if the level is unlocked. Ignores clicks on locked levels. |
+| + `OpenLevel()` | `void` | Loads the selected level scene when the proceed button is pressed. |
+| - `SetupLevelButtons(int unlockedLevel)` | `void` | Enables unlocked level buttons and visually locks the rest based on the player's progress. |
+| - `SetButtonState(Button button, bool isUnlocked)` | `void` | Sets a button as locked or unlocked, updating its interactability, alpha transparency, and lock icon visibility. |
+| - `PopulatePanel(int index)` | `void` | Fills all the UI elements in the panel with the correct level data including name, scores, and star rating. |
+| - `ShowPanel()` | `void` | Activates and slides the description panel up from the bottom with animation. |
+| - `HidePanel()` | `async void` | Slides the description panel back down and deactivates it when done. |
+| - `HidePanelInstant()` | `void` | Moves the panel off screen instantly without animation on startup. |
 
 ## Source
 More info about [Level Menu](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/LevelMenu.cs).
@@ -292,16 +347,16 @@ More info about [Pause Menu Animation](). <!-- Add later to main -->
 ---
 
 # Star Rating
-> Written by [author name]
+> Written by Sepp
 
-Description to be added.
+Star Rating manages the visual display of a three-star rating system based on the player's score. It evaluates the player's score percentage against a minimum score and displays the appropriate number of stars (1 for 30%, 2 for 60%, 3 for 100%). Each star image is switched between filled and empty sprites to provide clear visual feedback of the player's performance on a level.
 
 ## Usage
 
 | Methods | Return | Description |
 |---|---|---|
-| `Name of Method()` | `Return value` | Description |
-| `Name of Method()` | `Return value` | Description |
+| + `SetStars(int score, int minimumScore)` | `void` | Updates the star display based on the player's score percentage. Fills 1 star at 30%, 2 stars at 60%, and 3 stars at 100% by swapping the sprite images. |
+| + `ResetStars()` | `void` | Resets all stars to the empty state by setting all star sprites to the empty sprite. |
 
 ## Source
 More info about [Star Rating](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/StarRating.cs).
@@ -392,6 +447,30 @@ Description to be added.
 
 ## Source
 More info about [Yokai Data](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/YokaiData.cs).
+
+---
+
+# Debug Level System
+> Written by Sepp
+
+Debug Level System provides an in-game debug panel for testing and debugging the level progression system. It allows developers to quickly unlock/lock levels, set player scores for testing star ratings, and view the current game state. The debug panel can be toggled on and off with the 'D' key and displays as an on-screen GUI on the left side of the screen, optimized for portrait mobile displays.
+
+## Usage
+
+| Methods | Return | Description |
+|---|---|---|
+| + `UnlockAllLevels()` | `void` | Sets all levels to unlocked by setting UnlockedLevel to 999. |
+| + `LockAllLevels()` | `void` | Locks all levels except Level 1 by setting UnlockedLevel to 1. |
+| + `UnlockSpecificLevel(int levelNumber)` | `void` | Unlocks levels up to and including the specified level number. |
+| + `SetScore(string levelName, int score)` | `void` | Sets the score for a specific level in PlayerPrefs for testing star ratings. |
+| + `ClearScore(string levelName)` | `void` | Clears the saved score for a specific level. |
+| + `ClearAllScores()` | `void` | Clears all saved level scores from PlayerPrefs. |
+| - `GetCurrentStatus()` | `string` | Returns the current unlock status and scores as a formatted string for display in the debug panel. |
+| - `Update()` | `void` | Handles the 'D' key input to toggle the debug panel on and off. |
+| - `OnGUI()` | `void` | Renders the debug panel with buttons for all testing functions and displays current game status. |
+
+## Source
+More info about [Debug Level System](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/DebugLevelSystem.cs).
 
 ---
 

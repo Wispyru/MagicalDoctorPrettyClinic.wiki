@@ -439,7 +439,7 @@ When the player makes a successful match of 3 or more tiles, they earn points. I
 
 Loops through all the buttons inside the Illness Dex and assigns the either the locked or unlocked sprites to each button based on their availability 
 
-<img width="600" src="https://github.com/user-attachments/assets/8a7ea864-5716-476f-b747-70a5e95415c5" />
+<img height="300" src="https://github.com/user-attachments/assets/8a7ea864-5716-476f-b747-70a5e95415c5" />
 
 
 ## Usage

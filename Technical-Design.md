@@ -494,7 +494,7 @@ Illness Data usage
 
 
 ## Source
-[Illness Detail]() <!-- needs to be pushed to main -->
+[Illness Data](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/UI/IllnessData.cs) 
 
 ---
 

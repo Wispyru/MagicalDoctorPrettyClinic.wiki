@@ -30,7 +30,7 @@ Here you can find all the information about our game and its development process
 
 |Usertests and Feedback|
 |-----|
-|[Usertests]()|
+|[Usertests](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/User-Tests)|
 |[Userstory Optimalisation]()|
 
 |Scrum|

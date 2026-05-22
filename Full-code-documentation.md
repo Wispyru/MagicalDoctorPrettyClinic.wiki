@@ -315,6 +315,8 @@ Written by Eliza [Swap Scene](https://github.com/Wispyru/MagicalDoctorPrettyClin
 
 Pauses the game when you click on it. You can either resume time, go to the Main Menu or restart the level.
 
+<img width="800" alt="Pause_Menu_SCRS" src="https://github.com/user-attachments/assets/dd0f7bee-c8bd-4127-b324-6a41e322652e" />
+
 ## Usage
 
 | Methods | Return | Description |

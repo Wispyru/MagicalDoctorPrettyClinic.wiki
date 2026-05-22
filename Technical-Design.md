@@ -26,7 +26,20 @@ At first, we had an issue that when you made a match at the top row, it would sn
 
 **How did we fix this?**
 
-The fix was to rework the FillEmptySlots function that we had in GridCascade, the problem was that it was newly updated medicinedata.cs had made it so that when tiles where deleted the grid would see it as 0 instead of empty.
-And in Grid Generation we needed to alter both the medicine data and the vector spawn positions, most of the changes made in GridGeneration.cs where just to keep up with the new changes made in GridCascade.cs.
+Tiles snapping into position instead of smoothly cascading down
+When a match was made at the top of the grid, newly spawned tiles would snap directly into position rather than falling down smoothly from above.
+How did we fix this?
+There were two root causes across GridCascade.cs and GridGeneration.cs.
+In GridCascade.cs the original DropTiles and FillEmptySlots worked separately — tiles were dropped and animated first, then new tiles were spawned afterward with no animation. 
+
+The fix was to replace both with CompactColumns and a reworked FillEmptySlots. CompactColumns shifts all existing tiles downward and collects them into a single falling tiles list. FillEmptySlots then spawns new tiles from a buffer position just above the grid and adds them to the same list. All tiles — both existing and newly spawned
+
+ — are then animated together in one AnimateFall call, where each tile's fall duration is calculated individually based on the distance it needs to travel rather than using a fixed duration for all tiles.
+In GridGeneration.cs two fixes were made. First, SpawnTile was updated to accept an optional bufferPosition parameter — when provided, the tile spawns at that position and has its SpriteRenderer disabled so it is invisible until AnimateFall reveals it. Second, the loop order in SetUpGrid had the column and row variables swapped, 
+
+meaning the grid was being built in the wrong axis order. Correcting this to iterate column in the outer loop and row in the inner loop fixed the grid coordinates being misread during cascade.
+
+The old WaitForFill coroutine was removed entirely since the single unified AnimateFall call handles all timing, making the extra wait frame unnecessary. 
+
 
 ---

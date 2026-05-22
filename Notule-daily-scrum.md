@@ -1,15 +1,33 @@
-Notule Daily Scrum
+# Notule Daily Scrum
+
 <details>
 <summary>Sprint Format Notes</summary>
-Each stand up is held at 9:15 giving everyone time to prepare what they want to say. And each stand down is held at 15:30 giving us time to properly write everything down, spell check and then upload it. 
-NOTE! De artist will be asked at 15:25 to prepare a short version for the note taker to use for their stand-down. They will then send this to the note taker who will add it to the stand-down ofc. This is because the artist want to make their own notes for what they did that day, but it can vary a lot so this will hopefully makes it at least easier for the developers to follow.
-If someone is sick or just not there we will simply put down "afwezig" regardless of if they where sick or busy with something else. And each day will have its own page to make things easier to keep track of. And at the end of every week this info will be updated online at the end of every week!!!
+
+```
+Each stand up is held at 9:15 giving everyone time to prepare what they want to say. And each stand down is held at 15:30 
+giving us time to properly write everything down, spell check and then upload it. 
+
+NOTE! De artist will be asked at 15:25 to prepare a short version for the note taker to use for their stand-down. 
+They will then send this to the note taker who will add it to the stand-down ofc. 
+This is because the artist want to make their own notes for what they did that day, but it can vary a lot so this will 
+hopefully makes it at least easier for the developers to follow.
+If someone is sick or just not there we will simply put down "afwezig" regardless of if they where sick or busy with something else. 
+And each day will have its own page to make things easier to keep track of. 
+And at the end of every week this info will be updated online at the end of every week!!!
+```
+
 </details>
 
-Concepting Week
-Week 1
+---
+
+## Concepting Week
+
+### Week 1
+
 <details>
 <summary>Day 16/3</summary>
+
+```
 Stand-Up
 · Zico:    Vragen voor aan de klant voorbereiden voor de presentatie later op de dag.
 · Sanne:   Vragen voor aan de klant voorbereiden voor de presentatie later op de dag.
@@ -31,9 +49,14 @@ Stand-Down
 · Ruben:   Presentatie gevolgd van de klanten, een game aangewezen gekregen, begonnen met de pipeline en Unity project opgesteld.
 
 Extra notes: Vandaag was de eerste dag van het echte examenproject. Wij kregen vandaag ook de presentatie van de klanten (13:00).
+```
+
 </details>
+
 <details>
 <summary>Day 17/3</summary>
+
+```
 Stand-Up
 · Zico:    Vrije dag.
 · Sanne:   Vrije dag.
@@ -55,9 +78,14 @@ Stand-Down
 · Ruben:   CGI, feedback verwerkt met Sepp en Kees.
 
 Extra notes:
+```
+
 </details>
+
 <details>
 <summary>Day 18/3</summary>
+
+```
 Stand-Up
 · Zico:    Concepting + mood board/style board.
 · Sanne:   Concepting + mood board/style board.
@@ -79,9 +107,14 @@ Stand-Down
 · Ruben:   Heeft meegewerkt aan de brainstorming voor de gameloop en daarna gewerkt aan het afmaken van de pipeline.
 
 Extra notes:
+```
+
 </details>
+
 <details>
 <summary>Day 19/3</summary>
+
+```
 Stand-Up
 · Zico:    Zico gaat Charlie helpen met de voorbereidingen voor haar Nederlands examen. Daarna gaat hij onderzoek doen naar ziekenhuiskamers voor de environment.
 · Sanne:   Heeft om 11:00 haar Engels examen, daarna gaat ze verder met de storyboard/visuele flowchart.
@@ -103,9 +136,14 @@ Stand-Down
 · Ruben:   Heeft samen met de andere developers de user stories, concepting van de gameloop, het opschrijven van de to-do's en assignments afgemaakt. Aan het einde van de dag ook tijd genomen om zich voor te bereiden voor zijn Nederlands examen.
 
 Extra notes:
+```
+
 </details>
+
 <details>
 <summary>Day 20/3</summary>
+
+```
 Stand-Up
 · Zico:    Gaat vandaag werken aan het schetsen voor de environment en een assetlijst maken. Wil eventueel hulp daarbij.
 · Sanne:   Wil gaan concepten voor UI, voornamelijk het instellingenscherm. Daarna misschien wat aanpassingen aan de visuele flowchart/storyboard.
@@ -127,12 +165,20 @@ Stand-Down
 · Ruben:   Heeft gewerkt aan de voorbereidingen voor zijn Nederlands examen.
 
 Extra notes:
+```
+
 </details>
 
-Sprint 1
-Week 2
+---
+
+## Sprint 1
+
+### Week 2
+
 <details>
 <summary>Day 23/3</summary>
+
+```
 Stand-Up
 · Zico:    Gaat samen met het team een presentatie maken om naar de klant te sturen voor feedback.
 · Sanne:   Gaat van de visuele flowchart een animatie maken voor de presentatie zodat de gameplay duidelijker is.
@@ -154,9 +200,14 @@ Stand-Down
 · Ruben:   Ziek.
 
 Extra notes:
+```
+
 </details>
+
 <details>
 <summary>Day 25/3</summary>
+
+```
 Stand-Up
 · Zico:    Wil graag met het hele team naar de presentatie kijken voordat het naar de klant gestuurd wordt. Daarna beginnen aan modellen voor de environment.
 · Sanne:   Wil wat extra concepten maken voor de UI maar moet wachten op feedback van de klant.
@@ -178,9 +229,14 @@ Stand-Down
 · Ruben:   Ziek.
 
 Extra notes: Rain drops falling on my head... (it was raining hard)
+```
+
 </details>
+
 <details>
 <summary>Day 26/3</summary>
+
+```
 Stand-Up
 · Zico:    Gaat vandaag verder werken aan UI en het logo.
 · Sanne:   Gaat werken aan meer kleurenvariaties voor de environment.
@@ -202,9 +258,14 @@ Stand-Down
 · Ruben:   Heeft vandaag gewerkt aan de matchmaking mechanic.
 
 Extra notes:
+```
+
 </details>
+
 <details>
 <summary>Day 27/3</summary>
+
+```
 Stand-Up
 · Zico:    Ziek.
 · Sanne:   Ziek.
@@ -226,10 +287,16 @@ Stand-Down
 · Ruben:   Heeft vandaag samen met Sepp gewerkt aan de tile dragging en swapping.
 
 Extra notes: Today was a hard day; most of us had some outside problems going on.
+```
+
 </details>
-Week 3
+
+### Week 3
+
 <details>
 <summary>Day 30/3</summary>
+
+```
 Stand-Up
 · Zico:    Gaat verder werken aan de UI, het logo en de tiles voor de match 3 mechanic.
 · Sanne:   Gaat verder met het uitwerken van de block-out van de environment.
@@ -251,10 +318,16 @@ Stand-Down
 · Ruben:   Heeft 2 user stories aangemaakt.
 
 Extra notes: Except for me and Sanne, everyone was late for some reason.
+```
+
 </details>
-Week 4
+
+### Week 4
+
 <details>
 <summary>Day 8/4</summary>
+
+```
 Stand-Up
 · Zico:    Gaat verder werken aan UI.
 · Sanne:   Gaat de overige 2 bacteriën modellen maken.
@@ -276,9 +349,14 @@ Stand-Down
 · Ruben:   Heeft samen met Sepp en Eliza het project naar 2D veranderd.
 
 Extra notes: Wij hebben als team met docent Rogier een gesprek gehad over hoe het werk gaat in het team. Hieruit hebben wij regels gesteld die wij gaan volgen.
+```
+
 </details>
+
 <details>
 <summary>Day 9/4</summary>
+
+```
 Stand-Up
 · Zico:    Heeft om 11 zijn Nederlands examen, daarna gaat hij verder met het maken en concepten van UI.
 · Sanne:   Heeft om 11 uur haar Nederlands examen, daarna gaat ze werken aan de presentatie.
@@ -300,9 +378,14 @@ Stand-Down
 · Ruben:   Heeft samen met Kees veel progressie gemaakt aan het pauze scherm.
 
 Extra notes: We will work on the presentation as well today. Sepp let us know his grandma will be passing away soon, so he might be a bit shaken up.
+```
+
 </details>
+
 <details>
 <summary>Day 10/4</summary>
+
+```
 Stand-Up
 · Zico:    Presentatie voor de klant geven, feedback van de presentatie en sprint verwerken.
 · Sanne:   Presentatie voor de klant geven, feedback van de presentatie en sprint verwerken.
@@ -324,12 +407,20 @@ Stand-Down
 · Ruben:   Samen met het team is de presentatie gegeven. Daarna feedback doorgelopen en verwerkt.
 
 Extra notes: Sprint Retrospective took up a lot of time, and some of us had to leave a bit sooner.
+```
+
 </details>
 
-Sprint 2
-Week 5
+---
+
+## Sprint 2
+
+### Week 5
+
 <details>
 <summary>Day 13/4</summary>
+
+```
 Stand-Up
 · Zico:    Heeft vandaag coaching in de ochtend.
 · Sanne:   Gaat vandaag verder met het riggen van de Nurse.
@@ -351,9 +442,14 @@ Stand-Down
 · Ruben:   Heeft het pauze menu gepushed naar develop, daarna gaan werken aan UI.
 
 Extra notes: Wij hebben vandaag ook de sprint retrospective gehouden met het team.
+```
+
 </details>
+
 <details>
 <summary>Day 15/4</summary>
+
+```
 Stand-Up
 · Zico:    Ziek.
 · Sanne:   Gaat vandaag verder met rig voor de nurse.
@@ -375,9 +471,14 @@ Stand-Down
 · Ruben:   Is vandaag gaan werken aan de level select.
 
 Extra notes: Artists have a photo shoot at 14:25 (should not take long). IT WAS WAY TOO HOT!
+```
+
 </details>
+
 <details>
 <summary>Day 16/4</summary>
+
+```
 Stand-Up
 · Zico:    Ziek.
 · Sanne:   Gaat verder werken aan de rig voor de Nurse.
@@ -399,9 +500,14 @@ Stand-Down
 · Ruben:   Heeft vandaag het pauze menu ge-update en heeft de basis gemaakt voor de level select.
 
 Extra notes: Frustrating day on both sides, but a lot got done surprisingly!
+```
+
 </details>
+
 <details>
 <summary>Day 17/4</summary>
+
+```
 Stand-Up
 · Zico:    Is bezig met meer knoppen te maken voor UI.
 · Sanne:   Ziek.
@@ -423,10 +529,16 @@ Stand-Down
 · Ruben:   Ziek.
 
 Extra notes: The four of us that were here were all late, so we skipped stand-up. Sepp had his grandma's funeral, Ruben and Liz were both sick and so was Sanne.
+```
+
 </details>
-Week 6
+
+### Week 6
+
 <details>
 <summary>Day 20/4</summary>
+
+```
 Stand-Up
 · Zico:    Gaat vandaag verder werken aan de styleguide.
 · Sanne:   Gaat vandaag verder werken aan de rig voor de nurse.
@@ -448,9 +560,14 @@ Stand-Down
 · Ruben:   Ziek.
 
 Extra notes: Happy 420!
+```
+
 </details>
+
 <details>
 <summary>Day 22/4</summary>
+
+```
 Stand-Up
 · Zico:    Gaat vandaag weer verder met de styleguide invullen en werken aan de UI voor het main menu scherm.
 · Sanne:   Wil vandaag de rig voor de nurse af hebben en beginnen met de weight painting van de nurse.
@@ -472,9 +589,14 @@ Stand-Down
 · Ruben:   Heeft zijn visual sheet afgemaakt en heeft samen met Sepp de resolutie van het project afgemaakt.
 
 Extra notes: We need to fix up the folder structures ASAP!
+```
+
 </details>
+
 <details>
 <summary>Day 23/4</summary>
+
+```
 Stand-Up
 · Zico:    Gaat vandaag weer verder met het maken van UI knoppen.
 · Sanne:   Gaat vandaag verder aan de weight painting voor de nurse.
@@ -496,9 +618,14 @@ Stand-Down
 · Ruben:   Schooluitje.
 
 Extra notes: Ruben and Liz were at the school amusement park trip while Sepp and I worked from home. I forgot to write down notes despite us actively talking with the artists online — really dumb on my part.
+```
+
 </details>
+
 <details>
 <summary>Day 24/4</summary>
+
+```
 Stand-Up
 · Zico:    Gaat vandaag werken aan de presentatie, de presentatie geven en eventueel UI als daar tijd voor is.
 · Sanne:   Gaat vandaag de idle animatie afmaken voor de nurse om die in de presentatie te stoppen en de presentatie geven.
@@ -520,12 +647,20 @@ Stand-Down
 · Ruben:   Heeft Kees geholpen met UI implementatie, gepresenteerd met de groep en heeft daarna zijn Nederlands examen gedaan.
 
 Extra notes: We were all really exhausted after the sprint retro and skipped stand-down, since we had already been talking with each other for over 90 minutes.
+```
+
 </details>
 
-Sprint 3
-Week 8
+---
+
+## Sprint 3
+
+### Week 8
+
 <details>
 <summary>Day 6/5</summary>
+
+```
 Stand-Up
 · Zico:    Ziek.
 · Sanne:   Ziek.
@@ -547,9 +682,14 @@ Stand-Down
 · Ruben:   Heeft zijn Nederlands examen gedaan en heeft vooruitgang geboekt met de beschrijvingen van de bacteriën.
 
 Extra notes:
+```
+
 </details>
+
 <details>
 <summary>Day 7/5</summary>
+
+```
 Stand-Up
 · Zico:    Ziek.
 · Sanne:   Ziek.
@@ -571,9 +711,14 @@ Stand-Down
 · Ruben:   Heeft de basis van het informatiescherm van de bacteriën afgemaakt.
 
 Extra notes:
+```
+
 </details>
+
 <details>
 <summary>Day 8/5</summary>
+
+```
 Stand-Up
 · Zico:    Verder aan de styleguide en documentatie.
 · Sanne:   Gaat vandaag verder met de animatie voor de main gameplay, daarna nog wat renders maken van de bacteriën voor Ruben.
@@ -595,10 +740,16 @@ Stand-Down
 · Ruben:   De UI animaties voor de bacteriën informatiescherm zijn bijna af. Heeft ook meer art in het pauze scherm geïmplementeerd.
 
 Extra notes:
+```
+
 </details>
-Week 9
+
+### Week 9
+
 <details>
 <summary>Day 11/5</summary>
+
+```
 Stand-Up
 · Zico:    Gaat werken aan documentatie en de styleguide.
 · Sanne:   Gaat verder met de animaties.
@@ -620,9 +771,14 @@ Stand-Down
 · Ruben:   Heeft muziek/geluid toegevoegd aan het project.
 
 Extra notes: Yes, I copy-pasted this, but it's not a lie — we were all working on the documentation and GitHub Wiki at this time.
+```
+
 </details>
+
 <details>
 <summary>Day 13/5</summary>
+
+```
 Stand-Up
 · Zico:    Gaat werken aan zijn documentatie.
 · Sanne:   Gaat verder werken aan de paar laatste animaties. Als ze daarmee klaar is, gaat ze werken aan de animatie documentatie voor in de styleguide.
@@ -644,10 +800,16 @@ Stand-Down
 · Ruben:   Afwezig.
 
 Extra notes:
+```
+
 </details>
-Week 10
+
+### Week 10
+
 <details>
 <summary>Day 18/5</summary>
+
+```
 Stand-Up
 · Zico:    Gaat werken aan documentatie en wat art sheets maken.
 · Sanne:   Gaat alle animaties renderen en in Unity zetten. Daarna gaat ze werken aan de styleguide.
@@ -669,9 +831,14 @@ Stand-Down
 · Ruben:   Heeft de informatieschermen voor de bacteriën afgemaakt en op develop gezet.
 
 Extra notes:
+```
+
 </details>
+
 <details>
 <summary>Day 20/5</summary>
+
+```
 Stand-Up
 · Zico:    Gaat werken aan de styleguide vandaag.
 · Sanne:   Gaat beginnen aan het uitwerken van het scrum document en gaat de styleguide wat aanpassen aan de hand van gekregen feedback.
@@ -693,9 +860,14 @@ Stand-Down
 · Ruben:   Heeft gewerkt aan documentatie in de wiki.
 
 Extra notes: EVERYONE IS WORKING ON DOCUMENTATION!!!!!
+```
+
 </details>
+
 <details>
 <summary>Day 21/5</summary>
+
+```
 Stand-Up
 · Zico:    Styleguide aanpassen op feedback, daarna aan de sprint documentatie werken. Als de styleguide en sprint documentatie af zijn gaat Zico aan de eindpresentatie werken. Heeft ook om 11:00 coaching met zijn SLB'er.
 · Sanne:   Gaat vandaag de scrum notulen vandaag afmaken.
@@ -717,9 +889,14 @@ Stand-Down
 · Ruben:   Heeft vandaag alle omschrijvingen van de bacteriën (inclusief namen) toegevoegd aan de bacteriën informatie pagina, heeft ook veel documentatie geschreven en is begonnen met de level progression mechanic.
 
 Extra notes:
+```
+
 </details>
+
 <details>
 <summary>Day 22/5</summary>
+
+```
 Stand-Up
 · Zico:    Laatste beetjes documentatie afmaken, marktonderzoek en eindpresentatie.
 · Sanne:   Gaat vandaag werken aan haar persoonlijke documentatie en gaat art sheets maken.
@@ -741,4 +918,6 @@ Stand-Down
 · Ruben:   Verder gewerkt aan de documentatie in technisch design en backlog.
 
 Extra notes:
+```
+
 </details>

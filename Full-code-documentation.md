@@ -650,12 +650,29 @@ What this functionality does is take the data from the scriptable object that is
 ---
 
 # GameplayTimer
+> Written by Eliza 
 
 This is an extremely obvious script. It's a timer.
 
 | Methods | Return | Description |
 |---|---|---|
-|+ ```Timer```|Void|A timer based on the Time.deltaTime|
+|+ ```Timer```|```Void```|A timer based on the Time.deltaTime|
 
 ### References
 * [GameplayTimer](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/GameplayScripts/GameplayTimer.cs)
+
+---
+
+# SwapScene
+> Written by Eliza
+
+This script has the sole purpose of swapping scenes. Easy to call, easy to assign.
+
+| Methods | Return | Description |
+|---|---|---|
+|+ ```LoadScene```| ```Void```| Swaps the scenes depending on the index you give to the load scene functionality. |
+
+
+---
+
+

@@ -29,6 +29,7 @@
 - [Illness Data](#illness-data) - Ruben
 - [Panel Slide Animation](#panel-slide-animation) - Ruben
 - [Illness Dex Navigation](#illness-dex-navigation) - Ruben
+- [Level Data Loading]() - Eliza
 
 ---
 
@@ -626,3 +627,12 @@ Panel State usage
 ## Source
 More info about [Illness Dex Navigation](). <!-- needs to be pushed to main -->
 
+# Level Data Loading
+
+<img width="567" height="319" alt="VisualSheetLevelLoading" src="https://github.com/user-attachments/assets/10440af1-3a5e-4475-89e9-684ba53353cf" />
+
+| Methods | Return | Description |
+|---|---|---|
+|```- FindDataToLoad()```| ```void``` | Finds the scriptable object that the script needs to take the data from |
+|```+ LoadData()```| ```void``` | Gives each variable within the level data scriptable objects given. |
+|```+ ResetMoves```| ```void``` | Resets the moves the player has when called. |

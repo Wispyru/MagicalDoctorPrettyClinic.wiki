@@ -640,3 +640,17 @@ What this functionality does is take the data from the scriptable object that is
 |```- FindDataToLoad()```| ```void``` | Finds the scriptable object that the script needs to take the data from |
 |```+ LoadData()```| ```void``` | Gives each variable within the level data scriptable objects given. |
 |```+ ResetMoves```| ```void``` | Resets the moves the player has when called. |
+
+### References:
+* [LoadLevelData](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/GameplayScripts/LoadLevelData.cs)
+* [LevelData](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/GameplayScripts/LevelData.cs)
+* [GameData](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/GameplayScripts/GameData.cs)
+
+---
+
+# GameplayTimer
+
+This is an extremely obvious script. It's a timer.
+
+### References
+* [GameplayTimer](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/GameplayScripts/GameplayTimer.cs)

@@ -72,7 +72,7 @@ We finished the presentation with around 5 minutes to spare.
 ## Feedback — Sprint Review 3
 Sprint 1 & 2 hadden geen prototype, dus de client was blij om nu iets te zien. Terugkomend op de pitchfeedback over het introduceren van mechanics met "intent" bleek het omgekeerde te zijn. Er zijn rounds — waarom? Er zijn moves — waarom? De enemy voelt als een "punching bag". Het is makkelijk om concepten van andere games te pakken, maar je moet het één voor één doen. Had liever een prototype gezien met 1 monster en meer uitgewerkte mechanics. De stijl werd wel gewaardeerd en de cliënt was blij dat er iets leuks is opgebouwd. Van gamer naar gamer: het interactieve proces moet beter.
 
-Artist feedback: blij dat de eerdere feedback was opgenomen (zoals de streep). Er werd gevraagd of er marketing zou zijn (Zico's antwoord was ja en nee). De UI tijdens het spelen vertelt niet veel en staat als een "waslijstje" — zo had de client bijvoorbeeld niet door dat er een combo gaande was.
+Artist feedback: blij dat de eerdere feedback was opgenomen (zoals de strick van het character). Er werd gevraagd of er marketing zou zijn (Zico's antwoord was ja en nee). De UI tijdens het spelen vertelt niet veel en staat als een "waslijstje" — zo had de client bijvoorbeeld niet door dat er een combo gaande was.
 
 Erwin vroeg of de match-3 goed werkte — en buiten een klein issue werkte het goed.
 

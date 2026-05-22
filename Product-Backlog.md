@@ -73,7 +73,7 @@ As player I would like to have music when I start the game up to get a feel for 
 
 
 **To-Do's under this user story**
-* [5.1] As a player I would like to change the music volume.
+* [5.1] Be able to change the music volume.
 
 
 <br> 
@@ -87,8 +87,8 @@ As a player I would like to adjust the volume of sound effects, Music, Enemy sou
 
 
 **To-Do's under this user story**
-* [6.1] As a player i want SFX added to bring more life to the game
-* [6.2] As a player I would like to change the volume of all SFX so i can adjust it to my liking.
+* [6.1] add SFX to the game
+* [6.2] Be able to change the volume of all SFX.
 
 <br> 
 <br>
@@ -101,8 +101,8 @@ As a player i want there to be a way to lose so that winning means more
 
 
 **To-Do's under this user story**
-* [7.1] As a player I want there to be a losing screen to know that I did in fact not beat the level
-* [7.2]  running out of turns script.
+* [7.1] animation for losing.
+* [7.2] running out of turns script.
 * [7.3] running out of time script.
 * [7.4] apply retry bonus script. (Scrapped)
 
@@ -118,8 +118,8 @@ User Story [8]
 
 
 **To-Do's under this user story**
-* [8.1] As a player i want there to be a win screen when i beat the level
-* [8.2 As a player I want to unlock the next level when i beat have beaten the previous level
+* [8.1] Add a win screen 
+* [8.2] Unlock next level when you beat the previous level
 
 
 <br> 
@@ -133,7 +133,7 @@ As a player I want there to be a scoring system on the levels i play so that I c
 
 
 **To-Do's under this user story**
-* As a player I want the score to be updated to see how well I am doing 
+* [9.1] Update the score during gameplay
 
 <br> 
 <br>
@@ -163,9 +163,9 @@ As a player I want there to be index on the Yokai's i collect so i can learn mor
 
 
 **To-Do's under this user story**
-* As a player I want to have an oversight of all the Yokai's in a Dex.
-* As a player I want a description of all the Yokai's 
-* as a player I want to move through the descriptions and details smoothly
+* [11.1] Make an oversight of all the Yokai's in a Dex.
+* [11.2] Make a description of all the Yokai's 
+* [11.3] Move through the descriptions and details smoothly
 
 <br> 
 <br>
@@ -174,13 +174,13 @@ User Story [12]
 
 > Written by Ruben
 
-As a player when I collect a Virus/Mental illness i would like the illness dex to be updated accordingly
+As a player when I collect a Yokai i would like the illness Dex to be updated accordingly
 
 
 **To-Do's under this user story**
-*
-* 
-* 
+* [12.1] Make all the Yokai that have been defeated visible
+* [12.2] As a player i want to have a description of all the Yokai
+
 
 <br> 
 <br>
@@ -193,9 +193,12 @@ As a Developer i want to have a grid where the player can play the match 3 game 
 
 
 **To-Do's under this user story**
-*
-* 
-* 
+* [13.1] make grid manager graphics
+* [13.2] Grid UI
+* [13.3] make grid manager script
+* [13.4] Make boxes or sections that show how much you have collected of which combination
+* [13.5] make grid generator script
+* [13.6] Tile script
 
 <br> 
 <br>
@@ -208,9 +211,11 @@ as a player i want to be able to move the pieces if they are a correct match and
 
 
 **To-Do's under this user story**
-*
-* 
-* 
+* [14.1] Tile select
+* [14.2] Tile swap
+* [14.3] Tile check for connect 3 (fail check aswell)
+* [14.4] tile drag
++ [14.5] Tile preview
 
 <br> 
 <br>
@@ -223,9 +228,9 @@ As a player i would like to be rewarded for getting matches by getting a multipl
 
 
 **To-Do's under this user story**
-*
-* 
-* 
+* [15.1] matching partical effects
+* [15.2] create a combo calculator related script
+
 
 <br> 
 <br>
@@ -238,9 +243,7 @@ As a player I would like to see the heart monitor of both the virus and my chara
 
 
 **To-Do's under this user story**
-*
-* 
-* 
+* 16.1 Make health script 
 
 <br> 
 <br>
@@ -253,8 +256,8 @@ As a player I would like to see the amounts of turns I have left so I now how ma
 
 
 **To-Do's under this user story**
-*
-* 
+* [17.1] make a turn script
+* [17.2] make a visual for the scripts
 * 
 
 <br> 
@@ -268,9 +271,10 @@ As a player want new cures to drop in after making a match so that I can keep ma
 
 
 **To-Do's under this user story**
-*
-* 
-* 
+* [18.1] Cascading script
+* [18.2] Make cascading scripts
+* [18.3] alter grid generation script
+
 
 <br> 
 <br>
@@ -279,13 +283,11 @@ User Story [19]
 
 > Written by Kees
 
-As a player I want to be able to use captured illnesses as buffs during other levels so that the games rewards are usable.
+As a player I want to be able to use captured yokai's as buffs during other levels so that the games rewards are usable.
 
 
-**To-Do's under this user story**
-*
-* 
-* 
+**Scrapped**
+
 
 <br> 
 <br>
@@ -298,9 +300,10 @@ As a player I want to be able to battle illnesses so i can beat the levels and f
 
 
 **To-Do's under this user story**
-*
-* 
-* 
+* [20.1] create different illness concepts
+* [20.2] create illness models based off of concepts
+* [20.3] animate illnesses
+* [20.4] make illness data
 
 <br> 
 <br>
@@ -312,25 +315,4 @@ User Story [21]
 As a player I want the bosses to have weaknesses and advantages based on cells their typing.
 
 
-**To-Do's under this user story**
-*
-* 
-* 
-
-<br> 
-<br>
-
-User Story [22]
-
-> Written by Ruben
-
-As a player I want to see the Illnesses that I have defeated or haven't seen yet to show in a dex format where I can see more information about them.
-
-
-**To-Do's under this user story**
-*
-* 
-* 
-
-
-
+**Scrapped** 

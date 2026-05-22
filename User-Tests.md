@@ -21,22 +21,20 @@ We test in person with the tester and one or more team members present. We have 
 
 [Full user test footage](https://youtu.be/E7Kg9KvfxjQ) 
 
-
-<!-- Add numbered feedback points here, for example:
-1. "Quote from tester" - description of what happened
-   - Action taken or planned
--->
-
 ---
 
 # Result
 
 ## Positive Feedback
-*
+* Likes the theming
+* colors are not too harsh on the eyes
 
 ## Areas for Improvement
-
-<!-- Add improvement areas here -->
+* See if the quality can be inproved, might be because of the way it's hosted.
+* Sliding between tiles
+* The fact that the symbols only have two colours is kinda weird to him as most match 3 games have the symbols be all different colors.
 
 ## Next Steps
-* 
+* Change the resolution a bit
+* Make the tiles slide-able
+* Go to the artists about the symbol colors and discuss if we could apply this

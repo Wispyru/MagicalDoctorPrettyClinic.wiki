@@ -537,7 +537,7 @@ Loops through all the buttons inside the Illness Dex and assigns the either the 
 
 ## Source
 
-More info about [Illness Dex](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/UI/IllnessDex.cs). 
+
 ---
 
 # Illness Detail

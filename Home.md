@@ -12,7 +12,6 @@ Here you can find all the information about our game and its development process
 |Trello|
 |-----|
 |[Product Backlog](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Product-Backlog)|
-|[Userstories and tasks]()|
 || 
 
 |Design|

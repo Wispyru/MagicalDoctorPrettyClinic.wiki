@@ -470,7 +470,7 @@ Debug Level System provides an in-game debug panel for testing and debugging the
 | - `OnGUI()` | `void` | Renders the debug panel with buttons for all testing functions and displays current game status. |
 
 ## Source
-More info about [Debug Level System](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/DebugLevelSystem.cs).
+More info about [Debug Level System](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/UI/DebugLevelSystem.cs).
 
 ---
 

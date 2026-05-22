@@ -535,7 +535,7 @@ Loops through all the buttons inside the Illness Dex and assigns the either the 
 
 >
 
-<img width="200" src="https://github.com/user-attachments/assets/8a7ea864-5716-476f-b747-70a5e95415c5" />
+<img width="600" src="https://github.com/user-attachments/assets/8a7ea864-5716-476f-b747-70a5e95415c5" />
 
 ## Source
 More info about [Illness Dex](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/UI/IllnessDex.cs). 
@@ -596,7 +596,7 @@ Handels the slide in animation for the Detail Panel and Dex Panel, makes it so y
 | + `HidePanel()` | ` async void` |  Slides the panel off screen and deactivates it once finished. |
 
 >
-<img width="400" alt="Visualsheet_IllnessDexAnimation" src="https://github.com/user-attachments/assets/e9c2e6f1-544f-488d-9acd-b87f5f864fce" />
+<img width="600" alt="Visualsheet_IllnessDexAnimation" src="https://github.com/user-attachments/assets/e9c2e6f1-544f-488d-9acd-b87f5f864fce" />
 
 ## Source
 More info about [Panel Slide Animation](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/feature/level-progression/Assets/Scripts/UI/PanelSlideAnimation.cs).

@@ -31,6 +31,7 @@
 - [Illness Dex Navigation](#illness-dex-navigation) - Ruben
 - [Level Data Loading](#level-data-loading) - Eliza
 - [GameplayTimer](#GameplayTimer) - Eliza
+- [SwapScene](#SwapScene) - Eliza
 
 ---
 
@@ -672,7 +673,7 @@ This script has the sole purpose of swapping scenes. Easy to call, easy to assig
 |---|---|---|
 |+ ```LoadScene```| ```Void```| Swaps the scenes depending on the index you give to the load scene functionality. |
 
+### References
 
----
-
+* [SwapScene](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/GameplayScripts/SwapScene.cs)
 

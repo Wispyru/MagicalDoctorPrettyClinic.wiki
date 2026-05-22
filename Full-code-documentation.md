@@ -535,7 +535,7 @@ Loops through all the buttons inside the Illness Dex and assigns the either the 
 
 >
 
-<img width="400" src="https://github.com/user-attachments/assets/8a7ea864-5716-476f-b747-70a5e95415c5" />
+<img width="200" src="https://github.com/user-attachments/assets/8a7ea864-5716-476f-b747-70a5e95415c5" />
 
 ## Source
 More info about [Illness Dex](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/UI/IllnessDex.cs). 

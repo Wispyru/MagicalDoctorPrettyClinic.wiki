@@ -42,7 +42,6 @@ Here you can find all the information about our game and its development process
 |-----|
 |[Notula Sprint Retrospective](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Sprint-Retrospective)|
 |[Notula Sprint Review](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Notula-Sprint-Review)|
-|[Notula Sprint Revinement](https://github.com/Wispyru/MagicalDoctorPrettyClinic/wiki/Notula-Sprint-Refinement)|
 |[Completed Userstory HandIn]()|
 
 

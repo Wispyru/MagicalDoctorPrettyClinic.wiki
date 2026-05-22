@@ -58,19 +58,23 @@ Stoffel was once again well received by the client. We had forgotten to update o
 This presentation was held in front of all three clients and exam teachers, making it the largest audience we had presented to. We handed out 3 phones with the build on them, and informed the audience upfront that the pause button had stopped working since the build was made, and that the back button in the settings screen was off position — though this was not consistent across all phones.
 
 The presentation covered the following:
-- All animations were explained and shown, including the win and lose animations
-- The UI level selection score display (star ratings) was shown
-- The feedback on the UI for the medicine icons was well received — Zico showed the new 4 distinct colours made for the medicine types
-- Liz took over and covered the core gameplay (at this point we were halfway through our 15 minutes)
-- The combo system was presented next, with a focus on the dopamine effect of adding points
-- The level select screen was shown again
-- The Illness Deck was presented by Zico, who explained the Yokai concept and the research done behind it
-- Lastly the feedback changes made since the previous sprint were discussed — including the switch from tapping to sliding, confirmed by user tests, and the colour updates
+- All animations were explained and shown, including the win and lose animations.
+- The UI level selection score display (star ratings) was shown.
+- The feedback on the UI for the medicine icons was well received — Zico showed the new 4 distinct colours made for the medicine types.
+- Liz took over and covered the core gameplay. (At this point we were halfway through our 15 minutes.)
+- The combo system was presented next, with a focus on the dopamine effect of adding points.
+- The level select screen was shown again.
+- The Illness Deck was presented by Zico, who explained the Yokai concept and the research done behind it.
+- Lastly, the feedback changes made since the previous sprint were discussed, including the switch from tapping to sliding, confirmed by user tests, and the colour updates.
 
 We finished the presentation with around 5 minutes to spare.
 
 ## Feedback — Sprint Review 3
-Sprint 1 & 2 hadden geen prototype, dus de client was blij om nu iets te zien. Terugkomend op de pitch feedback over het introduceren van mechanics met "intent" bleek het omgekeerde te zijn. Er zijn rounds — waarom? Er zijn moves — waarom? De enemy voelt als een "punching bag". Het is makkelijk om concepten van andere games te pakken, maar je moet het één voor één doen. Had liever een prototype gezien met 1 monster en meer uitgewerkte mechanics. De stijl werd wel gewaardeerd en de client was blij dat er iets leuks is opgebouwd. Van gamer naar gamer: het interactieve proces moet beter.
+Sprint 1 & 2 hadden geen prototype, dus de client was blij om nu iets te zien. Terugkomend op de pitchfeedback over het introduceren van mechanics met "intent" bleek het omgekeerde te zijn. Er zijn rounds — waarom? Er zijn moves — waarom? De enemy voelt als een "punching bag". Het is makkelijk om concepten van andere games te pakken, maar je moet het één voor één doen. Had liever een prototype gezien met 1 monster en meer uitgewerkte mechanics. De stijl werd wel gewaardeerd en de cliënt was blij dat er iets leuks is opgebouwd. Van gamer naar gamer: het interactieve proces moet beter.
+
+Artist feedback: blij dat de eerdere feedback was opgenomen (zoals de streep). Er werd gevraagd of er marketing zou zijn (Zico's antwoord was ja en nee). De UI tijdens het spelen vertelt niet veel en staat als een "waslijstje" — zo had de client bijvoorbeeld niet door dat er een combo gaande was.
+
+Erwin vroeg of de match-3 goed werkte — en buiten een klein issue werkte het goed.
 
 Artist feedback: blij dat de eerdere feedback was opgenomen (zoals de streep). Er werd gevraagd of er marketing zou zijn (Zico's antwoord was yes and no). De UI tijdens het spelen vertelt niet veel en staat als een "waslijstje" — zo had de client bijvoorbeeld niet door dat er een combo gaande was.
 

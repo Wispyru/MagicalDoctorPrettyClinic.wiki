@@ -25,6 +25,12 @@ User Story [2]
 
 As a player I would like to have a settings screen so I can adjust different aspects of the game to my liking
 
+**To-Do's under this user story**
+* [2.1] Make settings screen UI background
+* [2.2] Make sound slider graphics
+* [2.3] Make sound volume higher or lower depending on sound slider position
+
+
 <br> 
 <br>
 
@@ -33,6 +39,9 @@ User Story [3]
 > Written by Eliza
 
 As player I would like to see which levels I can and cannot play so I can clearly see what my level options are
+
+**To-Do's under this user story**
+*
 
 <br> 
 <br>

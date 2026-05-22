@@ -434,7 +434,10 @@ More info about [UI Sound](https://github.com/Wispyru/MagicalDoctorPrettyClinic/
 # Game Data
 > Written by Eliza
 
-Description to be added.
+The game data holds the data that is currently being used in the level.
+
+### Reference
+[GameData](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/main/Assets/Scripts/GameplayScripts/GameData.cs)
 
 ## Usage
 

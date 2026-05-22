@@ -308,6 +308,9 @@ Makes the buttons for Main Menu move off screen and then makes them fall one by 
 >
 Written by Eliza [Swap Scene](https://github.com/Wispyru/MagicalDoctorPrettyClinic/blob/develop/Assets/Scripts/GameplayScripts/SwapScene.cs)
 
+<img width="800" src="https://github.com/user-attachments/assets/3971eb5f-0cb5-4879-a915-959dac6e2f61" />
+
+
 ---
 
 # Pause Menu

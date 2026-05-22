@@ -7,6 +7,15 @@ User Story [1]
 
 As player I would like to have a clear and nice looking starting screen so I can see what options I have (e.g. start game, settings, etc)
 
+**To-Do's under this user story**
+* [1.1] make start button graphics
+* [1.2] make Settings button graphics
+* [1.3] Make quit button graphics
+* [1.4] make menu background graphics
+* [1.5] Make start button functional
+* [1.6] Make settings button functional
+* [1.7] Make quit button function
+
 <br> 
 <br>
 

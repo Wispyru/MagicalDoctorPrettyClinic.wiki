@@ -15,6 +15,9 @@ Due to how long it took for us to make the match 3 system work, we decided to cu
 
 You cannot use the yokai in battle however we you can still get some type of reward for getting 3 stars on a level and see the yokai's you have beaten with a description of what they represent and their name.
 
+# Gameplay Video
+[Link To Video](https://youtu.be/IuA12q88GT8)
+
 
 # Game Loop
 

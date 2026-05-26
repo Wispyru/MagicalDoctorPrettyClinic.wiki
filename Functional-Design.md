@@ -20,6 +20,7 @@ You cannot use the yokai in battle however we you can still get some type of rew
 
 
 # Game Loop
+[Link to Miro](https://miro.com/app/board/uXjVGyk8540=/?share_link_id=899728067794)
 
 <img width="1998" height="500" alt="image" src="https://github.com/user-attachments/assets/aba8ff44-5d8b-4a75-a921-49df3b7e8ee1" />
 

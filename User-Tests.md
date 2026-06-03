@@ -22,11 +22,11 @@
 the player will also be asked to fill in [This forum](https://docs.google.com/forms/d/e/1FAIpQLSdZEq3rpK7aBAWSxxlTp__PKI8meR1qdErIdFUWQMoB-qdEww/viewform?usp=header), which answers we will see in [this spreadsheet](https://docs.google.com/spreadsheets/d/1JacjWqB0z77ZrnSedzWH8UHIh_FH7ZwaM1LGApCTUSQ/edit?usp=sharing)
 ---
 # Tests
-## User test 1
+# User test 1
 > Conducted by: Eliza Voets
 [Full user test footage](https://youtu.be/E7Kg9KvfxjQ) 
 ---
-# Result
+## Result
 ## Positive Feedback
 * Likes the theming
 * colors are not too harsh on the eyes
@@ -39,10 +39,10 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 * Make the tiles slide-able
 * Go to the artists about the symbol colors and discuss if we could apply this
 ---
-## User test 2
+# User test 2
 > Conducted by: Eliza & Ruben
 ---
-# Result
+## Result
 ## Positive Feedback
 
 * 
@@ -52,10 +52,10 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 ## User Stories
 *
 ---
-## User test 3
+# User test 3
 > Conducted by: Sepp & Kees
 ---
-# Result
+## Result
 ## Positive Feedback
 *
 ## Areas for Improvement

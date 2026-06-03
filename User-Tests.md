@@ -23,7 +23,9 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 ---
 # User test 1 (Safwan Almashnouk)
 > Conducted by: Eliza Voets
+---
 > User test done by: Safwan Almashnouk
+---
 [Full user test footage](https://youtu.be/E7Kg9KvfxjQ) 
 ---
 ## Result

@@ -46,6 +46,27 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 ---
 > User test done by: (Quentin Brown)
 
+### Findings
+
+**User Questions/Confusion:**
+- "What is the goal of the game? is there some sort of button i need to click to give me a description of what the goal of the game is?" - The player has no idea what he needs to do.
+- "I don't know why but I won where was it show that i was winning?" - The player won but didn't notice how they won.
+- "Whats is the lore of the game why are we fighting these monsters? What do we get out of it?" - THe player is missing context of the game as to what the end goal is and how everything is happening.
+- "Maybe add some sort of lifebar to show what the purpose of the game is like oh I need to beat this monster and it's HP is going down everytime I make a match." - The player is missing a healthbar to show his progress in the game.
+
+**Technical Issues Identified:**
+- The descriptions of all the levels are the same and each one needs a unique description.
+- The UI doesn't show the progress of the game that well to the player.
+- There is a lack of clear progression shown without a health bar.
+### Actions Taken
+
+- Add a manual of the game that shows how the game works and the lore of the game.
+- Make the UI less cluttered and and remove unneseccary components of the game like the amount of turns.
+- Add a healthbar so the player knows how well they are doing against the yokai.
+
+### User Stories
+---
+
 ## Result
 ## Positive Feedback
 
@@ -53,7 +74,6 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 * "The art direction was consistent."
 
 ## Areas for Improvement
-* "Descriptions off all the levels are the same is that intentional?"
 * "What is the goal of the game? is there some sort of button i need to click to give me a description of what the goal of the game is?"
 * "I don't know why but I won where was it show that i was winning?"
 * "Whats is the lore of the game why are we fighting these monsters? What do we get out of it?"
@@ -61,12 +81,36 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 * "Maybe add some sort of lifebar to show what the purpose of the game is like oh I need to beat this monster and it's HP is going down everytime I make a match"
 * "It now feels like I am doing nothing and just existing until I win."
 ## User Stories
-*
+* Give a manual on what the goal of the game is. 
+* Show the conditions of winnig better so that the player knows if they are either winning or losing.
+* To do: Add a lifebar to the game to show a sense of progression for the player to know how well they are doing.
+* Add lore for the game to make the player more interested in the game.
+* Show a description of what the player will fight in each level so that the player won't go in blind.
 ---
 # User test 3 
 > Conducted by: Sepp & Kees
 ---
 > User Test done by: (Jethro Kersbergen)
+
+### Findings
+
+**User Questions/Confusion:**
+- "Why is does the animation stop for a moment when you attack?" - The animation has a stutter when attacking the enemy
+- "Why is the background so dark?" - The contrast between the player and background looks off
+- "I went to the win screen immediatly, isn't there any win animation?" - If the player doesn't pay attenion to the entire screen it can look like you just win out of nowhere.
+- "It's a shame you don't see a cured version of the yokai or some kind of winning animation instead of just going to the win screen immediatly" - he player doesn't would like a visual on how the yokai looks while cured.
+
+**Technical Issues Identified:**
+- The attack animation has a freeze frame that needs to be removed to make the animation look smoother.
+- The Win animation needs to be displayed better.
+
+### Actions Taken
+
+- Remove the freeze frame to fix the animation issue.
+- adjust the contrast of the background to make the player spring out more with the background.
+- Improve the winning animation to show it more clearly to the player. 
+- Add the cured version of the patient in a image to the winning screen.
+---
 
 ## Result
 ## Positive Feedback
@@ -79,4 +123,7 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 * "You go to the win/lose screen immediatly maybe you could make it more clear how many moves you an dhow much HP the enemey has left, because if you don't pay attention to the entire screen it feels like the game just stops and you don't really know why."
 * "It's a shame you don't see a cured version of the yokai or some kind of winning animation instead of just going to the win screen immediatly.
 ## User Stories
-*
+* Bugfix: remove the freeze frame of the attacking animation.
+* As a player I want there to be better contrast between the player and background so tha Make the background jump out a more by lowering the dark contrast in the background so that player is better visible aswell as the background.
+* 
+

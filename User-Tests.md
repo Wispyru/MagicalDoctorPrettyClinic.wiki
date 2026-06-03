@@ -57,7 +57,7 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 ## Result
 ## Positive Feedback
 * "Visuals of the look quite good I like the art style"
-* "Background looks nicve animations look good (apart from freeze frame)"
+* "Background looks nice animations look good (apart from freeze frame)"
 * "Goal of the game is clear beat the enemy in the given time and amount of moves"
 ## Areas for Improvement
 * "There is a freeze frame when your character hits the yokai, it looks a bit off"

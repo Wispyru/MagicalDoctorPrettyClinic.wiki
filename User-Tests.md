@@ -21,7 +21,7 @@
 * We have the tester play the game and note down any important feedback they give. A recording of the session is made where possible,
 the player will also be asked to fill in [This forum](https://docs.google.com/forms/d/e/1FAIpQLSdZEq3rpK7aBAWSxxlTp__PKI8meR1qdErIdFUWQMoB-qdEww/viewform?usp=header), which answers we will see in [this spreadsheet](https://docs.google.com/spreadsheets/d/1JacjWqB0z77ZrnSedzWH8UHIh_FH7ZwaM1LGApCTUSQ/edit?usp=sharing)
 ---
-# User test 1
+# User test 1 (Safwan Almashnouk
 > Conducted by: Eliza Voets
 [Full user test footage](https://youtu.be/E7Kg9KvfxjQ) 
 ---
@@ -38,20 +38,27 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 * Make the tiles slide-able
 * Go to the artists about the symbol colors and discuss if we could apply this
 ---
-# User test 2
+# User test 2 (Quentin Brown)
 > Conducted by: Eliza & Ruben
 ---
 ## Result
 ## Positive Feedback
 
-* 
+* "The game works and i can make combinations with the tiles."
+* "The art direction was consistent."
 
 ## Areas for Improvement
 * "Descriptions off all the levels are the same is that intentional?"
+* "What is the goal of the game? is there some sort of button i need to click to give me a description of what the goal of the game is?"
+* "I don't know why but I won where was it show that i was winning?"
+* "Whats is the lore of the game why are we fighting these monsters? What do we get out of it?"
+* "Show the description of these monsters before playing the level to show what you are up against."
+* "Maybe add some sort of lifebar to show what the purpose of the game is like oh I need to beat this monster and it's HP is going down everytime I make a match"
+* "It now feels like I am doing nothing and just existing until I win."
 ## User Stories
 *
 ---
-# User test 3
+# User test 3 (Jethro Kersbergen)
 > Conducted by: Sepp & Kees
 ---
 ## Result

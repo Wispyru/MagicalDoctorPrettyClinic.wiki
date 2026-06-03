@@ -97,5 +97,5 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 ### User Stories
 
 - As a player I would like the animation to have be smooth and have no issues
-- As a player I want there to be better contrast between the player and background so tha Make the background jump out a more by lowering the dark contrast in the background so that player is better visible aswell as the background.
+- As a player I want there to be better contrast between the player and background so that it's easier on the eye.
 - As a player I would like there to be a transition to the Win screen where you also see the cured patient.

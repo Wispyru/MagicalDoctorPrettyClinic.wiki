@@ -62,15 +62,15 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 - There is a lack of clear progression shown without a health bar.
 ### Actions Taken
 
-- Add a manual of the game that shows how the game works and the lore of the game.
+- Add a manual of the game that shows how the game works and the lore of the game. 
 - Make the UI less cluttered and and remove unneseccary components of the game like the amount of turns.
 - Add a healthbar so the player knows how well they are doing against the yokai.
 
 ### User Stories
 
-- As a  player I would like to have a manual to see what the goal of the game is aswell as the lore for the game so that I can understand what I am getting myself into.
-- As a player I want clear UI elements to see how much progress I have made in the game.
-- As a player I would like a description of what I am going to fight in the next level to get more invested in the game.
+- As a  player I would like to have a manual to see what the goal of the game is aswell as the lore for the game so that I can understand what I am getting myself into. (userstory 25)
+- As a player I want clear UI elements to see how much progress I have made in the game. (userstory 26)
+- As a player I would like a description of what I am going to fight in the next level to get more invested in the game. (userstory 27)
 ---
 # User test 3 
 > Conducted by: Sepp & Kees
@@ -100,6 +100,6 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 
 ### User Stories
 
-- As a player I would like the animation to have be smooth and have no issues
-- As a player I want there to be better contrast between the player and background so that it's easier on the eye.
-- As a player I would like there to be a transition to the Win screen where you also see the cured patient.
+- As a player I would like the animation to have be smooth and have no issues (userstory 28)
+- As a player I want there to be better contrast between the player and background so that it's easier on the eye. (userstory 29)
+- As a player I would like there to be a transition to the Win screen where you also see the cured patient. (userstory 30)

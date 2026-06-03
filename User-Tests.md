@@ -41,9 +41,11 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 * Make the tiles slide-able
 * Go to the artists about the symbol colors and discuss if we could apply this
 ---
-# User test 2 (Quentin Brown)
+# User test 2 
 > Conducted by: Eliza & Ruben
 ---
+> User test done by: (Quentin Brown)
+
 ## Result
 ## Positive Feedback
 
@@ -61,9 +63,11 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 ## User Stories
 *
 ---
-# User test 3 (Jethro Kersbergen)
+# User test 3 
 > Conducted by: Sepp & Kees
 ---
+> User Test done by: (Jethro Kersbergen)
+
 ## Result
 ## Positive Feedback
 * "Visuals of the look quite good I like the art style"

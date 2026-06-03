@@ -47,7 +47,7 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 * 
 
 ## Areas for Improvement
-*
+* "Descriptions off all the levels are the same is that intentional?"
 ## User Stories
 *
 ---
@@ -56,8 +56,13 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 ---
 ## Result
 ## Positive Feedback
-*
+* "Visuals of the look quite good I like the art style"
+* "Background looks nicve animations look good (apart from freeze frame)"
+* "Goal of the game is clear beat the enemy in the given time and amount of moves"
 ## Areas for Improvement
-*
+* "There is a freeze frame when your character hits the yokai, it looks a bit off"
+* "There is quite a big contrast difference between the main character and the background because of how dark the background is and how bright the character is. You could make the contast difference less and make the background jump out more by making the background lighter."
+* "You go to the win/lose screen immediatly maybe you could make it more clear how many moves you an dhow much HP the enemey has left, because if you don't pay attention to the entire screen it feels like the game just stops and you don't really know why."
+* "It's a shame you don't see a cured version of the yokai or some kind of winning animation instead of just going to the win screen immediatly.
 ## User Stories
 *

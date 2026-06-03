@@ -85,3 +85,35 @@ This retrospective was relatively short because we had already held a longer pri
 - Not just for this sprint but during the entire project I was a terrible scrum master *(Kees)*
 
 </details>
+
+<details>
+<summary>Sprint Retro 4</summary>
+
+**GOOD**
+- Made a clear plan about our herkansing
+- The retro and user test went well
+- We were able to efficiently work through the user test
+- Everyone did their part during the user test
+- We started instantly and prepared everything
+- We left things where they should be until we could discuss them as a team
+
+**BAD**
+- Not everyone was listened to when sharing ideas
+- We needed a break after the exam review but did not take one
+- Plans were made too hastily without full team input
+
+**What can we improve:**
+- Let people finish explaining their ideas before responding, so everyone has a clear understanding before contributing
+- After a long day, take a break before continuing
+- If sitting in different classrooms, agree on set times to communicate
+- Sit together more as a full team rather than in two separate department lines
+- Have clear guidelines in place for retrospectives
+
+**Consequences:**
+- If you are late too often, the team will inform a teacher
+- If you are sick too often, the team still expects to see progress on your work
+- If you are distracted for too long, you will receive a warning — if it happens again, a teacher will be involved
+- The lead of each department can give feedback on their own department's work; the other department may not give feedback on work outside their expertise (devs do not comment on art, artists do not comment on dev)
+- Every half hour there will be a check to see if everyone is on task — if someone is distracted, consequence 3 applies
+
+</details>

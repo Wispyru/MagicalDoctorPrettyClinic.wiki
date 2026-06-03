@@ -89,31 +89,54 @@ This retrospective was relatively short because we had already held a longer pri
 <details>
 <summary>Sprint Retro 4</summary>
 
+After a chaotic sprint review that ran three times longer than planned, the team was informed that two things needed to be redone in order to pass: additional user stories and a proper sprint retrospective. The team was stressed and took the rest of the day off to recover, then met in a call the following day to plan next steps.
+
+This retrospective also served as a look back on the communication and collaboration across the entire project, including with the artist team.
+
+---
+
 **GOOD**
-- Made a clear plan about our herkansing
-- The retro and user test went well
-- We were able to efficiently work through the user test
-- Everyone did their part during the user test
-- We started instantly and prepared everything
-- We left things where they should be until we could discuss them as a team
+
+- Despite the stress of the previous day, the team was able to quickly and effectively plan what to do next. We met in a call for around 90 minutes the following day and planned when and where to conduct the next user tests
+- The user tests ran smoothly. Two developers sat with each tester one at a time while the other two kept the second guest company, which kept the environment relaxed and prevented testers from feeling watched. Everyone contributed meaningfully to the session
+- The retrospective itself went well. After the user tests concluded we moved straight into the retro in a calm and focused environment. The fact that the team had already spent significant time processing the exam review beforehand meant we could reflect efficiently and honestly
+
+---
 
 **BAD**
-- Not everyone was listened to when sharing ideas
-- We needed a break after the exam review but did not take one
-- Plans were made too hastily without full team input
 
-**What can we improve:**
-- Let people finish explaining their ideas before responding, so everyone has a clear understanding before contributing
-- After a long day, take a break before continuing
-- If sitting in different classrooms, agree on set times to communicate
-- Sit together more as a full team rather than in two separate department lines
-- Have clear guidelines in place for retrospectives
+*Regarding the exam review and its aftermath:*
+- After the chaotic exam review the team had a lot of built-up frustration and struggled to listen to each other properly. Ideas that were shared about how to move forward were not given the attention they deserved
+- When someone outside the team suggested taking a break to calm down, it took far too long for the team to actually do it
 
-**Consequences:**
-- If you are late too often, the team will inform a teacher
-- If you are sick too often, the team still expects to see progress on your work
-- If you are distracted for too long, you will receive a warning — if it happens again, a teacher will be involved
-- The lead of each department can give feedback on their own department's work; the other department may not give feedback on work outside their expertise (devs do not comment on art, artists do not comment on dev)
-- Every half hour there will be a check to see if everyone is on task — if someone is distracted, consequence 3 applies
+*Regarding working location during the project:*
+- Toward the end of sprint 2 and increasingly during sprint 3, team members started working in separate classrooms. This began with the artists due to space and temperature issues, but it set a precedent for the developers to do the same. Over time this led to confusion about where people were, frustration when team members could not be located, and a breakdown in day-to-day communication
+
+*Regarding planning and communication during the project:*
+- During sprint 3 in particular, plans were made by individuals or subgroups that were not properly communicated to the rest of the team, causing confusion and stress
+- Deadlines were repeatedly discussed as a problem throughout the project but were never properly addressed — they remained vague and were rarely enforced
+
+*Regarding retrospectives during the project:*
+- Looking back at the previous retrospectives, the developer team felt that the artist team had been too harsh in their feedback and had not given the developers a fair chance to respond or share their own perspective. This contributed to a negative working environment over time
+
+---
+
+**How we want to improve**
+
+- When the team is stressed or overwhelmed, everyone must be able to calm down enough to listen to others without panicking or shutting down
+- After any difficult moment — such as a rough review or a high-pressure deadline — the team will always take a proper break before continuing
+- If working in separate classrooms cannot be avoided, clear agreements must be made about communication. Anyone not in the main classroom must send a short update every 20 minutes so the rest of the team stays informed
+- If future retrospectives with the artist team go poorly again, a teacher will be present from the start or brought in immediately — this is not optional
+- Story points will be added to all new user stories to give each task a clear time frame and make deadlines more concrete and trackable
+
+---
+
+**Consequences**
+
+- If a team member is late or absent for more than one day in a row without clearly informing the team about their situation, a teacher will be notified
+- If a team member is communicating clearly about their situation but cannot work from home for more than one day, their work will be taken over immediately
+- Being sick is understood and cannot always be helped, but if it happens frequently enough to affect the project, teachers will be made aware
+- The lead developer and lead artist will each check in with their own team every 30 minutes during work sessions. If someone is found to not be working, they receive a warning. If it happens a second time, a teacher is brought in
+- Developers may not give critical feedback on how the artist team operates within their own department, and artists may not do the same toward the developer team. Either team may raise concerns about work ethic or distraction, but internal departmental critique is off limits for the other team
 
 </details>

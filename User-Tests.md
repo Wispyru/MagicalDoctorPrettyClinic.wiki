@@ -46,6 +46,8 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 ---
 > User test done by: (Quentin Brown)
 
+[Usertest footage](https://youtu.be/Xf0jm50YU2g)
+
 ### Findings
 
 **User Questions/Confusion:**
@@ -74,6 +76,8 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 > Conducted by: Sepp & Kees
 ---
 > User Test done by: (Jethro Kersbergen)
+
+[Usertest footage](https://youtu.be/RG3dNB0z74I)
 
 ### Findings
 

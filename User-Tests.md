@@ -65,27 +65,10 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 - Add a healthbar so the player knows how well they are doing against the yokai.
 
 ### User Stories
----
 
-## Result
-## Positive Feedback
-
-* "The game works and i can make combinations with the tiles."
-* "The art direction was consistent."
-
-## Areas for Improvement
-* "What is the goal of the game? is there some sort of button i need to click to give me a description of what the goal of the game is?"
-* "I don't know why but I won where was it show that i was winning?"
-* "Whats is the lore of the game why are we fighting these monsters? What do we get out of it?"
-* "Show the description of these monsters before playing the level to show what you are up against."
-* "Maybe add some sort of lifebar to show what the purpose of the game is like oh I need to beat this monster and it's HP is going down everytime I make a match"
-* "It now feels like I am doing nothing and just existing until I win."
-## User Stories
-* Give a manual on what the goal of the game is. 
-* Show the conditions of winnig better so that the player knows if they are either winning or losing.
-* To do: Add a lifebar to the game to show a sense of progression for the player to know how well they are doing.
-* Add lore for the game to make the player more interested in the game.
-* Show a description of what the player will fight in each level so that the player won't go in blind.
+- As a  player I would like to have a manual to see what the goal of the game is aswell as the lore for the game so that I can understand what I am getting myself into.
+- As a player I want clear UI elements to see how much progress I have made in the game.
+- As a player I would like a description of what I am going to fight in the next level to get more invested in the game.
 ---
 # User test 3 
 > Conducted by: Sepp & Kees
@@ -110,20 +93,9 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 - adjust the contrast of the background to make the player spring out more with the background.
 - Improve the winning animation to show it more clearly to the player. 
 - Add the cured version of the patient in a image to the winning screen.
----
 
-## Result
-## Positive Feedback
-* "Visuals of the look quite good I like the art style"
-* "Background looks nice animations look good (apart from freeze frame)"
-* "Goal of the game is clear beat the enemy in the given time and amount of moves"
-## Areas for Improvement
-* "There is a freeze frame when your character hits the yokai, it looks a bit off"
-* "There is quite a big contrast difference between the main character and the background because of how dark the background is and how bright the character is. You could make the contast difference less and make the background jump out more by making the background lighter."
-* "You go to the win/lose screen immediatly maybe you could make it more clear how many moves you an dhow much HP the enemey has left, because if you don't pay attention to the entire screen it feels like the game just stops and you don't really know why."
-* "It's a shame you don't see a cured version of the yokai or some kind of winning animation instead of just going to the win screen immediatly.
-## User Stories
-* Bugfix: remove the freeze frame of the attacking animation.
-* As a player I want there to be better contrast between the player and background so tha Make the background jump out a more by lowering the dark contrast in the background so that player is better visible aswell as the background.
-* 
+### User Stories
 
+- As a player I would like the animation to have be smooth and have no issues
+- As a player I want there to be better contrast between the player and background so tha Make the background jump out a more by lowering the dark contrast in the background so that player is better visible aswell as the background.
+- As a player I would like there to be a transition to the Win screen where you also see the cured patient.

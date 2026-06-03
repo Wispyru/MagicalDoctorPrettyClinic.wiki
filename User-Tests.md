@@ -21,7 +21,7 @@
 * We have the tester play the game and note down any important feedback they give. A recording of the session is made where possible,
 the player will also be asked to fill in [This forum](https://docs.google.com/forms/d/e/1FAIpQLSdZEq3rpK7aBAWSxxlTp__PKI8meR1qdErIdFUWQMoB-qdEww/viewform?usp=header), which answers we will see in [this spreadsheet](https://docs.google.com/spreadsheets/d/1JacjWqB0z77ZrnSedzWH8UHIh_FH7ZwaM1LGApCTUSQ/edit?usp=sharing)
 ---
-# User test 1 (Safwan Almashnouk)
+# User test 1
 > Conducted by: Eliza Voets
 ---
 > User test done by: Safwan Almashnouk

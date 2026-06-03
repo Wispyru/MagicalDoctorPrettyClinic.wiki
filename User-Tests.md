@@ -40,18 +40,20 @@ the player will also be asked to fill in [This forum](https://docs.google.com/fo
 * Go to the artists about the symbol colors and discuss if we could apply this
 ---
 ## User test 2
-> Conducted by: 
+> Conducted by: Eliza & Ruben
 ---
 # Result
 ## Positive Feedback
-*
+
+* 
+
 ## Areas for Improvement
 *
 ## User Stories
 *
 ---
 ## User test 3
-> Conducted by: 
+> Conducted by: Sepp & Kees
 ---
 # Result
 ## Positive Feedback

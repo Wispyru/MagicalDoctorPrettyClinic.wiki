@@ -85,11 +85,8 @@ This retrospective was relatively short because we had already held a longer pri
 - Not just for this sprint but during the entire project I was a terrible scrum master *(Kees)*
 
 </details>
-
 <details>
 <summary>Sprint Retro 4</summary>
-
-After a chaotic sprint review that ran three times longer than planned, the team was informed that two things needed to be redone in order to pass: additional user stories and a proper sprint retrospective. The team was stressed and took the rest of the day off to recover, then met in a call the following day to plan next steps.
 
 This retrospective also served as a look back on the communication and collaboration across the entire project, including with the artist team.
 
@@ -97,9 +94,7 @@ This retrospective also served as a look back on the communication and collabora
 
 **GOOD**
 
-- Despite the stress of the previous day, the team was able to quickly and effectively plan what to do next. We met in a call for around 90 minutes the following day and planned when and where to conduct the next user tests
 - The user tests ran smoothly. Two developers sat with each tester one at a time while the other two kept the second guest company, which kept the environment relaxed and prevented testers from feeling watched. Everyone contributed meaningfully to the session
-- The retrospective itself went well. After the user tests concluded we moved straight into the retro in a calm and focused environment. The fact that the team had already spent significant time processing the exam review beforehand meant we could reflect efficiently and honestly
 
 ---
 

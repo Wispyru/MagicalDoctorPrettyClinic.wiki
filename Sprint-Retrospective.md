@@ -93,7 +93,7 @@ This retrospective also served as a look back on the communication and collabora
 ---
 
 **GOOD**
-
+- the team was able to quickly and effectively plan what to do next. We met in a call for around 90 minutes and planned when and where to conduct the next user tests
 - The user tests ran smoothly. Two developers sat with each tester one at a time while the other two kept the second guest company, which kept the environment relaxed and prevented testers from feeling watched. Everyone contributed meaningfully to the session
 
 ---
